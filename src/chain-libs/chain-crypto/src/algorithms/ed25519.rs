@@ -3,17 +3,27 @@ use crate::sign::{SignatureError, SigningAlgorithm, Verification, VerificationAl
 use cryptoxide::ed25519;
 use rand_core::{CryptoRng, RngCore};
 
+use ed25519_bip32::XPub;
+
 /// ED25519 Signing Algorithm
 pub struct Ed25519;
 
 #[derive(Clone)]
-pub struct Priv([u8; ed25519::PRIVATE_KEY_LENGTH]);
+pub struct Priv([u8; ed25519::SEED_LENGTH]);
 
 #[derive(Clone, PartialEq, Eq, Hash)]
-pub struct Pub([u8; ed25519::PUBLIC_KEY_LENGTH]);
+pub struct Pub(pub(crate) [u8; ed25519::PUBLIC_KEY_LENGTH]);
 
 #[derive(Clone)]
-pub struct Sig([u8; ed25519::SIGNATURE_LENGTH]);
+pub struct Sig(pub(crate) [u8; ed25519::SIGNATURE_LENGTH]);
+
+impl Pub {
+    pub fn from_xpub(xpub: &XPub) -> Self {
+        let mut buf = [0; 32];
+        xpub.get_without_chaincode(&mut buf);
+        Pub(buf)
+    }
+}
 
 impl AsRef<[u8]> for Priv {
     fn as_ref(&self) -> &[u8] {
@@ -37,26 +47,26 @@ impl AsymmetricKey for Ed25519 {
     type Secret = Priv;
     type Public = Pub;
 
-    fn generate<T: RngCore + CryptoRng>(mut rng: T) -> Priv {
-        let mut priv_bytes = [0u8; ed25519::PRIVATE_KEY_LENGTH];
+    fn generate<T: RngCore + CryptoRng>(mut rng: T) -> Self::Secret {
+        let mut priv_bytes = [0u8; ed25519::SEED_LENGTH];
         rng.fill_bytes(&mut priv_bytes);
         Priv(priv_bytes)
     }
 
-    fn compute_public(key: &Priv) -> Pub {
+    fn compute_public(key: &Self::Secret) -> Self::Public {
         let (_, pk) = ed25519::keypair(&key.0);
         Pub(pk)
     }
 
-    fn secret_from_binary(data: &[u8]) -> Result<Priv, SecretKeyError> {
-        if data.len() != ed25519::PRIVATE_KEY_LENGTH {
+    fn secret_from_binary(data: &[u8]) -> Result<Self::Secret, SecretKeyError> {
+        if data.len() != ed25519::SEED_LENGTH {
             return Err(SecretKeyError::SizeInvalid);
         }
-        let mut buf = [0; ed25519::PRIVATE_KEY_LENGTH];
-        buf[0..ed25519::PRIVATE_KEY_LENGTH].clone_from_slice(data);
+        let mut buf = [0; ed25519::SEED_LENGTH];
+        buf[0..ed25519::SEED_LENGTH].clone_from_slice(data);
         Ok(Priv(buf))
     }
-    fn public_from_binary(data: &[u8]) -> Result<Pub, PublicKeyError> {
+    fn public_from_binary(data: &[u8]) -> Result<Self::Public, PublicKeyError> {
         if data.len() != ed25519::PUBLIC_KEY_LENGTH {
             return Err(PublicKeyError::SizeInvalid);
         }
@@ -91,5 +101,22 @@ impl SigningAlgorithm for Ed25519 {
     fn sign(key: &Self::Secret, msg: &[u8]) -> Sig {
         let (sk, _) = ed25519::keypair(&key.0);
         Sig(ed25519::signature(msg, &sk))
+    }
+}
+
+#[cfg(test)]
+mod test {
+    use super::*;
+
+    use crate::key::{KeyPair, PublicKey};
+    use crate::sign::test::{keypair_signing_ko, keypair_signing_ok};
+
+    quickcheck! {
+        fn sign_ok(input: (KeyPair<Ed25519>, Vec<u8>)) -> bool {
+            keypair_signing_ok(input)
+        }
+        fn sign_ko(input: (KeyPair<Ed25519>, PublicKey<Ed25519>, Vec<u8>)) -> bool {
+            keypair_signing_ko(input)
+        }
     }
 }
