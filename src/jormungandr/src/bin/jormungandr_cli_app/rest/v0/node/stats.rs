@@ -1,6 +1,4 @@
 use jormungandr_cli_app::utils::HostAddr;
-use reqwest::Client;
-use serde_json::Value;
 use structopt::StructOpt;
 
 #[derive(StructOpt)]
@@ -19,7 +17,7 @@ impl Stats {
             Stats::Get { addr } => addr,
         };
         let url = addr.with_segments(&["v0", "node", "stats"]).into_url();
-        let status: Value = Client::new()
+        let status: serde_json::Value = reqwest::Client::new()
             .get(url)
             .send()
             .unwrap()
@@ -27,6 +25,7 @@ impl Stats {
             .unwrap()
             .json()
             .unwrap();
-        println!("{:#}", status);
+        let status_yaml = serde_yaml::to_string(&status).unwrap();
+        println!("{}", status_yaml);
     }
 }
