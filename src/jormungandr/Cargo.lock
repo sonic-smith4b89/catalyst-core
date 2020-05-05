@@ -1649,6 +1649,7 @@ dependencies = [
  "jcli",
  "jormungandr",
  "jormungandr-lib",
+ "jormungandr-testing-utils",
  "lazy_static",
  "mktemp",
  "poldercast",
@@ -1723,6 +1724,7 @@ dependencies = [
  "indicatif",
  "jormungandr-integration-tests",
  "jormungandr-lib",
+ "jormungandr-testing-utils",
  "lazy_static",
  "mktemp",
  "poldercast",
@@ -1738,6 +1740,37 @@ dependencies = [
  "slog",
  "structopt",
  "tokio 0.1.22",
+]
+
+[[package]]
+name = "jormungandr-testing-utils"
+version = "0.1.0"
+dependencies = [
+ "bech32",
+ "cardano-legacy-address",
+ "chain-addr",
+ "chain-core",
+ "chain-crypto",
+ "chain-impl-mockchain",
+ "chain-time",
+ "chrono",
+ "flate2",
+ "hex",
+ "humantime",
+ "jormungandr-lib",
+ "os_info",
+ "poldercast",
+ "rand 0.7.3",
+ "rand_chacha 0.2.2",
+ "rand_core 0.5.1",
+ "reqwest",
+ "serde",
+ "serde_json",
+ "sysinfo",
+ "tar",
+ "thiserror",
+ "typed-bytes",
+ "zip",
 ]
 
 [[package]]
