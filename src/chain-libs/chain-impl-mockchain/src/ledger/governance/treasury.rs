@@ -1,7 +1,7 @@
-use crate::{rewards::Ratio, value::Value, vote::Choice};
+use crate::{ledger::governance::GovernanceAcceptanceCriteria, value::Value};
 use chain_core::mempack::{ReadBuf, ReadError, Readable};
 use imhamt::Hamt;
-use std::{collections::hash_map::DefaultHasher, num::NonZeroU64};
+use std::collections::hash_map::DefaultHasher;
 use typed_bytes::ByteBuilder;
 
 #[derive(Debug, Clone, Eq, PartialEq)]
@@ -16,19 +16,12 @@ pub enum TreasuryGovernanceActionType {
     TransferToRewards,
 }
 
-#[derive(Debug, Clone, Eq, PartialEq)]
-pub struct TreasuryGovernanceAcceptanceCriteria {
-    pub minimum_stake_participation: Option<Ratio>,
-    pub minimum_approval: Option<Ratio>,
-    pub choice: Choice,
-}
-
 #[derive(Default, Clone, Eq, PartialEq)]
 pub struct TreasuryGovernance {
     acceptance_criteria_per_action:
-        Hamt<DefaultHasher, TreasuryGovernanceActionType, TreasuryGovernanceAcceptanceCriteria>,
+        Hamt<DefaultHasher, TreasuryGovernanceActionType, GovernanceAcceptanceCriteria>,
 
-    default_acceptance_criteria: TreasuryGovernanceAcceptanceCriteria,
+    default_acceptance_criteria: GovernanceAcceptanceCriteria,
 }
 
 impl TreasuryGovernanceAction {
@@ -58,8 +51,8 @@ impl TreasuryGovernance {
     /// default value.
     pub fn set_default_acceptance_criteria(
         &mut self,
-        new: TreasuryGovernanceAcceptanceCriteria,
-    ) -> TreasuryGovernanceAcceptanceCriteria {
+        new: GovernanceAcceptanceCriteria,
+    ) -> GovernanceAcceptanceCriteria {
         std::mem::replace(&mut self.default_acceptance_criteria, new)
     }
 
@@ -68,14 +61,14 @@ impl TreasuryGovernance {
     /// This is the default criteria that will be used for any
     /// treasury governance action if a specific one is not set
     /// for that given governance action.
-    pub fn default_acceptance_criteria(&self) -> &TreasuryGovernanceAcceptanceCriteria {
+    pub fn default_acceptance_criteria(&self) -> &GovernanceAcceptanceCriteria {
         &self.default_acceptance_criteria
     }
 
     pub fn set_acceptance_criteria(
         &mut self,
         action: TreasuryGovernanceActionType,
-        criteria: TreasuryGovernanceAcceptanceCriteria,
+        criteria: GovernanceAcceptanceCriteria,
     ) {
         self.acceptance_criteria_per_action = self
             .acceptance_criteria_per_action
@@ -85,28 +78,10 @@ impl TreasuryGovernance {
     pub fn acceptance_criteria_for(
         &self,
         action: TreasuryGovernanceActionType,
-    ) -> &TreasuryGovernanceAcceptanceCriteria {
+    ) -> &GovernanceAcceptanceCriteria {
         self.acceptance_criteria_per_action
             .lookup(&action)
             .unwrap_or_else(|| self.default_acceptance_criteria())
-    }
-}
-
-impl Default for TreasuryGovernanceAcceptanceCriteria {
-    fn default() -> Self {
-        const CENT: NonZeroU64 = unsafe { NonZeroU64::new_unchecked(100) };
-
-        Self {
-            minimum_stake_participation: Some(Ratio {
-                numerator: 30,
-                denominator: CENT,
-            }),
-            minimum_approval: Some(Ratio {
-                numerator: 50,
-                denominator: CENT,
-            }),
-            choice: Choice::new(1),
-        }
     }
 }
 
