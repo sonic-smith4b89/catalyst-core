@@ -1,4 +1,4 @@
-pub mod api_token;
+pub mod api_tokens;
 pub mod funds;
 pub mod proposals;
 pub mod vote_options;
