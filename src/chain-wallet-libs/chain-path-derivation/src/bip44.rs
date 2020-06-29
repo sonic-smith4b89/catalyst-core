@@ -145,7 +145,7 @@ impl DerivationPath<Bip44<Account>> {
     /// See [module documentation] for more details
     ///
     /// [module documentation]: ./index.html
-    pub fn change(&self, change: SoftDerivation) -> DerivationPath<Bip44<Change>> {
+    fn change(&self, change: SoftDerivation) -> DerivationPath<Bip44<Change>> {
         let mut c = self.clone();
         c.push(change.into());
         c.coerce_unchecked()
