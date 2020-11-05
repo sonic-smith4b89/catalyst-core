@@ -87,8 +87,8 @@ impl<'a> FragmentGenerator<'a> {
 }
 
 impl RequestGenerator for FragmentGenerator<'_> {
-    fn next(&mut self) -> Result<Option<Id>, RequestFailure> {
-        let fragment_id = self.send_transaction()?;
-        Ok(Some(fragment_id.to_string()))
+    fn next(&mut self) -> Result<Vec<Option<Id>>, RequestFailure> {
+        self.send_transaction()
+            .map(|fragment_id| vec![Some(fragment_id.to_string())])
     }
 }
