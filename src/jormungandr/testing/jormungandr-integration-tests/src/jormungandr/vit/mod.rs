@@ -1,3 +1,5 @@
+pub mod private;
+pub mod public;
 use crate::common::startup::start_stake_pool;
 use crate::common::{
     jcli::JCli,
