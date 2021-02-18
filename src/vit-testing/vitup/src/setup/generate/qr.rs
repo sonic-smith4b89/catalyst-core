@@ -57,6 +57,8 @@ impl QrCommandArgs {
         println!("{:?}", quick_setup.parameters().initials);
         quick_setup.build(context)?;
 
+        self.output_directory.
+
         println!("Qrs dumped into {:?}", self.output_directory);
         Ok(())
     }
