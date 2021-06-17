@@ -1,14 +1,13 @@
+use crate::mjolnir_app::build_monitor;
 use crate::mjolnir_app::MjolnirError;
 use jormungandr_lib::crypto::hash::Hash;
 use jormungandr_testing_utils::{
     testing::{fragments::TransactionGenerator, FragmentSenderSetup, RemoteJormungandrBuilder},
     wallet::Wallet,
 };
+use jortestkit::load::Configuration;
 use jortestkit::prelude::parse_progress_bar_mode_from_str;
-use jortestkit::{
-    load::{Configuration, Monitor},
-    prelude::ProgressBarMode,
-};
+use jortestkit::prelude::ProgressBarMode;
 use std::{path::PathBuf, str::FromStr};
 use structopt::StructOpt;
 #[derive(StructOpt, Debug)]
@@ -77,20 +76,12 @@ impl TxOnly {
             self.count,
             std::time::Duration::from_secs(self.duration),
             self.pace,
-            self.build_monitor(),
+            build_monitor(&self.progress_bar_mode),
             30,
             1,
         );
         let stats = jortestkit::load::start_sync(generator, config, title);
         stats.print_summary(title);
         Ok(())
-    }
-
-    fn build_monitor(&self) -> Monitor {
-        match self.progress_bar_mode {
-            ProgressBarMode::Monitor => Monitor::Progress(100),
-            ProgressBarMode::Standard => Monitor::Standard(100),
-            ProgressBarMode::None => Monitor::Disabled(10),
-        }
     }
 }
