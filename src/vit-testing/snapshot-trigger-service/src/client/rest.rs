@@ -1,7 +1,7 @@
 use crate::config::JobParameters;
 use crate::context::State;
 use crate::file_lister::FolderDump;
-use reqwest::blocking::Response;
+use jortestkit::{prelude::Wait, process::WaitError};
 use std::io::Write;
 use std::path::Path;
 use thiserror::Error;
@@ -38,14 +38,6 @@ impl SnapshotRestClient {
         format!("{}/{}", self.address, path.into())
     }
 
-    fn post<S: Into<String>>(&self, local_path: S) -> Result<Response, Error> {
-        let path = self.path(local_path);
-        println!("Calling: {}", path);
-        let client = reqwest::blocking::Client::new();
-        let request = self.set_header(client.post(&path));
-        request.send().map_err(Into::into)
-    }
-
     fn get<S: Into<String>>(&self, local_path: S) -> Result<String, Error> {
         let path = self.path(local_path);
         println!("Calling: {}", path);
@@ -73,7 +65,7 @@ impl SnapshotRestClient {
         id: S,
         output: P,
     ) -> Result<(), Error> {
-        self.download(format!("{}/status.yaml", id.into()), output)
+        self.download(format!("{}/snapshot.json", id.into()), output)
     }
 
     pub fn download_job_status<S: Into<String>, P: AsRef<Path>>(
@@ -81,7 +73,7 @@ impl SnapshotRestClient {
         id: S,
         output: P,
     ) -> Result<(), Error> {
-        self.download(format!("{}/snapshot.json", id.into()), output)
+        self.download(format!("{}/status.yaml", id.into()), output)
     }
 
     pub fn download<S: Into<String>, P: AsRef<Path>>(
@@ -97,13 +89,41 @@ impl SnapshotRestClient {
 
     pub fn job_new(&self, params: JobParameters) -> Result<String, Error> {
         let client = reqwest::blocking::Client::new();
-        let request = self.set_header(client.post("api/job/new"));
-        request.json(&params).send()?.text().map_err(Into::into)
+        let path = self.path("api/job/new");
+        println!("Calling: {}", path);
+        let request = self.set_header(client.post(&path));
+        request
+            .json(&params)
+            .send()?
+            .text()
+            .map_err(Into::into)
+            .map(|text| text.replace("\"", ""))
     }
 
-    pub fn job_status<S: Into<String>>(&self, id: S) -> Result<State, Error> {
-        let content = self.post(format!("api/job/status/{}", id.into()))?.text()?;
+    pub fn job_status<S: Into<String>>(
+        &self,
+        id: S,
+    ) -> Result<Result<State, crate::context::Error>, Error> {
+        let content = self.get(format!("api/job/status/{}", id.into()))?;
         serde_yaml::from_str(&content).map_err(Into::into)
+    }
+
+    pub fn wait_for_job_finish<S: Into<String>>(
+        &self,
+        id: S,
+        mut wait: Wait,
+    ) -> Result<State, Error> {
+        let job_id = id.into();
+        loop {
+            let response = self.job_status(job_id.clone())?;
+            if let Ok(response) = response {
+                if let State::Finished { .. } = response {
+                    return Ok(response);
+                }
+            }
+            wait.check_timeout()?;
+            wait.advance();
+        }
     }
 
     pub fn is_up(&self) -> bool {
@@ -126,4 +146,6 @@ pub enum Error {
     SerdeYamlError(#[from] serde_yaml::Error),
     #[error("io error")]
     IoError(#[from] std::io::Error),
+    #[error("timeout error")]
+    WaitError(#[from] WaitError),
 }

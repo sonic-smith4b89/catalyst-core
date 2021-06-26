@@ -1,10 +1,11 @@
 cfg_if::cfg_if! {
     if #[cfg(test)] {
-        pub mod setup;
-        pub mod public;
-        pub mod private;
+        pub mod common;
+        pub mod backend;
         pub mod non_functional;
-        pub mod asserts;
+        pub mod registration;
+        pub mod e2e;
+        pub mod snapshot;
     }
 }
 
