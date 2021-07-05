@@ -1,4 +1,5 @@
 pub type ContextLock = Arc<Mutex<Context>>;
+use crate::cardano::CardanoCliExecutor;
 use crate::config::Configuration;
 use crate::job::JobOutputInfo;
 use crate::request::Request;
@@ -38,6 +39,10 @@ impl Context {
 
     pub fn server_stopper(&self) -> &Option<ServerStopper> {
         &self.server_stopper
+    }
+
+    pub fn cardano_cli_executor(&self) -> CardanoCliExecutor {
+        CardanoCliExecutor::new(self.config.clone())
     }
 
     pub fn new_run(&mut self, request: Request) -> Result<Uuid, Error> {
