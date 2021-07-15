@@ -1,6 +1,7 @@
 mod address;
 mod secret;
 mod verify;
+
 use crate::cli::args::qr::secret::GetSecretFromQrCommand;
 use address::GetAddressFromQrCommand;
 use jormungandr_lib::interfaces::Block0ConfigurationError;
