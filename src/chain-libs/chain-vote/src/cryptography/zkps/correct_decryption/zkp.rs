@@ -1,6 +1,6 @@
 //! Non-interactive Zero Knowledge proof for correct ElGamal
 //! decryption. We use the notation and scheme presented in
-//! Figure 5 of the Treasury voting protocol spec.
+//! Figure 14 of the Treasury voting protocol spec.
 //!
 //! The proof is the following:
 //!
@@ -10,11 +10,11 @@
 //!
 //! `NIZK{(g, pk, e1, (e2 - M)), (sk): (e2 - M) = e1^sk AND pk = g^sk}`
 //!
-//! which is a proof of discrete log equality. We can therefore proof
+//! which is a proof of discrete log equality. We can therefore prove
 //! correct decryption using a proof of discrete log equality.
+use crate::cryptography::zkps::dl_equality::DleqZkp;
 use crate::cryptography::{Ciphertext, PublicKey, SecretKey};
 use crate::GroupElement;
-use crate::cryptography::zkps::dl_equality::DleqZkp;
 use rand::{CryptoRng, RngCore};
 
 /// Proof of correct decryption.
@@ -102,7 +102,34 @@ mod tests {
             &keypair.secret_key,
             &mut r,
         );
-        let verified = proof.verify(&ciphertext, &plaintext, &keypair.public_key);
-        assert!(verified);
+        assert!(proof.verify(&ciphertext, &plaintext, &keypair.public_key))
+    }
+
+    #[test]
+    pub fn serialisation() {
+        let mut r = ChaCha20Rng::from_seed([0u8; 32]);
+
+        let keypair = Keypair::generate(&mut r);
+
+        let plaintext = GroupElement::from_hash(&[0u8]);
+        let ciphertext = keypair.public_key.encrypt_point(&plaintext, &mut r);
+
+        let decryption = keypair.secret_key.decrypt_point(&ciphertext);
+
+        let proof = Zkp::generate(
+            &ciphertext,
+            &keypair.public_key,
+            &decryption,
+            &keypair.secret_key,
+            &mut r,
+        );
+
+        let serialised_proof = proof.to_bytes();
+        let deserialised_proof = Zkp::from_bytes(&serialised_proof);
+        assert!(deserialised_proof.is_some());
+
+        assert!(deserialised_proof
+            .unwrap()
+            .verify(&ciphertext, &plaintext, &keypair.public_key))
     }
 }
