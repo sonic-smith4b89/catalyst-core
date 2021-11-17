@@ -19,6 +19,7 @@ use jormungandr_lib::crypto::hash::Hash;
 use jormungandr_lib::interfaces::Block0Configuration;
 use jormungandr_testing_utils::testing::jormungandr::ConfiguredStarter;
 use jormungandr_testing_utils::testing::jormungandr::JormungandrProcess;
+use jormungandr_testing_utils::testing::network::builder::{Event, Observable, Observer};
 use jormungandr_testing_utils::testing::network::Settings;
 use jormungandr_testing_utils::testing::network::{
     builder::NetworkBuilder, controller::Controller as InnerController, VotePlanKey,
