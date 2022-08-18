@@ -1,15 +1,12 @@
-use catalyst_toolbox::rewards::voters::{calc_voter_rewards, Rewards, Threshold, VoteCount};
+use catalyst_toolbox::rewards::voters::calc_voter_rewards;
+use catalyst_toolbox::rewards::{Rewards, Threshold};
 use catalyst_toolbox::utils::assert_are_close;
-use jormungandr_lib::{
-    crypto::{account::Identifier, hash::Hash},
-    interfaces::AccountVotes,
-};
-use snapshot_lib::{registration::MainnetRewardAddress, SnapshotInfo};
-use vit_servicing_station_lib::db::models::proposals::FullProposalInfo;
-
-use color_eyre::{eyre::eyre, Report};
+use color_eyre::Report;
 use jcli_lib::jcli_lib::block::Common;
+use jormungandr_lib::{crypto::account::Identifier, interfaces::AccountVotes};
+use snapshot_lib::{registration::MainnetRewardAddress, SnapshotInfo};
 use structopt::StructOpt;
+use vit_servicing_station_lib::db::models::proposals::FullProposalInfo;
 
 use std::collections::{BTreeMap, HashMap};
 use std::path::PathBuf;
@@ -78,43 +75,16 @@ impl VotersRewards {
             proposals,
         } = self;
 
-        let proposals_per_voteplan = serde_json::from_reader::<_, Vec<FullProposalInfo>>(
+        let proposals = serde_json::from_reader::<_, Vec<FullProposalInfo>>(
             jcli_lib::utils::io::open_file_read(&Some(proposals))?,
-        )?
-        .into_iter()
-        .fold(<HashMap<_, Vec<_>>>::new(), |mut acc, prop| {
-            let entry = acc
-                .entry(prop.voteplan.chain_voteplan_id.clone())
-                .or_default();
-            entry.push(prop);
-            entry.sort_by_key(|p| p.voteplan.chain_proposal_index);
-            acc
-        });
-        let vote_count = serde_json::from_reader::<_, HashMap<Identifier, Vec<AccountVotes>>>(
-            jcli_lib::utils::io::open_file_read(&Some(votes_count_path))?,
-        )?
-        .into_iter()
-        .try_fold(VoteCount::new(), |mut acc, (account, votes)| {
-            for vote in &votes {
-                let voteplan = vote.vote_plan_id;
-                let props = proposals_per_voteplan
-                    .get(&voteplan.to_string())
-                    .iter()
-                    .flat_map(|p| p.iter())
-                    .enumerate()
-                    .filter(|(i, _p)| vote.votes.contains(&(*i as u8)))
-                    .map(|(_, p)| {
-                        Ok::<_, Report>(Hash::from(
-                            <[u8; 32]>::try_from(p.proposal.chain_proposal_id.clone()).map_err(
-                                |v| eyre!("Invalid proposal hash length {}, expected 32", v.len()),
-                            )?,
-                        ))
-                    })
-                    .collect::<Result<Vec<_>, _>>()?;
-                acc.entry(account.clone()).or_default().extend(props);
-            }
-            Ok::<_, Report>(acc)
-        })?;
+        )?;
+
+        let vote_count = super::extract_individual_votes(
+            proposals.clone(),
+            serde_json::from_reader::<_, HashMap<Identifier, Vec<AccountVotes>>>(
+                jcli_lib::utils::io::open_file_read(&Some(votes_count_path))?,
+            )?,
+        )?;
 
         let snapshot: Vec<SnapshotInfo> = serde_json::from_reader(
             jcli_lib::utils::io::open_file_read(&Some(snapshot_info_path))?,
@@ -130,14 +100,7 @@ impl VotersRewards {
         let results = calc_voter_rewards(
             vote_count,
             snapshot,
-            Threshold::new(
-                vote_threshold,
-                additional_thresholds,
-                proposals_per_voteplan
-                    .into_iter()
-                    .flat_map(|(_k, v)| v.into_iter())
-                    .collect(),
-            )?,
+            Threshold::new(vote_threshold, additional_thresholds, proposals)?,
             Rewards::from(total_rewards),
         )?;
 
