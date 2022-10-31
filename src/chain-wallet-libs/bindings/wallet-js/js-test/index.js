@@ -1,4 +1,5 @@
-import * as wasm_wallet from "wallet-js";
+// import * as wasm_wallet from "wallet-js";
+const wasm_wallet = import("wallet-js");
 
 const MAX_LANES = 8;
 
