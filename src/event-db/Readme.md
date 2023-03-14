@@ -21,6 +21,12 @@ create database "CatalystEventDev"
 comment on database "CatalystEventDev" is 'Local Test Catalyst Event DB';
 ```
 
+This can be done simply with:
+
+```sh
+psql -e -U postgres -f setup/dev-db.sql
+```
+
 Execute Migrations:
 
 ```sh
