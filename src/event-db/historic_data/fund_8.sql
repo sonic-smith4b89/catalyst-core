@@ -449,7 +449,7 @@ INSERT INTO proposal
 VALUES
 
 (
-    0,  -- id
+    405489,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Catalyst Systems Innovators',  -- title
     'How do we continuously improve the way we communicate and collaborate? How do we foster an open and sharing culture among active members?
@@ -472,7 +472,7 @@ VALUES
 ,
 
 (
-    1,  -- id
+    405488,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Cardano on Social Media',  -- title
     'How can Cardano leverage social media to reach people that are new to the Blockchain world?
@@ -495,7 +495,7 @@ VALUES
 ,
 
 (
-    2,  -- id
+    405486,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Cardahub-One Stop Shop for CNFT',  -- title
     'CNFT is exploding.
@@ -518,7 +518,7 @@ But there is no \\*\\*Smart Contract-based One Stop Shop for everything CNFT\\*\
 ,
 
 (
-    3,  -- id
+    405482,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for IOTA',  -- title
     'IOTAs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -555,7 +555,7 @@ But there is no \\*\\*Smart Contract-based One Stop Shop for everything CNFT\\*\
 ,
 
 (
-    4,  -- id
+    405479,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Esports Aegis Platform',  -- title
     'The esports ecosystem struggles with stagnating amateur and professional scenes and inefficient social networks to cultivate new talent.
@@ -580,7 +580,7 @@ But there is no \\*\\*Smart Contract-based One Stop Shop for everything CNFT\\*\
 ,
 
 (
-    5,  -- id
+    405478,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Open by default stock market',  -- title
     'When trading stocks into the current markets, there is no actual money flow to companies, but instead to intermediate entities. 
@@ -605,7 +605,7 @@ But there is no \\*\\*Smart Contract-based One Stop Shop for everything CNFT\\*\
 ,
 
 (
-    6,  -- id
+    405477,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Oxford Student Hub',  -- title
     'Cardano lacks community awareness and needs more developers. Lack of quality articles explaining Cardano and the ecosystem.
@@ -635,7 +635,7 @@ Organization of successful events including Introduction to Cardano where st
 ,
 
 (
-    7,  -- id
+    405474,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     '.NET Blazor Web wallet Support',  -- title
     'Currently there is no opensource component that allows developers to interact with web wallets like Nami from .Net C# in Blazor WebAssembly
@@ -673,7 +673,7 @@ https://noisrevni.com/ 
 ,
 
 (
-    8,  -- id
+    405472,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for XTZ',  -- title
     'XTZs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -710,7 +710,7 @@ https://noisrevni.com/ 
 ,
 
 (
-    9,  -- id
+    405471,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'A Cardano Impact Ecosystem',  -- title
     'Digital exclusion is real.Those who understand, can access and leverage Web3, its resources and community for positive impact is limited.
@@ -755,7 +755,7 @@ Certified Blockchain Developer and Architect
 ,
 
 (
-    10,  -- id
+    405467,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for FTM',  -- title
     'FTMs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -792,7 +792,7 @@ Certified Blockchain Developer and Architect
 ,
 
 (
-    11,  -- id
+    405465,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Dapps, Products & Integrations',  -- title
     'How can application and product developers drive the adoption of Cardano in 2022?
@@ -815,7 +815,7 @@ Certified Blockchain Developer and Architect
 ,
 
 (
-    12,  -- id
+    405463,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Blockchain Battle Royale Hackathon',  -- title
     'There are little shared experiences across the blockchains to facilitate learning from various perspectives. 
@@ -846,7 +846,7 @@ Certified Blockchain Developer and Architect
 ,
 
 (
-    13,  -- id
+    405459,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Cardano Atlas Project',  -- title
     'Users and projects don''t have the one-stop platform to update the project info & news in real time or align with the Cardano Epoch calendar.
@@ -871,7 +871,7 @@ Certified Blockchain Developer and Architect
 ,
 
 (
-    14,  -- id
+    405457,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'B2B Food Recipes NFT Marketplace',  -- title
     'Cloud kitchen owners and restaurateurs do not have access to sources of authentic certified recipes with rich metadata and content.
@@ -896,7 +896,7 @@ Certified Blockchain Developer and Architect
 ,
 
 (
-    15,  -- id
+    405450,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Grow Ethiopian cardano community',  -- title
     'low media coverage about cardano, no bootcamps or coding challenges, or other developer on-boarding platforms in Africa.
@@ -921,7 +921,7 @@ Certified Blockchain Developer and Architect
 ,
 
 (
-    16,  -- id
+    405448,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for ETH',  -- title
     'ETHs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -958,7 +958,7 @@ Certified Blockchain Developer and Architect
 ,
 
 (
-    17,  -- id
+    405445,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'AdaQuest ENHANCED ARENA Visual Mode',  -- title
     'We would like to boost AdaQuest ARENA & QUEST visual mode. 
@@ -992,7 +992,7 @@ Info https://ada-quest.com/about
 ,
 
 (
-    18,  -- id
+    405444,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for ETC',  -- title
     'ETCs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -1029,7 +1029,7 @@ Info https://ada-quest.com/about
 ,
 
 (
-    19,  -- id
+    405442,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Streaming Cardano based games',  -- title
     'There are many gaming projects being developed on cardano. But not many people see them. So i would like to change that.
@@ -1069,7 +1069,7 @@ Aprox 1800h spent mastering the art of war in Counter-Strike: Global Offensive
 ,
 
 (
-    20,  -- id
+    405441,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for LINK',  -- title
     'LINKs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -1106,7 +1106,7 @@ Aprox 1800h spent mastering the art of war in Counter-Strike: Global Offensive
 ,
 
 (
-    21,  -- id
+    405439,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Adulis Digital Asset Exchange',  -- title
     'People in most developing countries don''t have access to ADA exchanges in their local currency. Exchange of digital assets is non-existent.
@@ -1131,7 +1131,7 @@ Aprox 1800h spent mastering the art of war in Counter-Strike: Global Offensive
 ,
 
 (
-    22,  -- id
+    405436,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for LTC',  -- title
     'LTCs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -1168,7 +1168,7 @@ Aprox 1800h spent mastering the art of war in Counter-Strike: Global Offensive
 ,
 
 (
-    23,  -- id
+    405429,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'FIAT 1ST HOT WALLET Method',  -- title
     'General public blockchain recruiting still has many barriers to entry. 
@@ -1198,7 +1198,7 @@ Aprox 1800h spent mastering the art of war in Counter-Strike: Global Offensive
 ,
 
 (
-    24,  -- id
+    405427,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for LTC',  -- title
     'LTCs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -1235,7 +1235,7 @@ Aprox 1800h spent mastering the art of war in Counter-Strike: Global Offensive
 ,
 
 (
-    25,  -- id
+    405424,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'ReFi - Cross-chain Climate Action',  -- title
     'ReFi is a growing movement that already embraces cross-chain collaboration, but is fragmented & requires more tools, events, & structure
@@ -1260,7 +1260,7 @@ Aprox 1800h spent mastering the art of war in Counter-Strike: Global Offensive
 ,
 
 (
-    26,  -- id
+    405419,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'The Great Migration (from Ethereum)',  -- title
     'How might we make it easy and fast for dApps and other projects to expand or completely move from Ethereum to Cardano?
@@ -1283,7 +1283,7 @@ Aprox 1800h spent mastering the art of war in Counter-Strike: Global Offensive
 ,
 
 (
-    27,  -- id
+    405417,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for SHIB',  -- title
     'SHIBs hashed public key based wallet addresses are not human- nor dog-readable and do not offer personalization.
@@ -1314,7 +1314,7 @@ Aprox 1800h spent mastering the art of war in Counter-Strike: Global Offensive
 ,
 
 (
-    28,  -- id
+    405415,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Cardano Reuse Plastic India Program',  -- title
     'To convert plastic wastes for reuse, improve sustainability, reduce CO2 emissions & trade Carbon Credit on the Cardano Ecosystem.
@@ -1343,7 +1343,7 @@ Carl Henry - 43 Year career as a serial entrepreneur and turnaround consultant
 ,
 
 (
-    29,  -- id
+    405413,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'NFT exhibition space in Cardano',  -- title
     'Enhanced interactivity is needed in NFT marketplaces to increase sales. Its deficiency leads to lost millions of dollars
@@ -1368,7 +1368,7 @@ Carl Henry - 43 Year career as a serial entrepreneur and turnaround consultant
 ,
 
 (
-    30,  -- id
+    405412,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for DOGE',  -- title
     'DOGEs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -1405,7 +1405,7 @@ Carl Henry - 43 Year career as a serial entrepreneur and turnaround consultant
 ,
 
 (
-    31,  -- id
+    405411,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Smart Contracts: Royalty Payments',  -- title
     'Performance-based earners (PBEs): athletes, actors, musicians, etc, are targets for fraud & mismanaged contracts. Smart contracts will help.
@@ -1430,7 +1430,7 @@ Carl Henry - 43 Year career as a serial entrepreneur and turnaround consultant
 ,
 
 (
-    32,  -- id
+    405410,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Cardano PR Initiative Japan',  -- title
     'Participants in Japan will benefit from a program to communicate the current situation and engage with opinion leaders in media & industry. 
@@ -1455,7 +1455,7 @@ Carl Henry - 43 Year career as a serial entrepreneur and turnaround consultant
 ,
 
 (
-    33,  -- id
+    405404,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for AVAX',  -- title
     'AVAXs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -1492,7 +1492,7 @@ Carl Henry - 43 Year career as a serial entrepreneur and turnaround consultant
 ,
 
 (
-    34,  -- id
+    405402,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Community in Geneva',  -- title
     'Cardano can greatly benefit from visibility in the Geneva ecosystem, but increased awareness, credibility and enhanced networks are needed.
@@ -1517,7 +1517,7 @@ Carl Henry - 43 Year career as a serial entrepreneur and turnaround consultant
 ,
 
 (
-    35,  -- id
+    405401,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Self-hosted pricefeed for wallets',  -- title
     'Currently wallets in Cardano cannot easily display prices of native tokens on Cardano through self-hosted solutions
@@ -1542,7 +1542,7 @@ Carl Henry - 43 Year career as a serial entrepreneur and turnaround consultant
 ,
 
 (
-    36,  -- id
+    405398,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for ALGO',  -- title
     'ALGOs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -1579,7 +1579,7 @@ Carl Henry - 43 Year career as a serial entrepreneur and turnaround consultant
 ,
 
 (
-    37,  -- id
+    405394,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for SOL',  -- title
     'SOLs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -1616,7 +1616,7 @@ Carl Henry - 43 Year career as a serial entrepreneur and turnaround consultant
 ,
 
 (
-    38,  -- id
+    405392,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Cardano for African impact ventures',  -- title
     'Lack of in-depth knowledge of exact needs of impact entrepreneurs in Africa, and awareness of how blockchain solutions can be of help
@@ -1641,7 +1641,7 @@ Carl Henry - 43 Year career as a serial entrepreneur and turnaround consultant
 ,
 
 (
-    39,  -- id
+    405390,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for DOT',  -- title
     'DOTs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -1678,7 +1678,7 @@ Carl Henry - 43 Year career as a serial entrepreneur and turnaround consultant
 ,
 
 (
-    40,  -- id
+    405386,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Mini Proposal Workshops',  -- title
     'Proposers don''t have the experience to make their proposals understandable for voters
@@ -1705,7 +1705,7 @@ Public workshop videos: https://cutt.ly/oTLgWu6
 ,
 
 (
-    41,  -- id
+    405384,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Cardano Supports 4 Humanitarian Aid',  -- title
     'How can humanitarian crises leverage Cardano so new use-case applications can support safety situations & help millions around the world?
@@ -1728,7 +1728,7 @@ Public workshop videos: https://cutt.ly/oTLgWu6
 ,
 
 (
-    42,  -- id
+    405382,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for XRP',  -- title
     'XRPs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -1765,7 +1765,7 @@ Public workshop videos: https://cutt.ly/oTLgWu6
 ,
 
 (
-    43,  -- id
+    405375,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'AdaQuest PROTOTYPE Phase 2',  -- title
     'To develop the Dungeon Crawler game Phase 2 of our high fantasy classic RPG with competitive game modes, we will need additional funding.
@@ -1790,7 +1790,7 @@ Public workshop videos: https://cutt.ly/oTLgWu6
 ,
 
 (
-    44,  -- id
+    405373,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for MANA',  -- title
     'MANAs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -1827,7 +1827,7 @@ Public workshop videos: https://cutt.ly/oTLgWu6
 ,
 
 (
-    45,  -- id
+    405370,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Assembly of State Blockchain PAC''s ',  -- title
     'Charles Hoskinson requested the education and on-boarding of Politicians to ensure the continuation of the Cardano Eco-System. 
@@ -1858,7 +1858,7 @@ Public workshop videos: https://cutt.ly/oTLgWu6
 ,
 
 (
-    46,  -- id
+    405369,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'NFT marketplace builder platform',  -- title
     'There hasn''t been any NFT marketplace builder platform that integrates Cardano to help launch more Cardano-based NFT projects quickly
@@ -1883,7 +1883,7 @@ Public workshop videos: https://cutt.ly/oTLgWu6
 ,
 
 (
-    47,  -- id
+    405362,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Marlowe for Financial Markets',  -- title
     'Plutus and Haskell are hard to learn and unfamiliar to many prospective users. Many projects are waiting for Marlowe to launch on Cardano.
@@ -1908,7 +1908,7 @@ Public workshop videos: https://cutt.ly/oTLgWu6
 ,
 
 (
-    48,  -- id
+    405359,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Cardano Smart Students DApp',  -- title
     'Education in IT and European diploma should be affordable to students from all over the world. But it is expensive and hardly accessible.
@@ -1933,7 +1933,7 @@ Public workshop videos: https://cutt.ly/oTLgWu6
 ,
 
 (
-    49,  -- id
+    405354,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Living Waters Costa Rica',  -- title
     'Many projects focus on technology education; we need working models in the regenerative space applying the possibilities of cryptocurrency.
@@ -1958,7 +1958,7 @@ Public workshop videos: https://cutt.ly/oTLgWu6
 ,
 
 (
-    50,  -- id
+    405351,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Multipurpose Cadastre Blockchain',  -- title
     'The Multipurpose Cadastre has been implemented in Colombia, but it does not have a strategy to provide security to the information collected
@@ -1986,7 +1986,7 @@ One of the proponents was the legal leader of the project for the implementation
 ,
 
 (
-    51,  -- id
+    405346,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Done Collectively Gitbook Integrati',  -- title
     'DAOs on our Next-gen DAO collaboration platform needs strong traceability for governance changes and open-source capture of their charters
@@ -2011,7 +2011,7 @@ One of the proponents was the legal leader of the project for the implementation
 ,
 
 (
-    52,  -- id
+    405342,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Connect the unconnected through art',  -- title
     'The creative work done by orphaned kids in the SOS-villages of Botswana normally leaves the community through one transaction. 
@@ -2050,7 +2050,7 @@ I run a creative project utilizing only recycled materials for promoting growth 
 ,
 
 (
-    53,  -- id
+    405338,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Decentralized Metaverse Mall - DMM',  -- title
     'Only 6.1% of Vietnamese own cryptocurrency, how to convert non-crypto to crypto users and keep them in crypto space~~[1]~~
@@ -2075,7 +2075,7 @@ I run a creative project utilizing only recycled materials for promoting growth 
 ,
 
 (
-    54,  -- id
+    405337,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Done Collectively Discord Integrati',  -- title
     'Next-gen DAO collaboration platform needs strong connectivity with ubiquitous chat platform to connect people in gov process
@@ -2100,7 +2100,7 @@ I run a creative project utilizing only recycled materials for promoting growth 
 ,
 
 (
-    55,  -- id
+    405326,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'shac.ai - Shared Housing & Cardano',  -- title
     'Governments, nonprofits, and the craigslists of the world are not effectively solving the housing crisis.
@@ -2125,7 +2125,7 @@ I run a creative project utilizing only recycled materials for promoting growth 
 ,
 
 (
-    56,  -- id
+    405325,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Done Collectively: Bounty Aggreg8r ',  -- title
     'The Cardano ecosystem is lacking any well-known bounty boards where people can find good work and start earning without waiting for Catalyst
@@ -2150,7 +2150,7 @@ I run a creative project utilizing only recycled materials for promoting growth 
 ,
 
 (
-    57,  -- id
+    405317,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'AdaQuest MARKETING campaign',  -- title
     'We need more awareness!
@@ -2183,7 +2183,7 @@ We have to create teasers, trailers. Cooperate with influencers who will deliver
 ,
 
 (
-    58,  -- id
+    405311,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Eastern Catalyst School',  -- title
     'Eastern Hemisphere has many non-English speakers, to onboard Eastern Hemisphere to Catalyst we need a system that caters to their languages.
@@ -2208,7 +2208,7 @@ We have to create teasers, trailers. Cooperate with influencers who will deliver
 ,
 
 (
-    59,  -- id
+    405299,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Community Hubs Impact Accelerator',  -- title
     'Community Hubs are often seen as charitable causes as the Value they deliver: Cultural & Commercial, Short & Long term is hard to quantify
@@ -2237,7 +2237,7 @@ This is a continuation of our funded MVP for the F7 Accelerators and Mentors cha
 ,
 
 (
-    60,  -- id
+    405297,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Hub Support Services for Proposers',  -- title
     'There is limited business demand to support the growth of successful support services enterprises in developing nations
@@ -2266,7 +2266,7 @@ This is a continuation of our funded MVP for the F7 Accelerators and Mentors cha
 ,
 
 (
-    61,  -- id
+    405295,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'Growing CA community via Hubs',  -- title
     'Catalyst needs more CAs. Cardano Needs awareness and adoption. Community hubs need engagement and to evidence value to local communities
@@ -2291,7 +2291,7 @@ This is a continuation of our funded MVP for the F7 Accelerators and Mentors cha
 ,
 
 (
-    62,  -- id
+    405294,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'WadaDex|Facilitating Capital Access',  -- title
     'Onboarding to Ada and other cryptocurrencies is complex in emerging markets; accessing capital to finance projects is costly and difficult.
@@ -2316,7 +2316,7 @@ This is a continuation of our funded MVP for the F7 Accelerators and Mentors cha
 ,
 
 (
-    63,  -- id
+    405289,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Cardano for Asian impact ventures',  -- title
     'Lack of in-depth knowledge of exact needs of impact entrepreneurs in Asia, and awareness of how blockchain solutions can be of help
@@ -2341,7 +2341,7 @@ This is a continuation of our funded MVP for the F7 Accelerators and Mentors cha
 ,
 
 (
-    64,  -- id
+    405283,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'The NFT Gaming Podcast - Season 2 ',  -- title
     'Gaming communities are siloed by blockchain, causing gamers to miss out on engaging games on other blockchains due to a lack of awareness.
@@ -2366,7 +2366,7 @@ This is a continuation of our funded MVP for the F7 Accelerators and Mentors cha
 ,
 
 (
-    65,  -- id
+    405281,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Rental Marketplace on Cardano',  -- title
     'The current renting system is archaic, costly, & driving housing costs up through speculation and lack of transparency.
@@ -2436,7 +2436,7 @@ FIU + UCF + UMiami+ Harvard Business
 ,
 
 (
-    66,  -- id
+    405275,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Duo - (Alpha) - Web App',  -- title
     'Casual Gamers want to learn about play to earn gaming.
@@ -2461,7 +2461,7 @@ FIU + UCF + UMiami+ Harvard Business
 ,
 
 (
-    67,  -- id
+    405271,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Uber of 3D Printing Manufacturing',  -- title
     'Custom manufacturing services are expensive. Peer-to-peer manufacturing platforms currently do not exist. We need better Cardano full nodes.
@@ -2486,7 +2486,7 @@ FIU + UCF + UMiami+ Harvard Business
 ,
 
 (
-    68,  -- id
+    405267,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Duo - German Gameplay',  -- title
     'NFT based play-to-earn games often focus on natively English-speaking cultures, which diminishes the possibility of a rich global community.
@@ -2511,7 +2511,7 @@ FIU + UCF + UMiami+ Harvard Business
 ,
 
 (
-    69,  -- id
+    405266,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Global Health Care on Cardano',  -- title
     'How could the global healthcare community leverage Cardano tech to provide better pharma R&D & global access to life-saving medications?
@@ -2534,7 +2534,7 @@ FIU + UCF + UMiami+ Harvard Business
 ,
 
 (
-    70,  -- id
+    405261,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Duo - Spanish Gameplay',  -- title
     'NFT based play-to-earn games often focus on natively English-speaking cultures, which diminishes the possibility of a rich global community.
@@ -2559,7 +2559,7 @@ FIU + UCF + UMiami+ Harvard Business
 ,
 
 (
-    71,  -- id
+    405253,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Loyalty Point for Developers',  -- title
     'There will be no specific Loyalty Point for developer that based on Blockchain. It''s kind of appreciation for every single contribution made
@@ -2586,7 +2586,7 @@ There are so many merchants joined for redeemable items including goods.
 ,
 
 (
-    72,  -- id
+    405252,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Cardano+Ethereum Lifesaving NFT''s',  -- title
     'Its hard for creatives to build multi-chain awareness and community through NFTs due to lack of cross chain teams, strategy, and resources
@@ -2615,7 +2615,7 @@ There are so many merchants joined for redeemable items including goods.
 ,
 
 (
-    73,  -- id
+    405251,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Duo - Afrikaans Gameplay',  -- title
     'NFT based play-to-earn games often focus on natively English-speaking cultures, which diminishes the possibility of a rich global community.
@@ -2640,7 +2640,7 @@ There are so many merchants joined for redeemable items including goods.
 ,
 
 (
-    74,  -- id
+    405250,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Duo - Filipino Gameplay',  -- title
     'NFT based play-to-earn games often focus on natively English-speaking cultures, which diminishes the possibility of a rich global community.
@@ -2665,7 +2665,7 @@ There are so many merchants joined for redeemable items including goods.
 ,
 
 (
-    75,  -- id
+    405243,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'On-Chain Tilemaps for Game Worlds',  -- title
     'On-chain storage doesn''t have the capacity to house game worlds. Tile maps would offer a solution for vast worlds created from mapped pixels
@@ -2693,7 +2693,7 @@ There are so many merchants joined for redeemable items including goods.
 ,
 
 (
-    76,  -- id
+    405236,  -- id
     (SELECT row_id FROM objective WHERE id=5 AND event=8), -- objective
     'Ada''s Place - A Medium Publication',  -- title
     'Scalability requires diversity in outreach. The greater the SEO, the easier it is to reach a potential audience.
@@ -2718,7 +2718,7 @@ There are so many merchants joined for redeemable items including goods.
 ,
 
 (
-    77,  -- id
+    405232,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Duo - (Alpha) - Mobile App',  -- title
     'Mobile gamers are looking for access to NFT Games.
@@ -2743,7 +2743,7 @@ There are so many merchants joined for redeemable items including goods.
 ,
 
 (
-    78,  -- id
+    405225,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'No-code NFT minting - Revelar',  -- title
     'The process for creating generative NFTs is complex and hard for artists who want to create NFTs for games without an expensive developer.
@@ -2768,7 +2768,7 @@ There are so many merchants joined for redeemable items including goods.
 ,
 
 (
-    79,  -- id
+    405218,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Web3 x Cardano ADA Cafe in Japan',  -- title
     'There is no place to meet and discuss the use of Web3 despite that collaborations between web tech person and Cardano person is necesarry.
@@ -2793,7 +2793,7 @@ There are so many merchants joined for redeemable items including goods.
 ,
 
 (
-    80,  -- id
+    405215,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Sustainable Business Standards',  -- title
     'There is insufficient decentralised, globally distributed and sustainable business'' on the Cardano ecosystem.
@@ -2818,7 +2818,7 @@ There are so many merchants joined for redeemable items including goods.
 ,
 
 (
-    81,  -- id
+    405214,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'DID Business Ideas Hackathon',  -- title
     'Asians do not have the opportunity to think about business ideas in Cardano, so there is less development.
@@ -2843,7 +2843,7 @@ There are so many merchants joined for redeemable items including goods.
 ,
 
 (
-    82,  -- id
+    405213,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Fiat Payments for NFTs - Revelar',  -- title
     'Buying a Cardano NFT requires several steps to acquire ADA before a potential buyer can buy. This limits accessibility to small businesses.
@@ -2868,7 +2868,7 @@ There are so many merchants joined for redeemable items including goods.
 ,
 
 (
-    83,  -- id
+    405211,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Self-Sovereign Health Records',  -- title
     'Patients health records are stored in centralized databases where the patient does not own (nor can they profit from) their own data!
@@ -2893,7 +2893,7 @@ There are so many merchants joined for redeemable items including goods.
 ,
 
 (
-    84,  -- id
+    405209,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Adatar.me to NFT',  -- title
     'The adatars created at Adatar.me are not tradable NFTs at present.
@@ -2918,7 +2918,7 @@ There are so many merchants joined for redeemable items including goods.
 ,
 
 (
-    85,  -- id
+    405205,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Duo - Brazilian Portuguese Gameplay',  -- title
     'NFT based play-to-earn games often focus on natively English-speaking cultures, which diminishes the possibility of a rich global community.
@@ -2943,7 +2943,7 @@ There are so many merchants joined for redeemable items including goods.
 ,
 
 (
-    86,  -- id
+    405199,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     '"MINING" educative board game',  -- title
     'Despite all the blockchain education initiatives, there are no mechanisms to bring this knowledge to people with no technical backgrounds.
@@ -2968,7 +2968,7 @@ There are so many merchants joined for redeemable items including goods.
 ,
 
 (
-    87,  -- id
+    405198,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'General Purpose Identification',  -- title
     'With the creation of DAOs and other autonomous organizations, roles needs to be verifiable and unique.
@@ -3000,7 +3000,7 @@ www.linkedin.com/in/dominick-garey-878a65117/
 ,
 
 (
-    88,  -- id
+    405192,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Cardanoscan.io Upgrade',  -- title
     'Developers require explorer with features to dig deep technically and help their development needs for smart contracts and dApp projects
@@ -3042,7 +3042,7 @@ Cardanoscan: @cardanoscanio
 ,
 
 (
-    89,  -- id
+    405190,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'IRI: Cardano & Urbit Hackathon',  -- title
     'Cardano needs to build bridges with more Web3 Tools that allow for decentralized collaboration.
@@ -3072,7 +3072,7 @@ Neal Davis is the Director of Developer Experience at the Urbit Foundation and p
 ,
 
 (
-    90,  -- id
+    405186,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'How to-podcasts Filipino & English',  -- title
     'Most people lack the basic blockchain knowledge. Before becoming involved in Cardano people need education provided in their native language
@@ -3102,7 +3102,7 @@ He is the founder of the Safety in Numbers Collective with the Cardano LangBassa
 ,
 
 (
-    91,  -- id
+    405179,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Open API for Adatar.me',  -- title
     'The Adatar.me application does not have an open API integration for other dApps to use.
@@ -3127,7 +3127,7 @@ He is the founder of the Safety in Numbers Collective with the Cardano LangBassa
 ,
 
 (
-    92,  -- id
+    405177,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Growing Cardanos Ecosystem',  -- title
     'Cardano users and projects need trusted, reliable sources to learn from and connect with other Community Members.
@@ -3152,7 +3152,7 @@ He is the founder of the Safety in Numbers Collective with the Cardano LangBassa
 ,
 
 (
-    93,  -- id
+    405175,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Growing Cardanos Small Businesses',  -- title
     'Cardano small businesses need productivity services to scale and expand the reach of their mission to grow Cardano.
@@ -3177,7 +3177,7 @@ He is the founder of the Safety in Numbers Collective with the Cardano LangBassa
 ,
 
 (
-    94,  -- id
+    405163,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'NFT Devs Bridge to Project Catalyst',  -- title
     'There is a lack of connection between PC Community / Voters & NFT Project Creators / Developers
@@ -3202,7 +3202,7 @@ He is the founder of the Safety in Numbers Collective with the Cardano LangBassa
 ,
 
 (
-    95,  -- id
+    405162,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Ada NFT Marketplace for the unsung',  -- title
     'Unsung creatives are challenged with counterfeits, inadequate artwork provenance, extended time to market and inadequate financial services.
@@ -3227,7 +3227,7 @@ He is the founder of the Safety in Numbers Collective with the Cardano LangBassa
 ,
 
 (
-    96,  -- id
+    405161,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Ambassadors Guild Operations',  -- title
     'Our Community needs Initiatives and resources to incentivize crucial & important community engagement to build the Cardano Ecosystem
@@ -3252,7 +3252,7 @@ He is the founder of the Safety in Numbers Collective with the Cardano LangBassa
 ,
 
 (
-    97,  -- id
+    405158,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Tenant Profile',  -- title
     'Governments and nonprofits are not effectively solving the housing crisis. Tenants are more than their income.
@@ -3277,7 +3277,7 @@ He is the founder of the Safety in Numbers Collective with the Cardano LangBassa
 ,
 
 (
-    98,  -- id
+    405150,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Bilingual Web3 Tech + Arts Space',  -- title
     'The job market is shrinking and being automated. Hispanics will account for 20% of workforce by 2030 yet currently hold 3% of tech jobs.
@@ -3312,7 +3312,7 @@ He is the founder of the Safety in Numbers Collective with the Cardano LangBassa
 ,
 
 (
-    99,  -- id
+    405146,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Blockchaindiary Education Hub',  -- title
     'Blockchain and Cardano aren''t easy to understand and learn. Everybody responds best to a certain way of getting things explained that varies
@@ -3337,7 +3337,7 @@ He is the founder of the Safety in Numbers Collective with the Cardano LangBassa
 ,
 
 (
-    100,  -- id
+    405144,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     '+Cardano Developers in LATAM',  -- title
     'How can we efficiently increase international influence to boost Cardano technical knowledge, development, and adoption in and from LATAM?
@@ -3360,7 +3360,7 @@ He is the founder of the Safety in Numbers Collective with the Cardano LangBassa
 ,
 
 (
-    101,  -- id
+    405141,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Open Data Lake Blueprint',  -- title
     'Catalyst lacks a data lake to enable open access to analyse across all varieties of data sets  both structured and unstructured.
@@ -3385,7 +3385,7 @@ He is the founder of the Safety in Numbers Collective with the Cardano LangBassa
 ,
 
 (
-    102,  -- id
+    405139,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Insight Sharing Workshops - TCS',  -- title
     'The Catalyst members struggle to take full advantage of the Insight Sharing stage to improve their awareness about challenges.
@@ -3410,7 +3410,7 @@ He is the founder of the Safety in Numbers Collective with the Cardano LangBassa
 ,
 
 (
-    103,  -- id
+    405138,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'ADAO Education & Marketing Content',  -- title
     'A lack of educational DAO content within the Cardano ecosystem.
@@ -3435,7 +3435,7 @@ He is the founder of the Safety in Numbers Collective with the Cardano LangBassa
 ,
 
 (
-    104,  -- id
+    405135,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Open Source Play-To-Earn - Revelar',  -- title
     'Designing a sustainable play-to-earn model that is supported with research is very expensive and best-practices are not yet established.
@@ -3465,7 +3465,7 @@ Jason Toevs - Formal education in Mathematics with a focus on Set Theory and 10+
 ,
 
 (
-    105,  -- id
+    405127,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'The Catalyst School Fund9 Operation',  -- title
     'Proposers, Advisors, Voters and other Catalyst members still struggle to understand how Catalyst works and how to play their roles.
@@ -3490,7 +3490,7 @@ Jason Toevs - Formal education in Mathematics with a focus on Set Theory and 10+
 ,
 
 (
-    106,  -- id
+    405125,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Low Cost Node Hardware - Revelar',  -- title
     'With the current supply chain shortages, previously low cost devices are becoming too expensive to source.
@@ -3515,7 +3515,7 @@ Jason Toevs - Formal education in Mathematics with a focus on Set Theory and 10+
 ,
 
 (
-    107,  -- id
+    405124,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'ADAO Summon: DAO Incubator',  -- title
     'There is no easy way to create DAOs on Cardano. We need open source community focused tooling that enables collaboration.
@@ -3546,7 +3546,7 @@ Jason Toevs - Formal education in Mathematics with a focus on Set Theory and 10+
 ,
 
 (
-    108,  -- id
+    405120,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'NFT Speakeazy Onboarding Bar',  -- title
     'All of us have at least one loved one or close friend that has worked in the hospitality industry. That community and ours needs to meet.
@@ -3573,7 +3573,7 @@ G aka Geri Baiei - 15yr Medical Professional/Practice Manager, now working full 
 ,
 
 (
-    109,  -- id
+    405116,  -- id
     (SELECT row_id FROM objective WHERE id=21 AND event=8), -- objective
     'CA Academy Certification',  -- title
     'How do we ensure our CAs have enough understanding about our mission at catalyst before assessing proposals?
@@ -3600,7 +3600,7 @@ G aka Geri Baiei - 15yr Medical Professional/Practice Manager, now working full 
 ,
 
 (
-    110,  -- id
+    405110,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Private Gated NFTs - Revelar',  -- title
     'Projects dont have a way to protect the consumption of public IPFS media enclosed in NFTs.
@@ -3625,7 +3625,7 @@ G aka Geri Baiei - 15yr Medical Professional/Practice Manager, now working full 
 ,
 
 (
-    111,  -- id
+    405104,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Revelar Game Engine - Operations',  -- title
     'Revelar builds and has actively participated since Fund 6, building the Cardano Ecosystem for Gamers & Developers without outside capital.
@@ -3650,7 +3650,7 @@ G aka Geri Baiei - 15yr Medical Professional/Practice Manager, now working full 
 ,
 
 (
-    112,  -- id
+    405101,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'NFT Vinyls paying musicians forever',  -- title
     'Musicians have had a hard time in the streaming economy, giving away work for free.
@@ -3685,7 +3685,7 @@ Full Team visit: shorturl.at/dDGN4
 ,
 
 (
-    113,  -- id
+    405096,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'A2T: 5th Gen Info War Simulator',  -- title
     '5th Generation Information Warfare is being used extensively by countries and other entities but not by decentralization advocates.
@@ -3710,7 +3710,7 @@ Full Team visit: shorturl.at/dDGN4
 ,
 
 (
-    114,  -- id
+    405094,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'NFT Content Delivery as a Service',  -- title
     'Seamless NFT content delivery can cost a Cardano service provider circa $30,000 annually. This barrier to entry hinders new app development.
@@ -3751,7 +3751,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    115,  -- id
+    405089,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Increase Project''s Investor Appeal',  -- title
     'Good investors wont fund orgs lacking fundamentals; proposers need help with product/market fit, team coherence, & good biz dev strategy
@@ -3776,7 +3776,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    116,  -- id
+    405088,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Leadership Academy Operations',  -- title
     'Catalyst requires world-class leadership skills to level up our impact, and growing these leaders from inside the community is critical.
@@ -3801,7 +3801,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    117,  -- id
+    405079,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Gamers On-Chained',  -- title
     'What Blockchain gaming applications should be developed to achieve mass adoption of Cardano?
@@ -3824,7 +3824,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    118,  -- id
+    405072,  -- id
     (SELECT row_id FROM objective WHERE id=5 AND event=8), -- objective
     'Decentralized REDIS state channels',  -- title
     'dApp developers and users need access to low-latency, distributed data storage for high-performance interactive dApps.
@@ -3855,7 +3855,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    119,  -- id
+    405071,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Loxe Inc. Web HR Internship',  -- title
     'Catalyst and the inner workings of Cardano-focused companies are alien to HR professionals.
@@ -3880,7 +3880,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    120,  -- id
+    405064,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Loxe Inc. Web Dev Internship',  -- title
     'There are almost no internship programs for university students to get involved with Cardano while working with Web Development.
@@ -3905,7 +3905,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    121,  -- id
+    405052,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Loxe Inc. Plutus Internship Cont.',  -- title
     'There are almost no internship programs for university students to get involved with Cardano, learn Haskell and Plutus.
@@ -3930,7 +3930,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    122,  -- id
+    405050,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'P2P Fiat Exchange [cardway.finance]',  -- title
     'For merchants from developing countries it is not practical to accept ADA as a means of payment. Therefore, restricting mass adoption.
@@ -3955,7 +3955,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    123,  -- id
+    405044,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Community collaboration standards ',  -- title
     'There are limited standards and tools for catalyst communities to operate and coordinate 
@@ -3980,7 +3980,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    124,  -- id
+    405041,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Adatar.me Address Book',  -- title
     'Making repeat payments currently in Adatar.me involves the search or multiple URLs.
@@ -4005,7 +4005,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    125,  -- id
+    405029,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'The Impact Onboarding',  -- title
     'It is difficult and overwhelming for newcomers to find their way within Catalyst. 
@@ -4030,7 +4030,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    126,  -- id
+    405027,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Adatar.me Website Widget',  -- title
     'Tipping URLs are cool, but it adds friction for transactions. We could have a better solution for that.
@@ -4055,7 +4055,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    127,  -- id
+    405016,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'After Town Hall by Catalyst Swarm',  -- title
     'The Catalyst/Cardano Community needs open spaces to have fast and safe onboarding experiences and to encourage discourse and participation.
@@ -4080,7 +4080,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    128,  -- id
+    405015,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Win-Win Japan Expansion',  -- title
     'Legal tech platforms such as Win-Win need to do some research to localize their products according to other countries'' laws and culture.
@@ -4105,7 +4105,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    129,  -- id
+    405014,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Merchandise Store pricing in ADA',  -- title
     'Custom T-shirts are a common way to raise brand awareness and funds online however sales are not done in ADA due to exchange volatility.
@@ -4130,7 +4130,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    130,  -- id
+    405010,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'The Impact Migration',  -- title
     'For projects that want to migrate, they need to have information, support and direction by the community for a more efficient onboarding
@@ -4155,7 +4155,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    131,  -- id
+    405008,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Win-Win India Expansion',  -- title
     'Legal tech platforms such as Win-Win need to do some research to localize their products according to other countries'' laws and culture.
@@ -4180,7 +4180,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    132,  -- id
+    405003,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     ' Win-Win South Africa Expansion',  -- title
     'Legal tech platforms such as Win-Win need to do some research to localize their products according to other countries'' laws and culture.
@@ -4205,7 +4205,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    133,  -- id
+    405002,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Catalyst SwarmLabs',  -- title
     'There is a lack of coordinated Initiatives which identify and build tools and solutions with a focus on the Catalyst Ecosystem
@@ -4230,7 +4230,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    134,  -- id
+    404995,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Adatar.me - Growth Acceleration',  -- title
     'The Adatar.me team is currently not equipped to grow Adatar adoption, and organic grow is slow.
@@ -4255,7 +4255,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    135,  -- id
+    404994,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Onboarding through events',  -- title
     'It is difficult and overwhelming for newcomers to navigate the different areas of Catalyst and wind up overwhelmed and unsure where to start
@@ -4280,7 +4280,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    136,  -- id
+    404991,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Soil Carbon Sequestration Audit',  -- title
     'Agribusinesses want to proveAuditability of carbon-negative farming methods as a differentiator but dont have reliable solutions
@@ -4305,7 +4305,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    137,  -- id
+    404988,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Win-Win Platform Auditing',  -- title
     'New blockchain based platforms, such as Win-Win, that doesn''t have a 3rd party auditing may lack confidence from users.
@@ -4330,7 +4330,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    138,  -- id
+    404987,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'OSI: Open Standards & Interop',  -- title
     'Can we build an Open Ecosystem to drive growth, give equal opportunities to all, and increase the synergies across Cardano projects?
@@ -4353,7 +4353,7 @@ Strategy development, execution & operational delivery
 ,
 
 (
-    139,  -- id
+    404984,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'NFT Bids - Powered by Balou',  -- title
     'NFTs are difficult to buy/sell after the initial drop, building trust between the buyer and seller is critical in developing the ecosystem. 
@@ -4384,7 +4384,7 @@ Tanner Cox: 10+ yrs Senior SWE
 ,
 
 (
-    140,  -- id
+    404976,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Blace.io: Marketplace Creator ?',  -- title
     'As marketplaces are being built, repeat work is being executed, cutting into the overall efficiency of developers.
@@ -4415,7 +4415,7 @@ Tanner Cox: 10+ yrs Senior SWE
 ,
 
 (
-    141,  -- id
+    404974,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Aedou DIDs prototype',  -- title
     'Current projects that are developing on Cardano did not have sufficient exposure to SSI-tech prior to PRISM.
@@ -4445,7 +4445,7 @@ First-Cohort Plutus Pioneer, ongoing PRISM pioneer (also first-cohort)
 ,
 
 (
-    142,  -- id
+    404973,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Cardano Solutions for Impact',  -- title
     'Lack of in-depth knowledge & awareness of how impact entrepreneurs in developing and emerging markets can benefit from the use of blockchain
@@ -4470,7 +4470,7 @@ First-Cohort Plutus Pioneer, ongoing PRISM pioneer (also first-cohort)
 ,
 
 (
-    143,  -- id
+    404971,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'C4C Community Hub Operations',  -- title
     'Cardano4climate builds and participates since fund 6 in building the Cardano Ecosystem without ensured and sustainable access to resources
@@ -4495,7 +4495,7 @@ First-Cohort Plutus Pioneer, ongoing PRISM pioneer (also first-cohort)
 ,
 
 (
-    144,  -- id
+    404970,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Property Registration for Housing',  -- title
     'Governments & nonprofits are not effectively solving the housing crisis. Private citizens that want to open their homes face many barriers.
@@ -4520,7 +4520,7 @@ First-Cohort Plutus Pioneer, ongoing PRISM pioneer (also first-cohort)
 ,
 
 (
-    145,  -- id
+    404963,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Fiverr Clone on Cardano',  -- title
     'Sites like Fiverr take advantage of service providers by enforcing high fees (20%) without providing much in return.
@@ -4545,7 +4545,7 @@ First-Cohort Plutus Pioneer, ongoing PRISM pioneer (also first-cohort)
 ,
 
 (
-    146,  -- id
+    404960,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'ALLIN Oracle Data AI',  -- title
     'Resolution of smart contract outcomes often depends on centralized data sources, unreliable data & potential fraud.
@@ -4570,7 +4570,7 @@ First-Cohort Plutus Pioneer, ongoing PRISM pioneer (also first-cohort)
 ,
 
 (
-    147,  -- id
+    404952,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Favorable legislation in Argentina',  -- title
     'Argentina''s weak currency makes it the perfect country for adoption. We can advocate for favorable laws from inside the National Congress.
@@ -4595,7 +4595,7 @@ First-Cohort Plutus Pioneer, ongoing PRISM pioneer (also first-cohort)
 ,
 
 (
-    148,  -- id
+    404951,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Youth Block Open Source Education',  -- title
     'Schools fail to equip youth with skills for a global digital economy. A Cardano youth program focused on transformative education is absent.
@@ -4620,7 +4620,7 @@ First-Cohort Plutus Pioneer, ongoing PRISM pioneer (also first-cohort)
 ,
 
 (
-    149,  -- id
+    404949,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Aedou, Learn Languages Together (2)',  -- title
     'Most blockchain-game concepts are highly exclusive and disliked. Games in general are usually associated with being useless/waste of time.
@@ -4685,7 +4685,7 @@ Socio-Linguistics
 ,
 
 (
-    150,  -- id
+    404946,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'GameChanger: Most Wanted Features ?',  -- title
     'Devs and users frequently demand features and bugfixes. As a pure community driven Cardano wallet (no VC/token launch) we need some support
@@ -4710,7 +4710,7 @@ Socio-Linguistics
 ,
 
 (
-    151,  -- id
+    404938,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'AdaQuest SFX Library for RPG games ',  -- title
     'Current SFX libraries for RPG games are outdated or very expensive.
@@ -4747,7 +4747,7 @@ Both AdaQuest members provide an experienced business network
 ,
 
 (
-    152,  -- id
+    404928,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'ALLIN Betting DAO',  -- title
     'Existing betting apps are centralized and designed to exploit players.
@@ -4772,7 +4772,7 @@ Both AdaQuest members provide an experienced business network
 ,
 
 (
-    153,  -- id
+    404921,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Community and Content Accessibilty',  -- title
     'A lack of real content in multiverses and blockchain projects - a huge barrier to entry. No one knows how to distribute content. We do
@@ -4802,7 +4802,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    154,  -- id
+    404918,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Empower thru Project Based Learning',  -- title
     'There are not enough project based learning (PBL) formats available for DEVs to become blockchain DEVs and deliver on the work ahead.
@@ -4827,7 +4827,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    155,  -- id
+    404917,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'DAO-NET & A2T Marketing',  -- title
     'Attracting new members to the Cardano community requires additional approaches to just Community Hubs.
@@ -4852,7 +4852,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    156,  -- id
+    404903,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Contracts as a Service',  -- title
     'Developing with Plutus Application Backend requires a setup and configuration process that will slow developer adoption of Cardano. 
@@ -4877,7 +4877,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    157,  -- id
+    404901,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Token Staking Platform',  -- title
     'Several reasons that a project may want to distribute tokens:
@@ -4910,7 +4910,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    158,  -- id
+    404897,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Pool Topology and Block Propagation',  -- title
     'Operators and Designers need reliable, decentralised connections and better data to understand and optimise individual&overall performance.
@@ -4935,7 +4935,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    159,  -- id
+    404895,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'ARTEM: NFT/Token Gallery Extension',  -- title
     'NFT images can be difficult for the average consumer to access, downloading files from IPFS is not as intuitive for the average consumer.
@@ -4964,7 +4964,7 @@ Ismael Munoz: PhD, 6+ yrs Engineer
 ,
 
 (
-    160,  -- id
+    404893,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'AdaQuest GOBLINVERSE Cross Spring',  -- title
     'AdaQuest community is asking for a place to socialize & housing!
@@ -5017,7 +5017,7 @@ More info: https://ada-quest.com/about
 ,
 
 (
-    161,  -- id
+    404887,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'IRI: Champaign Cardano Meetups',  -- title
     'Cardano needs more community activities that allow users to meet and network.
@@ -5042,7 +5042,7 @@ More info: https://ada-quest.com/about
 ,
 
 (
-    162,  -- id
+    404879,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'Trusted endorsements for the web',  -- title
     'Distinguishing trustworthy websites and projects from shady ones is a challenge - especially in crypto. Fake reviews and BS is everywhere.
@@ -5067,7 +5067,7 @@ More info: https://ada-quest.com/about
 ,
 
 (
-    163,  -- id
+    404874,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Catalyst Swarm Media&Marketing Lab',  -- title
     'Many emerging and promising projects within Catalyst lack professional communication and therefore remain below their potentials.
@@ -5092,7 +5092,7 @@ More info: https://ada-quest.com/about
 ,
 
 (
-    164,  -- id
+    404871,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Checkpoint Content Hub',  -- title
     'Despite all the great things the Cardano blockchain, there are few solutions to the acquisition, retention and servicing of audiences
@@ -5122,7 +5122,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    165,  -- id
+    404869,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Clean Water helping, carbon neutral',  -- title
     'Clean water is hard to get, we propose a way to help and educate about Cardano and cryptocurrencies, replicable around the world.
@@ -5147,7 +5147,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    166,  -- id
+    404851,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Grow Your Own Adventure Mobile',  -- title
     'There exists a lack of easily accessible blockchain driven gaming products.
@@ -5172,7 +5172,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    167,  -- id
+    404848,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'Project Catalyst Closing Made Easy',  -- title
     'Divide between funded proposal, and output of team. In 7 funds with 575 projects funded only 43 have submitted a Catalyst closing report.
@@ -5207,7 +5207,7 @@ https://youtu.be/ypg6OwoIhyU
 ,
 
 (
-    168,  -- id
+    404841,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Hackathon and Internship Program',  -- title
     'Over 90% of African businesses are SMEs and cannot afford traditional business protection through a lawyer. This factor puts them at risk.
@@ -5232,7 +5232,7 @@ https://youtu.be/ypg6OwoIhyU
 ,
 
 (
-    169,  -- id
+    404834,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Marketplace for Artists',  -- title
     'It is hard to enter and use the blockchain. The learning curve is not steep, meaning, it takes a lot of time to understand very little
@@ -5257,7 +5257,7 @@ https://youtu.be/ypg6OwoIhyU
 ,
 
 (
-    170,  -- id
+    404826,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Arizona for Cardano Lobby',  -- title
     'Arizona has existing legislation and progress on blockchain topics. Cardano should be advanced in the same legislation
@@ -5286,7 +5286,7 @@ https://youtu.be/ypg6OwoIhyU
 ,
 
 (
-    171,  -- id
+    404815,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'IRI: Educating Crypto Regulators',  -- title
     'The blockchain community needs to educate regulators on crypto and blockchain policy best practices if good legislation is to be drafted.
@@ -5311,7 +5311,7 @@ https://youtu.be/ypg6OwoIhyU
 ,
 
 (
-    172,  -- id
+    404814,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Onboard Impact Driven Businesses',  -- title
     'Businesses look to be onboarded to the blockchain with sustainable practices however, there is not an avenue to reach Cardanos potential.
@@ -5336,7 +5336,7 @@ https://youtu.be/ypg6OwoIhyU
 ,
 
 (
-    173,  -- id
+    404788,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     '.Ada - User, Wallet, and DNS',  -- title
     'The current solution for human readable identity lacks both additional utility, as well as due diligence in user mapping.
@@ -5361,7 +5361,7 @@ https://youtu.be/ypg6OwoIhyU
 ,
 
 (
-    174,  -- id
+    404786,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Innovation Fund Research - Roles',  -- title
     'We lack an overview of interactions in different funding stages and between each of the roles
@@ -5386,7 +5386,7 @@ https://youtu.be/ypg6OwoIhyU
 ,
 
 (
-    175,  -- id
+    404785,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Mentorship Incentivization DAO',  -- title
     'Forming trusted mentorship relationships is important for transferring knowledge, but creating them over a large network is challenging
@@ -5411,7 +5411,7 @@ https://youtu.be/ypg6OwoIhyU
 ,
 
 (
-    176,  -- id
+    404784,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Destination CARDANO',  -- title
     'Blockchain is alien, scary and misunderstood to those that aren''t involved.
@@ -5436,7 +5436,7 @@ https://youtu.be/ypg6OwoIhyU
 ,
 
 (
-    177,  -- id
+    404763,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Australian University Cardano Talks',  -- title
     'Cryptocurrency and blockchain development is not a common topic in universities, with most having no exposure to Cardano.
@@ -5469,7 +5469,7 @@ https://youtu.be/ypg6OwoIhyU
 ,
 
 (
-    178,  -- id
+    404757,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Checkpoint Metaverse',  -- title
     'A lack of real content in multiverses and blockchain projects - a huge barrier to entry. No one knows how to distribute content. We do
@@ -5499,7 +5499,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    179,  -- id
+    404742,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Make learn Cardano easier',  -- title
     'The Cardano Vietnamese community is missing an open encyclopedia site contains high-value info which is translated and justified by users
@@ -5524,7 +5524,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    180,  -- id
+    404737,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Broaden open source wallet options',  -- title
     'Open sourced wallet projects have the potential for any SPO to offer and host (submit-api) a branded wallet for their delegators.
@@ -5554,7 +5554,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    181,  -- id
+    404715,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Liberated Global Education',  -- title
     'Every nation needs a free and relevant education system - class and geopolitical circumstance define the type of education accessible
@@ -5579,7 +5579,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    182,  -- id
+    404699,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'LATAM Cardano Community Operations',  -- title
     'LATAM Cardano Community participates proactively in building the Cardano Ecosystem without ensured and sustainable access to resources
@@ -5604,7 +5604,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    183,  -- id
+    404693,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Beyond Create Teaming Agreements',  -- title
     'It is hard & can be costly for funded Catalyst proposals to select a jurisdiction and type of juristic entity. But success demands they do.
@@ -5629,7 +5629,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    184,  -- id
+    404686,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     '.NET CardanoSharp  Deserialization',  -- title
     'Currently the .NET Library, CardanoSharp, lacks appropriate support for deserialization of Cardano CBOR serialized transactions.
@@ -5656,7 +5656,7 @@ https://noisrevni.com/
 ,
 
 (
-    185,  -- id
+    404682,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Boosting Cardano In South Africa',  -- title
     'The Cardano ecosystem and Project Catalyst are gradually evolving in Africa. However, the adoption rate in South Africa is very minimal.
@@ -5683,7 +5683,7 @@ The beautiful images in the attachment section of the proposal confirms our expe
 ,
 
 (
-    186,  -- id
+    404679,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Cross Chain Multiverse Travel',  -- title
     'There is no real motivation for people to use multiple blockchains and no clear way that assets are cross chain compatible.
@@ -5713,7 +5713,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    187,  -- id
+    404668,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Littlefish - Coordinating Action',  -- title
     'There are no tools on Cardano that meets the needs of distributed communities - coordinating and rewarding action in decentralized groups
@@ -5738,7 +5738,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    188,  -- id
+    404660,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Incredible Race - 2022',  -- title
     'Cardano Community in Vietnam is lacking of social events. We need to make Cardano community more visible and create impact to new people.
@@ -5763,7 +5763,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    189,  -- id
+    404659,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Children write African Stories',  -- title
     'African children in marginalized areas do not have the opportunity to use digital tools to tell their own stories
@@ -5788,7 +5788,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    190,  -- id
+    404617,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'DAO-NET: Voting Dapp',  -- title
     'DAO Net provides meaningful incentivized participation in the Cardano ecosystem however it requires an easy to use voting wallet Dapp.
@@ -5813,7 +5813,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    191,  -- id
+    404580,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'BWORKs - Pay As Done Works Platform',  -- title
     'Businesses and employees need a platform to ensure their collaboration from start to finish. The parties will pay or be paid as agreed.
@@ -5838,7 +5838,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    192,  -- id
+    404579,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Accel. Train the Trainer Africa MVP',  -- title
     'There is a lack of support infrastructure for developers in Africa to create sustainable purpose-led businesses. 
@@ -5867,7 +5867,7 @@ This is a continuation of our funded MVP for the F7 Accelerators and Mentors cha
 ,
 
 (
-    193,  -- id
+    404576,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Decentralized Physics Simulations',  -- title
     'Physics simulations run on centralized servers due to lack of decentralized infrastructure for academic & industry collaboration & use-cases
@@ -5892,7 +5892,7 @@ This is a continuation of our funded MVP for the F7 Accelerators and Mentors cha
 ,
 
 (
-    194,  -- id
+    404575,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Operationalizing Human Security',  -- title
     'How can we operationalize a people centered security approach, identifying risks and mobilizing effective and timely preventive action?
@@ -5926,7 +5926,7 @@ https://www.linkedin.com/in/carlos-eduardo-gonz%C3%A1lez-fern%C3%A1ndez-23b27055
 ,
 
 (
-    195,  -- id
+    404572,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Metaverse Builder with NFT Boosting',  -- title
     'Unmet need for new NFT economies that go beyond the passive buy/hold scenarios, boosting NFT prices & winning the blockchain metaverse wars.
@@ -5970,7 +5970,7 @@ https://www.youtube.com/embed/nvuLL0fuLFc
 ,
 
 (
-    196,  -- id
+    404571,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Train 100 Math Teachers in Africa',  -- title
     'If teachers were trained to focus on teaching Mathematics computationally we would increase the number much needed functional programmers 
@@ -6001,7 +6001,7 @@ https://www.youtube.com/embed/nvuLL0fuLFc
 ,
 
 (
-    197,  -- id
+    404565,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Decentralized Auction Platform',  -- title
     'There is no online auction platform can scientifically guarantee the transparency, honesty of auction result and ensure anonymity of users
@@ -6028,7 +6028,7 @@ We built and we are operating the number 1 online auction system in Vietnam http
 ,
 
 (
-    198,  -- id
+    404556,  -- id
     (SELECT row_id FROM objective WHERE id=5 AND event=8), -- objective
     'DEFI SHOULD BE MORE FUN ON SCALING',  -- title
     'The ecosystem needs new DeFi models to "play" 
@@ -6053,7 +6053,7 @@ We built and we are operating the number 1 online auction system in Vietnam http
 ,
 
 (
-    199,  -- id
+    404544,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'AdaQuest - Concept Phase 2',  -- title
     'Ensure the start of production of our 3D isometric Dungeon Crawler. 
@@ -6104,7 +6104,7 @@ More info: https://ada-quest.com/about
 ,
 
 (
-    200,  -- id
+    404539,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Colombian Congress Cardano',  -- title
     'Colombian congressmen require quality information about Cardano to make better legislative decisions on cryptocurrencies in 2022/26
@@ -6129,7 +6129,7 @@ More info: https://ada-quest.com/about
 ,
 
 (
-    201,  -- id
+    404533,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Cross-Chain NFT Conference OxBAT',  -- title
     'Many independent NFT spaces are evolving without exchange across different chains which leads to a negative perception of NFTs in public.
@@ -6159,7 +6159,7 @@ Mateja Sela: CEO, product lead and full-stack developer Artano; engaged with CNF
 ,
 
 (
-    202,  -- id
+    404531,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Wada documentary',  -- title
     'Awareness of Wada projects is low despite the great work they do in Africa.
@@ -6190,7 +6190,7 @@ https://www.adatruth.com/wada
 ,
 
 (
-    203,  -- id
+    404517,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Konma OpenLib',  -- title
     'Lack of a unified reusable opensource smart contract repo that can be imported at ease for dev-ops and increase boilerplate of codebases.
@@ -6215,7 +6215,7 @@ https://www.adatruth.com/wada
 ,
 
 (
-    204,  -- id
+    404509,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'NoCode ADA Blockchain as a Service',  -- title
     'No easy process of setting up local ADA infrastructure for running complex network tests, creating&deploying smart contracts for beginners.
@@ -6240,7 +6240,7 @@ https://www.adatruth.com/wada
 ,
 
 (
-    205,  -- id
+    404503,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Go-Peds Go-Cardano',  -- title
     'For blockchain to achieve global adoption, we need to start educating the next generation now. But how can you make kids interested in it?
@@ -6265,7 +6265,7 @@ https://www.adatruth.com/wada
 ,
 
 (
-    206,  -- id
+    404499,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Prevent Attacks on Cardano',  -- title
     'Malicious actors can launch distributed attacks and spread disinformation to undermine trust in the Cardano ecosystem.
@@ -6290,7 +6290,7 @@ https://www.adatruth.com/wada
 ,
 
 (
-    207,  -- id
+    404492,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'AIDA: Decentralized AI on Cardano',  -- title
     'Existing works on ETH - Microsoft''s DCAI and HP''s Swarm Learning frameworks - lack scalability, model security & fair incentive mechanisms
@@ -6315,7 +6315,7 @@ https://www.adatruth.com/wada
 ,
 
 (
-    208,  -- id
+    404484,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano in SInhala',  -- title
     'Lack of official Sinhala content . Thus Sinhala speakers cannot learn in their native language. There are 25 million speakers globally
@@ -6355,7 +6355,7 @@ Over 30 years experience in Ministry of Languages as Official Languages transla
 ,
 
 (
-    209,  -- id
+    404476,  -- id
     (SELECT row_id FROM objective WHERE id=5 AND event=8), -- objective
     'DAO-NET & A2T Sidechain Design',  -- title
     'DAO-NET & A2T will require extensive transactions that will be computationally intensive and expensive as the products scale.
@@ -6380,7 +6380,7 @@ Over 30 years experience in Ministry of Languages as Official Languages transla
 ,
 
 (
-    210,  -- id
+    404475,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'ADAO-Multi-sig Wallet Web Interface',  -- title
     'Cardano Lacks Simple Multi-Signature Wallet Applications.
@@ -6405,7 +6405,7 @@ Over 30 years experience in Ministry of Languages as Official Languages transla
 ,
 
 (
-    211,  -- id
+    404471,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'DAO-NET: DAO Token Market',  -- title
     'To create value and a market, DAO-Net funding tokens require integration with existing DeFi solutions.
@@ -6430,7 +6430,7 @@ Over 30 years experience in Ministry of Languages as Official Languages transla
 ,
 
 (
-    212,  -- id
+    404470,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Cardano in Thai',  -- title
     'Lack of official Thai content . Thus Thai speakers cannot learn in their native language. There are 80 million speakers globally.
@@ -6470,7 +6470,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    213,  -- id
+    404458,  -- id
     (SELECT row_id FROM objective WHERE id=5 AND event=8), -- objective
     'BeerHouse.io',  -- title
     'Today has only two ways to view your portfolio, technical sites like cardanoscan or using wallets like yoroi (not recommended for view only)
@@ -6495,7 +6495,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    214,  -- id
+    404456,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Smart Contract Library - Phase 1',  -- title
     'Cardano lacks an open source library of smart contracts that developers can use for rapid prototyping.
@@ -6520,7 +6520,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    215,  -- id
+    404418,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Shimmy - Safe, Purposeful Social',  -- title
     'Social media should be safe, decentralised and purposeful. However, data privacy, misinformation and lack of ethics are causing drastic harm
@@ -6545,7 +6545,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    216,  -- id
+    404384,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Marketplace for artists',  -- title
     'Art galleries and NFT marketplaces take a huge chunk of the artists artwork, they are greedy.
@@ -6570,7 +6570,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    217,  -- id
+    404356,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'PCDiscord - Social Media Automation',  -- title
     'Coordinating decentralized community groups takes a lot of effort to find and align.
@@ -6601,7 +6601,7 @@ Experience with Project Management https://www.linkedin.com/in/tevosaks/
 ,
 
 (
-    218,  -- id
+    404344,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Proof of Article (SMALL ASK)',  -- title
     'Currently Cardano does not have a strong foundation to make any change in any country as the freedom of speech does not exist universally.
@@ -6651,7 +6651,7 @@ Website/GitHub repository (if relevant)
 ,
 
 (
-    219,  -- id
+    404334,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     '$272Bn Carbon Credits on Cardano',  -- title
     'The carbon credit market has no great B2B or B2C solution. Credits are unverifiable, rely on middlemen, and fragmented across platforms.
@@ -6676,7 +6676,7 @@ Website/GitHub repository (if relevant)
 ,
 
 (
-    220,  -- id
+    404330,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Cardano 4 Education',  -- title
     'How can we best increase Cardanos influence in developing regions to boost educational initiatives for societal development?
@@ -6699,7 +6699,7 @@ Website/GitHub repository (if relevant)
 ,
 
 (
-    221,  -- id
+    404323,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'STOR Token White Paper',  -- title
     'We need a Web 3.0 Platform that will facilitate transactions between a coin base economy and tangible hard assets (self-storage facilities).
@@ -6724,7 +6724,7 @@ Website/GitHub repository (if relevant)
 ,
 
 (
-    222,  -- id
+    404315,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'AdaQuest PVE Quests & Stories',  -- title
     'We like to reach a wider audience with AdaQuest.
@@ -6773,7 +6773,7 @@ More info: https://ada-quest.com/about
 ,
 
 (
-    223,  -- id
+    404305,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Procedural 3D assets generator',  -- title
     'Video games requiring real-time 3D procedural generation have almost no options available, especially free and open source.
@@ -6803,7 +6803,7 @@ I created ProtonGraph while making several open source tools for the Godot engin
 ,
 
 (
-    224,  -- id
+    404304,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Green Energy Decentralisation',  -- title
     'Consumer have no way to pay directly the generator of clean energey, so the middle men take almost all the profit, bringing the prizes up.
@@ -6837,7 +6837,7 @@ I created ProtonGraph while making several open source tools for the Godot engin
 ,
 
 (
-    225,  -- id
+    404299,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'Audit Tokens For Catalyst Winners',  -- title
     'There is no way to track the spendings of each catalyst project in a single platform.
@@ -6862,7 +6862,7 @@ I created ProtonGraph while making several open source tools for the Godot engin
 ,
 
 (
-    226,  -- id
+    404293,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'DAO-NET: Sybil Defense by ZKP',  -- title
     'Self Sovereign Identity solutions require a zero knowledge proof defense against Sybil attacks.
@@ -6887,7 +6887,7 @@ I created ProtonGraph while making several open source tools for the Godot engin
 ,
 
 (
-    227,  -- id
+    404268,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'CATALYST RESOURCE IN SWAHILI',  -- title
     '150 million Swahili speakers in the East Africa region don''t have access to education and resources which will lift their standard of living
@@ -6916,7 +6916,7 @@ Content Creator and Marketing Expert.
 ,
 
 (
-    228,  -- id
+    404260,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'The next generation Tower Defense G',  -- title
     'Many blockchain games these days are unappealing and have a lack of depth as gameplay along with an unsustainable reward economy.
@@ -6964,7 +6964,7 @@ Professional Dota 1, Starcraft 2 and League of Legends Player
 ,
 
 (
-    229,  -- id
+    404245,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'A2T: Alternative to Tyranny',  -- title
     'Authoritarians use wargame simulations to refine their agenda strategies however decentralization advocates do not.
@@ -6989,7 +6989,7 @@ Professional Dota 1, Starcraft 2 and League of Legends Player
 ,
 
 (
-    230,  -- id
+    404218,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'DAO-NET: Development Funder',  -- title
     'More rapid alternative incentive systems for development are required for smaller open source projects.
@@ -7014,7 +7014,7 @@ Professional Dota 1, Starcraft 2 and League of Legends Player
 ,
 
 (
-    231,  -- id
+    404216,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Improve User Experience on Cardano',  -- title
     'How do we Educate, Entertain, and Excite our community? Can we build experiences that users don''t want to live without, that they control?
@@ -7037,7 +7037,7 @@ Professional Dota 1, Starcraft 2 and League of Legends Player
 ,
 
 (
-    232,  -- id
+    404213,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Service Marketplace',  -- title
     'Lacking a place to gather skilled people able to supply support services for unskilled proposers and CAs with a reasonable cost.
@@ -7064,7 +7064,7 @@ Other skills, if necessary, we will call for support from the community.
 ,
 
 (
-    233,  -- id
+    404202,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Haskell Book Japanese Translation',  -- title
     'Cardano''s Smart Contract is built on Haskell. But there is no book or document about Haskell for developers in Japan
@@ -7089,7 +7089,7 @@ Other skills, if necessary, we will call for support from the community.
 ,
 
 (
-    234,  -- id
+    404194,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'SSI for Coffee in East Africa',  -- title
     'Coffee production helps middlemen and end users more than farmers and producers, leaving East African Coffee growers poor/disenfranchised.
@@ -7114,7 +7114,7 @@ Other skills, if necessary, we will call for support from the community.
 ,
 
 (
-    235,  -- id
+    404192,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Cardano Rewards Program',  -- title
     'Edu&tech barrier for adoption
@@ -7147,7 +7147,7 @@ Data exploit
 ,
 
 (
-    236,  -- id
+    404182,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Connecting Asian Voter and Proposer',  -- title
     'Language barriers and cultural differences creates a lack of trust on sources to rely on before and during the voting period.
@@ -7172,7 +7172,7 @@ Data exploit
 ,
 
 (
-    237,  -- id
+    404177,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Onboarding East Asia Today',  -- title
     'Despite a population of billions, East Asia is underrepresented in Catalyst due to a lack of localized content and Townhall participation.
@@ -7197,7 +7197,7 @@ Data exploit
 ,
 
 (
-    238,  -- id
+    404156,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Transaction monitoring as a service',  -- title
     'DApps having to poll the blockchain to check status of transactions is not time efficient and involves duplicated work.
@@ -7222,7 +7222,7 @@ Data exploit
 ,
 
 (
-    239,  -- id
+    404140,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Batch tx generator for cardano-cli',  -- title
     'Transactions for sending assets to many addresses will incur cumulative transaction fee unless batched together into one transaction.
@@ -7247,7 +7247,7 @@ Data exploit
 ,
 
 (
-    240,  -- id
+    404131,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'CarPool Education/Onboarding System',  -- title
     'Global markets continue to weaken resulting in millions of people desperately seeking education on how to safely enter the crypto market.
@@ -7272,7 +7272,7 @@ Data exploit
 ,
 
 (
-    241,  -- id
+    404103,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Cardano University Seminar',  -- title
     'The young Ethiopian community is missing out on the early introduction of Cardano Blockchain System and its opportunities.
@@ -7299,7 +7299,7 @@ Data exploit
 ,
 
 (
-    242,  -- id
+    404094,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Model ICT Hub for Deprived Students',  -- title
     'How can we motivate deprived young students in the North East region of Ghana to get educated in the present and coming technologies?
@@ -7324,7 +7324,7 @@ Data exploit
 ,
 
 (
-    243,  -- id
+    404090,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Cardano DApp for Rent',  -- title
     'Difficulty in finding accommodation/apartments/flats for rent in Ghana.
@@ -7349,7 +7349,7 @@ Data exploit
 ,
 
 (
-    244,  -- id
+    404076,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Imperative Smart Contracts',  -- title
     'Many programmers are unfamiliar with functional programming languages like Haskell/Plutus. Let''s develop an imperative SC language for them!
@@ -7374,7 +7374,7 @@ Data exploit
 ,
 
 (
-    245,  -- id
+    404029,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Aventuras Zooplanktasticas: Comic',  -- title
     'Young people are the future of ecological sustainability and the social well-being of the Yucatan peninsula.
@@ -7399,7 +7399,7 @@ Data exploit
 ,
 
 (
-    246,  -- id
+    404028,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Format Of Evaluated Project Process',  -- title
     'Every methods almost evaluate Crypto projects subjectively. Therefore, investors will get confusion when they make financial decisions.
@@ -7426,7 +7426,7 @@ According to our experience, we have made a lot of webinars to share our knowled
 ,
 
 (
-    247,  -- id
+    403988,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Catalyst Streaming Guild',  -- title
     'There is a friction in proposers reaching supporters. A lack of reach forces the community into info silos.
@@ -7451,7 +7451,7 @@ According to our experience, we have made a lot of webinars to share our knowled
 ,
 
 (
-    248,  -- id
+    403967,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Wildlife Conservation Pool DApp',  -- title
     'Currently, no DApp exists to support climate conservation or endangered species conservation organizations within Cardano''s ecosystem.
@@ -7476,7 +7476,7 @@ According to our experience, we have made a lot of webinars to share our knowled
 ,
 
 (
-    249,  -- id
+    403932,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Cardano in Burmese',  -- title
     'Lack of official Burmese content . Thus Burmese speakers cannot learn in their native language. There are 51 mill speakers internationally.
@@ -7516,7 +7516,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    250,  -- id
+    403925,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'DAO-NET: DAO Atala Prism DIDs',  -- title
     'Function specific DAOs that provide services to DAOs can form the basis for exponential DID growth however DAOs require a legal framework.
@@ -7541,7 +7541,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    251,  -- id
+    403924,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'FreeLoaderz Token & NFT Distributor',  -- title
     'Token Distribution is difficult to manage and often becomes very expensive for users and the network
@@ -7566,7 +7566,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    252,  -- id
+    403911,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'FreeLoaderz: Load Balancer',  -- title
     'Running worldwide submit API services (for wallet custom node option) at scale requires adding to our existing routing infrastructure
@@ -7591,7 +7591,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    253,  -- id
+    403891,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Haskell Book Vietnamese Translation',  -- title
     'Cardano''s Smart Contract is built on Haskell. But there is no book or document about Haskell for developers in Vietnam
@@ -7616,7 +7616,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    254,  -- id
+    403824,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'ADATOMS HQ Science & DeFi Dec. Ed.',  -- title
     'Most of the community is lacking the basic scientific, logic and Financial abilities to have a healthy participation in the Cardano network
@@ -7641,7 +7641,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    255,  -- id
+    403820,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'JSON API service for developers',  -- title
     'Cardano Blockchain adoption and size increase has resulted in blockchain data search and access require larger and larger servers
@@ -7668,7 +7668,7 @@ Successful delivery of funded proposal from Catalyst Fund 6
 ,
 
 (
-    256,  -- id
+    403815,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Developer Conferences in S Africa',  -- title
     'We hosting developer and ux design conferences in South Africa. We would like to use our platform to team developers about the ecosystem.
@@ -7693,7 +7693,7 @@ Successful delivery of funded proposal from Catalyst Fund 6
 ,
 
 (
-    257,  -- id
+    403811,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'East Africa Cardano Innovation Hub',  -- title
     'The absence of a Coordination Hub and a space for Cardano enthusiasts to collaborate, it is limiting the growth of Cardano in East Africa
@@ -7724,7 +7724,7 @@ https://www.linkedin.com/in/nebiyu-sultan-30775446
 ,
 
 (
-    258,  -- id
+    403809,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'cBilling - Cardano Billing DApp',  -- title
     'Too few tools and dApp from Cardano support retailers & eCommerce. ADA holders need an app for easily retrieving their transaction invoices.
@@ -7751,7 +7751,7 @@ we are creative startups such as Games, Apps, dApps, eCommerce applying blockcha
 ,
 
 (
-    259,  -- id
+    403806,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Tarax: a news and media DAO',  -- title
     'Lets say we got a reddit to run by ourselves. How would we change it in the spirit of Cardano?
@@ -7787,7 +7787,7 @@ I am collaborating with ADAO, a collective dedicated to developing versatile app
 ,
 
 (
-    260,  -- id
+    403803,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'Renovate Catalyst funding mechanism',  -- title
     'Through 7 funds, the number of proposals and the size of fund almost double after each fund, burdening to the Catalyst management team.
@@ -7812,7 +7812,7 @@ I am collaborating with ADAO, a collective dedicated to developing versatile app
 ,
 
 (
-    261,  -- id
+    403802,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Eastern Town Hall Team Operation',  -- title
     'Participating in Catalyst is difficult when you live in the Eastern Hemisphere Time zones where English is not the main language.
@@ -7837,7 +7837,7 @@ I am collaborating with ADAO, a collective dedicated to developing versatile app
 ,
 
 (
-    262,  -- id
+    403795,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'CardanoFeel (Cardano -> Real World)',  -- title
     'Cardano is virtual, there are no other ways to physically feel key metrics (day of epoch, price ) apart from using a phone or computer.
@@ -7871,7 +7871,7 @@ I am collaborating with ADAO, a collective dedicated to developing versatile app
 ,
 
 (
-    263,  -- id
+    403785,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Dubai Cardano Meetup',  -- title
     'Dubai has a large number of young working professionals that are expatriates without pension investment options
@@ -7896,7 +7896,7 @@ I am collaborating with ADAO, a collective dedicated to developing versatile app
 ,
 
 (
-    264,  -- id
+    403756,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Cardano Community Hubs in Taiwan',  -- title
     'There is small interaction among CARDANO community members in Taiwan, and there are few opportunities for face-to-face interaction.
@@ -7929,7 +7929,7 @@ Community Manager of DOG Pool
 ,
 
 (
-    265,  -- id
+    403745,  -- id
     (SELECT row_id FROM objective WHERE id=21 AND event=8), -- objective
     'CA/VCA Treasury for Rapid Funding',  -- title
     'The CA/VCA group has ongoing operational/improvement needs a treasury will sustainably address by enabling the rapid funding of solutions.
@@ -7954,7 +7954,7 @@ Community Manager of DOG Pool
 ,
 
 (
-    266,  -- id
+    403743,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'FIMI-Vietnamese Cardano Talk',  -- title
     'How to raise awareness among Vietnamese about Cardano so that it can be adopted into real life in 2022 and after that?
@@ -7979,7 +7979,7 @@ Community Manager of DOG Pool
 ,
 
 (
-    267,  -- id
+    403708,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'AdaQuest ARENA - Finalize',  -- title
     'Arena mode is currently in Alpha and needs further polishing, balancing & testing to deliver a F2P and NOP2Win gaming experience for players
@@ -8039,7 +8039,7 @@ More info: https://ada-quest.com/about
 ,
 
 (
-    268,  -- id
+    403699,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'User friendly NFT minting feature',  -- title
     'Open source NFT minting scripts are not complete or not user-friendly
@@ -8066,7 +8066,7 @@ Team: 30 years cumulated in software development and project management
 ,
 
 (
-    269,  -- id
+    403695,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     '21st century Agri supply chain',  -- title
     'Agricultural supply chains are broken resulting in poverty for smallholder farmers and environmental degradation.
@@ -8097,7 +8097,7 @@ Team: 30 years cumulated in software development and project management
 ,
 
 (
-    270,  -- id
+    403691,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Lobbying for favorable legislation',  -- title
     'How can Cardano, and blockchain more broadly advance our interests into favorable legislation for the future of the industry and humanity?
@@ -8120,7 +8120,7 @@ Team: 30 years cumulated in software development and project management
 ,
 
 (
-    271,  -- id
+    403681,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Catalyst Facilitators Collective',  -- title
     'There is no training program, and no community of practice, to support ongoing development of good meeting facilitation skills in Catalyst.
@@ -8147,7 +8147,7 @@ Catalyst School is a focus for learning and skills-development in the Catalyst e
 ,
 
 (
-    272,  -- id
+    403662,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Mass Cardano Education for Students',  -- title
     'Education is key to adoption and use of a service. How can we educate students in Northern Ghana about Cardano Ecosystem and its benefits?
@@ -8172,7 +8172,7 @@ Catalyst School is a focus for learning and skills-development in the Catalyst e
 ,
 
 (
-    273,  -- id
+    403653,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'ADATOMS HQ Science & DeFi Dec. Ed.',  -- title
     'Most of the community is lacking the basic scientific, logic and Financial abilities to have a healthy participation of the Cardano protocol
@@ -8197,7 +8197,7 @@ Catalyst School is a focus for learning and skills-development in the Catalyst e
 ,
 
 (
-    274,  -- id
+    403650,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Proposal Management Tools &Services',  -- title
     'How can we achieve the highest potential of human collaboration?
@@ -8220,7 +8220,7 @@ Catalyst School is a focus for learning and skills-development in the Catalyst e
 ,
 
 (
-    275,  -- id
+    403638,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Caricature for Migration',  -- title
     'We are missing some creative ways to reachout to the Ethereum community and onboard them to Cardano
@@ -8245,7 +8245,7 @@ Catalyst School is a focus for learning and skills-development in the Catalyst e
 ,
 
 (
-    276,  -- id
+    403636,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'United Caricature',  -- title
     'There is not enough creative ways that connect between chains and unite them to grow mass adoption
@@ -8270,7 +8270,7 @@ Catalyst School is a focus for learning and skills-development in the Catalyst e
 ,
 
 (
-    277,  -- id
+    403633,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'NGO transparency',  -- title
     'There is a lack of transparency regarding fund transfer to NGOs and impact on the ground. Carbon offsetting is an example of it.
@@ -8303,7 +8303,7 @@ Strong NGO network
 ,
 
 (
-    278,  -- id
+    403621,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Contributor Infrastructure Analysis',  -- title
     'Contributors need initial systems for product development workflows and governance to most effectively function and collaborate
@@ -8328,7 +8328,7 @@ Strong NGO network
 ,
 
 (
-    279,  -- id
+    403603,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Sustainable Energy For All Africa',  -- title
     'There is an urgent need for clean energy; our new hydro power system will be an evolution for energy generation and prosperity for Africa
@@ -8353,7 +8353,7 @@ Strong NGO network
 ,
 
 (
-    280,  -- id
+    403596,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Web3Domains.Auction',  -- title
     'The Digital Revolution is here, "Web3 Blockchain Apps" it is up to us to make it a reality for mass adoption.
@@ -8378,7 +8378,7 @@ Strong NGO network
 ,
 
 (
-    281,  -- id
+    403575,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Funding Categories Analysis',  -- title
     'The challenge setting process needed thorough analysis to make suggestions on how to improve funding categorisation
@@ -8403,7 +8403,7 @@ Strong NGO network
 ,
 
 (
-    282,  -- id
+    403562,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Catalyst Circle - Funding Mechanism',  -- title
     'Funding from Project Catalyst requires several months before funds are available. Critical community initiatives need faster funding.
@@ -8428,7 +8428,7 @@ Strong NGO network
 ,
 
 (
-    283,  -- id
+    403552,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'NFT Speakeazy Hospitality Growth',  -- title
     'The NFT Speakeazy mission is to help onboard the restaurant community and its patrons into Cardano Community. Combining both communities.
@@ -8458,7 +8458,7 @@ The NFTSpeakEazys founder and CEO Yuki IRL name is Shem Baiei ABOC NCLE. Certi
 ,
 
 (
-    284,  -- id
+    403551,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Circle Governance & Administration',  -- title
     'The overall success of the Catalyst Circle is threatened by a lack of consistent and sufficient funding to support its operations.
@@ -8483,7 +8483,7 @@ The NFTSpeakEazys founder and CEO Yuki IRL name is Shem Baiei ABOC NCLE. Certi
 ,
 
 (
-    285,  -- id
+    403530,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Open Certification and Traceability',  -- title
     'Most of blockchain certification and traceability solutions are private, permissioned, there is a lack of research in common NFTs standards
@@ -8510,7 +8510,7 @@ E.C : Web developer
 ,
 
 (
-    286,  -- id
+    403485,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Cardano Innovator''s Story',  -- title
     'Today, The biggest problem with Cardano projects is a lack of information outlining stories of projects and technologies building on Cardano
@@ -8535,7 +8535,7 @@ E.C : Web developer
 ,
 
 (
-    287,  -- id
+    403484,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'TADATek Insights',  -- title
     'Our mission is to bring the most comprehensive knowledge about Cardano to the community in Vietnam.
@@ -8567,7 +8567,7 @@ E.C : Web developer
 ,
 
 (
-    288,  -- id
+    403464,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Clinical trials patient recruitment',  -- title
     '86% of clinical trials extended by months @ daily cost of $60k & 25% of trials fail to meet recruitment targets due to sub-optimal solutions
@@ -8592,7 +8592,7 @@ E.C : Web developer
 ,
 
 (
-    289,  -- id
+    403440,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Money Remittance and Lending',  -- title
     'International money transfers are costly and do not leverage local remitters in the recipients'' countries.
@@ -8617,7 +8617,7 @@ E.C : Web developer
 ,
 
 (
-    290,  -- id
+    403380,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Community Advisor Improvements',  -- title
     'Community Advisors are an evolving key role of Project Catalyst and need a place and budget to submit proposals to improve their performance
@@ -8640,7 +8640,7 @@ E.C : Web developer
 ,
 
 (
-    291,  -- id
+    403307,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'CaricatorADA (CaricatureADA)',  -- title
     'Cardano and its community is lacking creative and unique ways to promote Cardano, its philosophy and core values at scale.
@@ -8665,7 +8665,7 @@ E.C : Web developer
 ,
 
 (
-    292,  -- id
+    403271,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'SalmonNation Decentralized Alliance',  -- title
     'The Salmon Nation bioregion needs a hub to connect people to collaborate on blockchain solutions for challenges in this area of the world.
@@ -8690,7 +8690,7 @@ E.C : Web developer
 ,
 
 (
-    293,  -- id
+    403260,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Catalyst Impact Accelerator',  -- title
     'How do we accelerate impact projects that seek to change the world? How do we attract Impact investors, projects, and teams to Cardano?
@@ -8713,7 +8713,7 @@ E.C : Web developer
 ,
 
 (
-    294,  -- id
+    403249,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Collaboration for Governance',  -- title
     'How can the Catalyst community develop its governance capability, and its readiness for governance to move from IOG to the community itself?
@@ -8736,7 +8736,7 @@ E.C : Web developer
 ,
 
 (
-    295,  -- id
+    403247,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Open Source Collaboration Platform',  -- title
     'In Catalyst, We skip the first steps in Collaboration! We fail to collect community intentions & skills for building Catalyst Proposals
@@ -8767,7 +8767,7 @@ Deep experience with Cross-Chain Ecosystems: Ethereum-Dfinity-EOSIO-Proton
 ,
 
 (
-    296,  -- id
+    403244,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Cardano learning needs assessment',  -- title
     'New users in Cardano have trouble knowing what to learn and where to get help. Resource development and availability tend to be random.
@@ -8792,7 +8792,7 @@ Deep experience with Cross-Chain Ecosystems: Ethereum-Dfinity-EOSIO-Proton
 ,
 
 (
-    297,  -- id
+    403205,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'CardanoOutreach-fund4/6/7 winner',  -- title
     'We need to reach out to university and college students and graduates to raise awareness of Cardano and the opportunities that exist.',  -- summary
@@ -8813,7 +8813,7 @@ Deep experience with Cross-Chain Ecosystems: Ethereum-Dfinity-EOSIO-Proton
 ,
 
 (
-    298,  -- id
+    403182,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Wildlife Conservation NFTs',  -- title
     'Numbers of endangered species continue to rise and no easy way exists to use NFTs to support wildlife conservation in the Cardano ecosystem.
@@ -8838,7 +8838,7 @@ Deep experience with Cross-Chain Ecosystems: Ethereum-Dfinity-EOSIO-Proton
 ,
 
 (
-    299,  -- id
+    403175,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Cardano Icons for consistent design',  -- title
     'Cardano and Catalyst need quality unifying open icons.
@@ -8868,7 +8868,7 @@ Lobo is a trained illustrative artist and has worked on concept art for TC.
 ,
 
 (
-    300,  -- id
+    403167,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Miscellaneous',  -- title
     'How do we create a space for brilliant ideas and projects that do not fit any of the other current challenges?
@@ -8891,7 +8891,7 @@ Lobo is a trained illustrative artist and has worked on concept art for TC.
 ,
 
 (
-    301,  -- id
+    403160,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Community Driven Volunteering',  -- title
     'A large Majority of Current Volunteer programs do not offer help where it is truly needed by locals, we want to change this. and for cheaper',  -- summary
@@ -8912,7 +8912,7 @@ Lobo is a trained illustrative artist and has worked on concept art for TC.
 ,
 
 (
-    302,  -- id
+    403110,  -- id
     (SELECT row_id FROM objective WHERE id=21 AND event=8), -- objective
     'Incremental CA assessments',  -- title
     'Time available in the Assess stage alone is maybe not enough to garner a larger assessment rate which are also of high quality.
@@ -8942,7 +8942,7 @@ I have 10 years of professional experience in full-stack web development.
 ,
 
 (
-    303,  -- id
+    403106,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Open ISPO',  -- title
     'ISPO or other forms of ISO should be renovated to support network decentralization and sustainability
@@ -8967,7 +8967,7 @@ I have 10 years of professional experience in full-stack web development.
 ,
 
 (
-    304,  -- id
+    403096,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Ghana Youth Onboarding Outreach',  -- title
     'Most of the productive youth in Ghana are not aware of blockchain technology and its opportunities. Cardano can support their onboarding.
@@ -8992,7 +8992,7 @@ I have 10 years of professional experience in full-stack web development.
 ,
 
 (
-    305,  -- id
+    403070,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'PLUTUS FOR DEVS IN SPANISH',  -- title
     'In LatinAmerica, too much Cardano general info, but too little in-depth technical knowledge. We need to guide Latindevs to the substance????
@@ -9017,7 +9017,7 @@ I have 10 years of professional experience in full-stack web development.
 ,
 
 (
-    306,  -- id
+    403053,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Give Maasai Pastoralists DiD',  -- title
     'Pastoralist Maasai are denied the right to an ID card for years due to punitive vetting procedures imposed on them
@@ -9055,7 +9055,7 @@ Videographers/Photographers, writers, editors, graphic designers, sound managers
 ,
 
 (
-    307,  -- id
+    403012,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Project Monarch - GoingUP',  -- title
     'We are solving problems linked to pseudonymous identity, facilitating collaboration & improving accountability and trustworthiness in web3.
@@ -9080,7 +9080,7 @@ Videographers/Photographers, writers, editors, graphic designers, sound managers
 ,
 
 (
-    308,  -- id
+    403011,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Impact Finance Regulatory Sandbox',  -- title
     'Financial market regulations aim to protect investors but make financing of smaller social and environmental impact investments expensive.
@@ -9105,7 +9105,7 @@ Videographers/Photographers, writers, editors, graphic designers, sound managers
 ,
 
 (
-    309,  -- id
+    403009,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Hub in Guam, USA',  -- title
     'Guam, USA is where America''s day begins. There is little awareness of Cardano in this beautiful island.
@@ -9130,7 +9130,7 @@ Videographers/Photographers, writers, editors, graphic designers, sound managers
 ,
 
 (
-    310,  -- id
+    402965,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     '360 Development Launchpad',  -- title
     'Proposals are random many good ideas with trouble communicating and execution.',  -- summary
@@ -9151,7 +9151,7 @@ Videographers/Photographers, writers, editors, graphic designers, sound managers
 ,
 
 (
-    311,  -- id
+    402941,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Resources for Refugees: Ukraine',  -- title
     'Three million refugees have fled Ukraine. There are 82 million displaced people worldwide: 50% lack IDs, 80% lack adequate food & shelter.
@@ -9176,7 +9176,7 @@ Videographers/Photographers, writers, editors, graphic designers, sound managers
 ,
 
 (
-    312,  -- id
+    402914,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Migrating from ETH: Newcomer Setup',  -- title
     'There is no landing page to help translate Eth concepts, tech, philosophies, and choices to Cardano''s - for users and businesses
@@ -9201,7 +9201,7 @@ Videographers/Photographers, writers, editors, graphic designers, sound managers
 ,
 
 (
-    313,  -- id
+    402898,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'One Vote',  -- title
     'Voting has many issues including trust. There is not an easy way to come to a fully trusted consensus off-chain.',  -- summary
@@ -9222,7 +9222,7 @@ Videographers/Photographers, writers, editors, graphic designers, sound managers
 ,
 
 (
-    314,  -- id
+    402891,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'CommunityGrowthAcceleratorDAO',  -- title
     'Mentoring & technical assistance to (social) entrepreneurs is lacking, support from centralized support systems ineffective & poorly scaling
@@ -9247,7 +9247,7 @@ Videographers/Photographers, writers, editors, graphic designers, sound managers
 ,
 
 (
-    315,  -- id
+    402885,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Nurturing Ideas & Teams',  -- title
     'How can we encourage new ideas and teams to form and bring new innovations or support to the ecosystem?
@@ -9270,7 +9270,7 @@ Videographers/Photographers, writers, editors, graphic designers, sound managers
 ,
 
 (
-    316,  -- id
+    402856,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Digital hub for NGOs & charities',  -- title
     'With the crisis in Ukraine we''re seeing once more that many Cardano people want to help via donations, but NGOs aren''t connected to Cardano.',  -- summary
@@ -9293,7 +9293,7 @@ We set up a new stake pool- aiming at supporting NGO''s.', -- relevant experienc
 ,
 
 (
-    317,  -- id
+    402831,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'Proposal Translation with Human QA',  -- title
     'Proposal details & breakdowns are only available in English, excluding non-english speaking communities from participating in Auditing',  -- summary
@@ -9314,7 +9314,7 @@ We set up a new stake pool- aiming at supporting NGO''s.', -- relevant experienc
 ,
 
 (
-    318,  -- id
+    402823,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'LINKING PEOPLE TO THE FARM',  -- title
     'How to verify the standard of care to animals and new owners.',  -- summary
@@ -9335,7 +9335,7 @@ We set up a new stake pool- aiming at supporting NGO''s.', -- relevant experienc
 ,
 
 (
-    319,  -- id
+    402760,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Cross-Chain Impact Lead Generator',  -- title
     'The impact of blockchain tech is integral to Cardano & Charles'' vision, but collaboration with other chains is relatively limited.
@@ -9360,7 +9360,7 @@ We set up a new stake pool- aiming at supporting NGO''s.', -- relevant experienc
 ,
 
 (
-    320,  -- id
+    402743,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Automated funding catalyst projects',  -- title
     'The Catalyst support team is funding proposals manually, This mechanism requires a lot of time and effort
@@ -9385,7 +9385,7 @@ We set up a new stake pool- aiming at supporting NGO''s.', -- relevant experienc
 ,
 
 (
-    321,  -- id
+    402729,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'ZiberBugs NFT Autobattler game',  -- title
     'The Cardano Gaming ecosystem is in dire need of interesting interactive and immersive Play to Earn games.
@@ -9430,7 +9430,7 @@ Marketing: 15 years
 ,
 
 (
-    322,  -- id
+    402728,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano India Community Meetups',  -- title
     'India being a major tech hub, there is a lack of awareness about the Cardano ecosystem and how one can get involved.
@@ -9455,7 +9455,7 @@ Marketing: 15 years
 ,
 
 (
-    323,  -- id
+    402689,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Build out ERGO Pool Infrastructure',  -- title
     'We would like to create a stake pool that allows you to stake your Ada and earn the Ergo token.',  -- summary
@@ -9478,7 +9478,7 @@ Blockchain developer with 2 years of experience', -- relevant experience
 ,
 
 (
-    324,  -- id
+    402687,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'CNFTs for afforestation in India',  -- title
     'Crowdfunded resource mobilization for afforestation is scarce in India. It lacks an engaging platform for community involvement.
@@ -9503,7 +9503,7 @@ Blockchain developer with 2 years of experience', -- relevant experience
 ,
 
 (
-    325,  -- id
+    402664,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Gender Unicorns CNFT card game',  -- title
     'There is a need for interactive CNFT games with a strong social impact.
@@ -9528,7 +9528,7 @@ Blockchain developer with 2 years of experience', -- relevant experience
 ,
 
 (
-    326,  -- id
+    402656,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Open Source Translate 2 Earn Webapp',  -- title
     'There is no Open Source crowdsourcing translation tool. All Cardano websites & communities need translation work & a way to pay translators.',  -- summary
@@ -9549,7 +9549,7 @@ Blockchain developer with 2 years of experience', -- relevant experience
 ,
 
 (
-    327,  -- id
+    402626,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'KodeKlash Hackathons',  -- title
     'Although Cardano has risen up to an established smart contract platform, the free developer cohort are still lagging behind.
@@ -9574,7 +9574,7 @@ Blockchain developer with 2 years of experience', -- relevant experience
 ,
 
 (
-    328,  -- id
+    402618,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'No more rug pull',  -- title
     'NFT developers are over promising on their road map to gain interest from investors and attempting rug pull to steal money from people.',  -- summary
@@ -9597,7 +9597,7 @@ It seems people have accepted rug pull as the part of crypto journey. Projects c
 ,
 
 (
-    329,  -- id
+    402605,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Web3 school for India',  -- title
     'New developers lack access to cost effective solution to get trained and become self sufficient to deploy their apps on Cardano.
@@ -9631,7 +9631,7 @@ Global - Techstars- Barclays Accelerator, SOSV Accelerator
 ,
 
 (
-    330,  -- id
+    402601,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Liverpool Cardano Philosophy Hub',  -- title
     'There is a lack of philosophical discussion at community level about Cardano, so an opportunity to engage people is being missed.
@@ -9658,7 +9658,7 @@ Liverpool PIPs has been catalysing working-class engagement with philosophy for 
 ,
 
 (
-    331,  -- id
+    402572,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Reference Inputs SDK ? MLabs+Orcfax',  -- title
     'Reference inputs (CIP-31) will address Cardano''s "concurrency problem" but there are no guidelines on how best to implement this feature.
@@ -9683,7 +9683,7 @@ Liverpool PIPs has been catalysing working-class engagement with philosophy for 
 ,
 
 (
-    332,  -- id
+    402560,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'NFT Community & Ecosystem',  -- title
     'How can we support effective and impactful projects and initiatives to build and support the NFT Ecosystem and Community',  -- summary
@@ -9704,7 +9704,7 @@ Liverpool PIPs has been catalysing working-class engagement with philosophy for 
 ,
 
 (
-    333,  -- id
+    402528,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Empower 400 marginalized girls',  -- title
     'These girls and young women have limited life chances due to forced early marriage, child labor and gender based violence
@@ -9729,7 +9729,7 @@ Liverpool PIPs has been catalysing working-class engagement with philosophy for 
 ,
 
 (
-    334,  -- id
+    402519,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Educate, Innovate, Develop',  -- title
     'How can we expand the boundaries of Cardano towards basic, academic, informal, and community education?',  -- summary
@@ -9750,7 +9750,7 @@ Liverpool PIPs has been catalysing working-class engagement with philosophy for 
 ,
 
 (
-    335,  -- id
+    402487,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'WADA Qualitative Audit Pilot',  -- title
     'Current proposal auditing is weighted towards the quantitative, which prevents WADA capturing a complete picture of its work.
@@ -9777,7 +9777,7 @@ WADA delivers groundbreaking projects in Africa to engage communities with Carda
 ,
 
 (
-    336,  -- id
+    402486,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Cardano''s Footprint in Ethiopia',  -- title
     'Cardano''s impact in Ethiopia is not well represented due to lack of proper narrative and showcasing what the flagship project is improving.
@@ -9805,7 +9805,7 @@ WADA delivers groundbreaking projects in Africa to engage communities with Carda
 ,
 
 (
-    337,  -- id
+    402471,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Curb Crime by capturing Data',  -- title
     'Motorbike riders have recently been linked to a wave of criminal activity in Kenya ranging from Robbery with violence to Sexual assaults.
@@ -9843,7 +9843,7 @@ More than 20 years Experience in project management teams and product developmen
 ,
 
 (
-    338,  -- id
+    402385,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     '??Regulation-as-code for DApps',  -- title
     'Nation Building DApps will need to comply with regulations that are not yet available ''as code'' consumable by humans or machines.
@@ -9868,7 +9868,7 @@ More than 20 years Experience in project management teams and product developmen
 ,
 
 (
-    339,  -- id
+    402384,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Marketing & Community Development',  -- title
     'Catalyst has several diverse challenges to develop Cardano but lacks a Marketing Challenge. Is the lack of focus hindering Cardano Growth?
@@ -9891,7 +9891,7 @@ More than 20 years Experience in project management teams and product developmen
 ,
 
 (
-    340,  -- id
+    402357,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Self-Sovereign Identity',  -- title
     'How can we make Cardano a leader in the Self-Sovereign Identity ecosystem?
@@ -9914,7 +9914,7 @@ More than 20 years Experience in project management teams and product developmen
 ,
 
 (
-    341,  -- id
+    402301,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'cReport - Catalyst analyzer & KPIs',  -- title
     'Cardano, external users need quality reports, KPIs to have insightful, actionable data of funded proposals and general funds data.
@@ -9939,7 +9939,7 @@ More than 20 years Experience in project management teams and product developmen
 ,
 
 (
-    342,  -- id
+    402231,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Plutus Pioneers Upgraded',  -- title
     'The Plutus Pioneer Program is great, but is difficult to follow and lacks depth of exercises and grading
@@ -9964,7 +9964,7 @@ More than 20 years Experience in project management teams and product developmen
 ,
 
 (
-    343,  -- id
+    402220,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'East African Catalyst developers',  -- title
     'The developer community in East Africa still needs to be built, incentivized and motivated to build on Cardano.
@@ -9989,7 +9989,7 @@ More than 20 years Experience in project management teams and product developmen
 ,
 
 (
-    344,  -- id
+    402180,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'ADA Pay Plugin - Wordpress/Laravel',  -- title
     'There is no high quality WordPress plugin for receiving ADA payments. 1/4 of all websites are built on WordPress, more than 2M on Laravel',  -- summary
@@ -10010,7 +10010,7 @@ More than 20 years Experience in project management teams and product developmen
 ,
 
 (
-    345,  -- id
+    402143,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'Auditing & Project Mgmt. via Kanban',  -- title
     'Auditing Catalyst Proposals and Projects is extremely difficult without Project Management Office Tools and Project Management Training
@@ -10048,7 +10048,7 @@ www.linkedin.com/in/dimka5
 ,
 
 (
-    346,  -- id
+    402129,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Catalyst Swarm Operations',  -- title
     'The Catalyst Community needs open spaces to network and connect ideas and projects as well to discuss and participate in Catalyst governance
@@ -10073,7 +10073,7 @@ www.linkedin.com/in/dimka5
 ,
 
 (
-    347,  -- id
+    402091,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Cardano for Cities [C4C]',  -- title
     'How do we deploy Cardano to Cities with urban-scale initiatives/projects in developing countries in the next 12 months?
@@ -10096,7 +10096,7 @@ www.linkedin.com/in/dimka5
 ,
 
 (
-    348,  -- id
+    402050,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'PDF - Proud Dirt Farmers - a DAO',  -- title
     'There are 570 million Farms globally. Many are too small to be awarded carbon credits. How can Cardano blockchain help global warming?
@@ -10121,7 +10121,7 @@ www.linkedin.com/in/dimka5
 ,
 
 (
-    349,  -- id
+    402044,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'CNFT Taco Tuesday Food Truck',  -- title
     'The current problem is there are not enough in-person cross chain collaboration and on-boarding for Cardano.
@@ -10166,7 +10166,7 @@ JCrypto YouTube/7.67K subscribers
 ,
 
 (
-    350,  -- id
+    402020,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'OnChainUniversity - Free Education',  -- title
     'Pathways for learning about blockchain and cryptocurrency are very chain-specific, and often do not promote cross-chain collaboration.
@@ -10191,7 +10191,7 @@ JCrypto YouTube/7.67K subscribers
 ,
 
 (
-    351,  -- id
+    402016,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Web3 Commerce and Finance dApp',  -- title
     'No way exists for decentralized trading of physical goods, and businesses rely entirely on central financial services for global commerce.',  -- summary
@@ -10216,7 +10216,7 @@ Adam Sabotka- web3 and full stack developer.', -- relevant experience
 ,
 
 (
-    352,  -- id
+    402006,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'ADAxie Eternity in Africa',  -- title
     'Bring the Axie Infinity success to Cardano enriching the African Continent through Play2Earn Gaming. Utilise Cardano to pivot to Learn2Earn.',  -- summary
@@ -10237,7 +10237,7 @@ Adam Sabotka- web3 and full stack developer.', -- relevant experience
 ,
 
 (
-    353,  -- id
+    401999,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Anime NFT Game - East Asian centric',  -- title
     'Current crypto games are very Western centric. It is imperative to involve the East Asian''s involvement in achieving wider adoption
@@ -10267,7 +10267,7 @@ Note the video below is from previous funding where proposed budget is amended d
 ,
 
 (
-    354,  -- id
+    401951,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Cross-Chain Connector|Search Engine',  -- title
     'Determining official project assets and how to integrate is a challenge. Finding the correct verified APIs, processes, and contacts is hard.
@@ -10292,7 +10292,7 @@ Note the video below is from previous funding where proposed budget is amended d
 ,
 
 (
-    355,  -- id
+    401905,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Cardano based data collection tool',  -- title
     'Because of politics and capacity, statistics in Africa are inaccurate. This creates erroneous policy designs resulting in economic crises.
@@ -10317,7 +10317,7 @@ Note the video below is from previous funding where proposed budget is amended d
 ,
 
 (
-    356,  -- id
+    401899,  -- id
     (SELECT row_id FROM objective WHERE id=5 AND event=8), -- objective
     'A region-based sharded network',  -- title
     'Increasing the block size or reducing the block creation cycle cannot solve the scalability issue.
@@ -10340,7 +10340,7 @@ A network-based sharding is necessary.',  -- summary
 ,
 
 (
-    357,  -- id
+    401887,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Localize iohk.io for vietnamese',  -- title
     'Strategic and technical information from IOHK website (iohk.io) needs to be conveyed to the Vietnamese community in a friendly way.
@@ -10365,7 +10365,7 @@ A network-based sharding is necessary.',  -- summary
 ,
 
 (
-    358,  -- id
+    401884,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Content & Insights: Multi-Channel',  -- title
     'More people must be exposed to the excitement, innovation, & positive community in Catalyst. This will lead to growth & participation!
@@ -10390,7 +10390,7 @@ A network-based sharding is necessary.',  -- summary
 ,
 
 (
-    359,  -- id
+    401827,  -- id
     (SELECT row_id FROM objective WHERE id=5 AND event=8), -- objective
     'A Scalable Service For NFT Utility',  -- title
     'Creators and merchants alike face a high tech barrier to adding utility to native tokens, and much code is reinvented by each project.',  -- summary
@@ -10411,7 +10411,7 @@ A network-based sharding is necessary.',  -- summary
 ,
 
 (
-    360,  -- id
+    401765,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Real Journalism = Cardano Insights',  -- title
     'Traditional news often misses the point; online pundits vary in quality and accessibility. Cardano deserves quality research and journalism.
@@ -10436,7 +10436,7 @@ A network-based sharding is necessary.',  -- summary
 ,
 
 (
-    361,  -- id
+    401736,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Title = $$$, Category',  -- title
     'How can using a "tag" and including the Request for Funding amount in the title assist in future campaigns?',  -- summary
@@ -10457,7 +10457,7 @@ A network-based sharding is necessary.',  -- summary
 ,
 
 (
-    362,  -- id
+    401717,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'P2P Smart Contract Interaction',  -- title
     'P2P smart contracts require parties to agree on decisions made & executed
@@ -10482,7 +10482,7 @@ A network-based sharding is necessary.',  -- summary
 ,
 
 (
-    363,  -- id
+    401713,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Catalyst Africa Town Hall (CATH)',  -- title
     'Cardano Community in Africa needs space to connect with project catalysts and be able to engage, network and discuss within the ecosystem.
@@ -10507,7 +10507,7 @@ A network-based sharding is necessary.',  -- summary
 ,
 
 (
-    364,  -- id
+    401709,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Hub Indonesia-Video Series',  -- title
     'Indonesians prefer simple visual infographics through videos to learn about Cardano in local language - Bahasa Indonesia
@@ -10537,7 +10537,7 @@ Cardano Community : part of Eastern Town Hall Indonesia team, Cardano Community 
 ,
 
 (
-    365,  -- id
+    401700,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'NFTPass: Atala DID Integration',  -- title
     'Passes for businesses and events are often tied to some form of Identity verification such as age or name & affiliation etc
@@ -10562,7 +10562,7 @@ Cardano Community : part of Eastern Town Hall Indonesia team, Cardano Community 
 ,
 
 (
-    366,  -- id
+    401668,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'LOOZR',  -- title
     'Loozr is a cryptocurrency-powered music streaming platform that allows everyone to invest in and profit from the success of artists.',  -- summary
@@ -10583,7 +10583,7 @@ Cardano Community : part of Eastern Town Hall Indonesia team, Cardano Community 
 ,
 
 (
-    367,  -- id
+    401645,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Governance Praxis',  -- title
     'What governance experiments can we try, what knowledge can we share, and what forms of organization will emerge from this collective effort?
@@ -10606,7 +10606,7 @@ Cardano Community : part of Eastern Town Hall Indonesia team, Cardano Community 
 ,
 
 (
-    368,  -- id
+    401628,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'Transparancy in Campaign Financing',  -- title
     '"Dark Money" in political campaigns throughout the entire world runs in exact opposition to the entire ethos of Decentralization.',  -- summary
@@ -10629,7 +10629,7 @@ I''ve added what I consider to be the best summary of my relevant experience in 
 ,
 
 (
-    369,  -- id
+    401616,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Bridge Builders Operations',  -- title
     'Projects can be accelerated and improved with timely mentoring. Gaining access to mentors with strong Catalyst experience is difficult.
@@ -10654,7 +10654,7 @@ I''ve added what I consider to be the best summary of my relevant experience in 
 ,
 
 (
-    370,  -- id
+    401558,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Charity DAO',  -- title
     'The world needs help. Non profits could benefit from using blockchain tech in so many ways, not just for accepting crypto.',  -- summary
@@ -10675,7 +10675,7 @@ I''ve added what I consider to be the best summary of my relevant experience in 
 ,
 
 (
-    371,  -- id
+    401505,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Medical Research based ADA',  -- title
     'Medical research nowadays are very centralized
@@ -10704,7 +10704,7 @@ My wife is chronically ill for the last 13 years. yet have been diagnosed.', -- 
 ,
 
 (
-    372,  -- id
+    401497,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Cost of listing on an exchange.',  -- title
     'The cost of listing on an exchange platform is very expensive today, and because of this, many projects cannot be developed.
@@ -10739,7 +10739,7 @@ https://www.wethiox.io
 ,
 
 (
-    373,  -- id
+    401494,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Online Makerspace',  -- title
     'There are no platform that puts the Maker in the front seat around their ideas, or what a product have been used for after it is sold.',  -- summary
@@ -10767,7 +10767,7 @@ Current team;
 ,
 
 (
-    374,  -- id
+    401493,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'School Boards as Verifiers of DIDs',  -- title
     'Adopting DIDs involves trusting its issuer. Issuers in turn rely on being members of established networks, leading to fragmentation of DIDs
@@ -10797,7 +10797,7 @@ Current team;
 ,
 
 (
-    375,  -- id
+    401488,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Catalyst HeartBeat',  -- title
     'Long form content requires more time and energy to investigate and digest than many members of Project Catalyst can commit to regularly.
@@ -10824,7 +10824,7 @@ Peter - Project Management, Driving Catalyst, SWARM Veteran & CC Admin Secretary
 ,
 
 (
-    376,  -- id
+    401485,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Fundraising platform for NGO''s',  -- title
     'Funding initiatives lack transparency and people are suspicious when donating as they dont know how their money will be put to use.
@@ -10849,7 +10849,7 @@ Peter - Project Management, Driving Catalyst, SWARM Veteran & CC Admin Secretary
 ,
 
 (
-    377,  -- id
+    401445,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'ADIUVAT: Find your place.',  -- title
     'Sedentary digital user, content consumer, and little purchasing power: replaces life situations that strengthen the human spirit as juncture
@@ -10874,7 +10874,7 @@ Peter - Project Management, Driving Catalyst, SWARM Veteran & CC Admin Secretary
 ,
 
 (
-    378,  -- id
+    401428,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Boost Personal & Business Adoption',  -- title
     'The rate of adoption of decentralized ID & Verifiable Credentials is limited by the amount of people who have a good user experience.
@@ -10907,7 +10907,7 @@ Peter - Project Management, Driving Catalyst, SWARM Veteran & CC Admin Secretary
 ,
 
 (
-    379,  -- id
+    401423,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Carbonno - Carbon Exchange dApp',  -- title
     'Existing web3 approaches do not offer an easy-to-use way of buying/selling carbon credits or are limited to reforestation projects only.
@@ -10932,7 +10932,7 @@ Peter - Project Management, Driving Catalyst, SWARM Veteran & CC Admin Secretary
 ,
 
 (
-    380,  -- id
+    401391,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Credentials and P2PDecentralized ID',  -- title
     'Peer to Peer Community Identity can Accelerate onboarding for adoption for self verified groups. Tools need integration pathway
@@ -10957,7 +10957,7 @@ Peter - Project Management, Driving Catalyst, SWARM Veteran & CC Admin Secretary
 ,
 
 (
-    381,  -- id
+    401390,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Tinypesa',  -- title
     'https://tinypesa.com was developed less than 6 months ago to facilitate free transactions within East Africa and facilitate transactions.',  -- summary
@@ -10978,7 +10978,7 @@ Peter - Project Management, Driving Catalyst, SWARM Veteran & CC Admin Secretary
 ,
 
 (
-    382,  -- id
+    401357,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'A People''s Cadastre in Mozambique ?',  -- title
     'The rural poor in Mozambique do not have an accessible and affordable way to assert their land rights using government systems.
@@ -11003,7 +11003,7 @@ Peter - Project Management, Driving Catalyst, SWARM Veteran & CC Admin Secretary
 ,
 
 (
-    383,  -- id
+    401322,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Universal Basic Income DAO',  -- title
     'Legacy financial and identity infrastructure is too difficult to navigate, expensive, and censorable for us to provide a truly global UBI.',  -- summary
@@ -11024,7 +11024,7 @@ Peter - Project Management, Driving Catalyst, SWARM Veteran & CC Admin Secretary
 ,
 
 (
-    384,  -- id
+    401313,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'CNFT Festival Japan Meets the West',  -- title
     'There are language and cultural gaps to adopting Cardano. The best way to bridge cultural and language barriers is through creating NFT art
@@ -11059,7 +11059,7 @@ organizer of CNFT Community
 ,
 
 (
-    385,  -- id
+    401310,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Hub-Complex Setup',  -- title
     'Lack of exposure leaves young entrepreneurs and students not able to capitalize on their backgrounds to get introduced to Cardano.
@@ -11084,7 +11084,7 @@ organizer of CNFT Community
 ,
 
 (
-    386,  -- id
+    401307,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'The Power of Sovereignty at Birth',  -- title
     'Government issued birth documentation limits a newborns potential
@@ -11109,7 +11109,7 @@ organizer of CNFT Community
 ,
 
 (
-    387,  -- id
+    401297,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Tunisian Video Creation for N-A',  -- title
     'Cardano adoption is lacking in North-Africa. No reach is done on community education and engagement because of cultural barriers.',  -- summary
@@ -11130,7 +11130,7 @@ organizer of CNFT Community
 ,
 
 (
-    388,  -- id
+    401296,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'OSDE: Open Source Dev Ecosystem',  -- title
     'How can we ensure that the Cardano Ecosystem is built on a \*community framework\*, \*equally accessible to all\*, that allows a \*sustainable growth\*?
@@ -11153,7 +11153,7 @@ organizer of CNFT Community
 ,
 
 (
-    389,  -- id
+    401291,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Perma-music rmNFT Marketplace',  -- title
     'Musicians and Cardano lack a versatile music marketplace which permanently locks original files and gives musicians access to this market
@@ -11183,7 +11183,7 @@ Team: 30 years cumulated in software development and project management
 ,
 
 (
-    390,  -- id
+    401288,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Rythmeet:P2P music network platform',  -- title
     'Music is not accessible to all and Cardano lacks attracting people from outside the crypto bubble.
@@ -11210,7 +11210,7 @@ Team: 30 years cumulated in software development and project management
 ,
 
 (
-    391,  -- id
+    401176,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Renovating Catalyst Governance',  -- title
     'How can we develop a governance mechanism for Catalyst to attract great proposals in order to bring the best value to Cardano ecosystem?
@@ -11233,7 +11233,7 @@ Team: 30 years cumulated in software development and project management
 ,
 
 (
-    392,  -- id
+    401150,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'NFTPass: NFT Ticketing Solution',  -- title
     'Fake Ticket sales for sports, music & travel cost the public millions of pounds every year in the UK
@@ -11258,7 +11258,7 @@ Team: 30 years cumulated in software development and project management
 ,
 
 (
-    393,  -- id
+    401131,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Phygital Market for Spiritual Art',  -- title
     'Spiritual art is a closed community existing in physical form. Artists are reluctant for their work to be displayed next to indecent images',  -- summary
@@ -11279,7 +11279,7 @@ Team: 30 years cumulated in software development and project management
 ,
 
 (
-    394,  -- id
+    401127,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'NFT Multiverse Marketplace',  -- title
     'There is a lack of integrated NFT to content solutions.
@@ -11304,7 +11304,7 @@ Team: 30 years cumulated in software development and project management
 ,
 
 (
-    395,  -- id
+    401124,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Checkpoint Learning and Media',  -- title
     'There is a lack of well established and established media projects with focus and use-case on DLT/Blockchain technology.
@@ -11329,7 +11329,7 @@ Team: 30 years cumulated in software development and project management
 ,
 
 (
-    396,  -- id
+    401122,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Information Centre',  -- title
     'Cardano/Catalyst related materials are not localized for the African context, access to such materials is not known to majority of Africans
@@ -11354,7 +11354,7 @@ Team: 30 years cumulated in software development and project management
 ,
 
 (
-    397,  -- id
+    401118,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Cardano Hackathon in Argentina',  -- title
     '\* Plutus is a new Smart Contracts programming language that few programmers have mastered.
@@ -11378,7 +11378,7 @@ Team: 30 years cumulated in software development and project management
 ,
 
 (
-    398,  -- id
+    401114,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Operation Clean you Frontage .',  -- title
     'Failure to comply with government directive on "operation clean your frontage.',  -- summary
@@ -11401,7 +11401,7 @@ Mr. Issifu Suraju Awidana ( a Hospital Administrator but has three years teachin
 ,
 
 (
-    399,  -- id
+    401105,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'The Africa Catalyst School',  -- title
     'Africa is not actively engaged in Cardano programs/activities of the Catalyst School. Africa oriented platform will drive up participation.
@@ -11426,7 +11426,7 @@ Mr. Issifu Suraju Awidana ( a Hospital Administrator but has three years teachin
 ,
 
 (
-    400,  -- id
+    401104,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'PubWeave: An academic ecosystem',  -- title
     'The academic publishing industry suffers from a centralization problem. An open decentralized platform can make scholarly publishing thrive.
@@ -11470,7 +11470,7 @@ Combined experience in academia: A century.
 ,
 
 (
-    401,  -- id
+    401102,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Cardano Tech Training in Malawi',  -- title
     'To our knowledge, no Catalyst funds have gone to Cardano related efforts in Malawi. Acceptance of crypto here is low due to past scams.
@@ -11495,7 +11495,7 @@ Combined experience in academia: A century.
 ,
 
 (
-    402,  -- id
+    401098,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Aedou - Realm of Languages',  -- title
     'Education is often expensive, separated from its context, demotivating and dependent on your language. It''s hard to find language tandems.
@@ -11560,7 +11560,7 @@ Socio-Linguistics
 ,
 
 (
-    403,  -- id
+    401091,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Catalyst Community Accelerator',  -- title
     'Idea-owners and Entrepreneurs often lack the necessary venture building skills and access to the networks required to reach their goals.
@@ -11585,7 +11585,7 @@ Socio-Linguistics
 ,
 
 (
-    404,  -- id
+    401084,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Translate no-code SSI to Spanish',  -- title
     'Ability to grow Cardano is constrained by lack of translated documentation and products for scaling local ecosystem
@@ -11610,7 +11610,7 @@ Socio-Linguistics
 ,
 
 (
-    405,  -- id
+    401081,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Cardano Blockchain Brazil MeetupHub',  -- title
     'The Cardano community in Brazil is growing rapidly and we need to bring hybrid events to support and interact with our crypto community.
@@ -11635,7 +11635,7 @@ Socio-Linguistics
 ,
 
 (
-    406,  -- id
+    401078,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Inc. Train the Trainer Africa MVP',  -- title
     'There is a lack of support infrastructure for SPOs in Africa to create sustainable and scalable business models. 
@@ -11667,7 +11667,7 @@ Our funded "Small SPO Impact Business Programme" produced an MVP product in F7 s
 ,
 
 (
-    407,  -- id
+    401077,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Translate no-code SSI to Japanese',  -- title
     'Ability to grow Cardano is constrained by lack of translated documentation and products for scaling local ecosystem
@@ -11692,7 +11692,7 @@ Our funded "Small SPO Impact Business Programme" produced an MVP product in F7 s
 ,
 
 (
-    408,  -- id
+    401076,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'JobFair platform on Cardano',  -- title
     'Most of the job search sites today are based on the mechanism: Hirer-Broker-Freelancer. The broker in the middle receives a commission
@@ -11716,7 +11716,7 @@ Our funded "Small SPO Impact Business Programme" produced an MVP product in F7 s
 ,
 
 (
-    409,  -- id
+    401072,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Translate no-code SSI to Swahili',  -- title
     'Ability to grow Cardano is constrained by lack of translated documentation and products for scaling local ecosystem
@@ -11741,7 +11741,7 @@ Our funded "Small SPO Impact Business Programme" produced an MVP product in F7 s
 ,
 
 (
-    410,  -- id
+    401069,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Poplar Programming Language',  -- title
     'Plutus Core is elegant. Haskell is powerful, but it''s flexibility as a research language adds cognitive load when reading unfamiliar code
@@ -11766,7 +11766,7 @@ Our funded "Small SPO Impact Business Programme" produced an MVP product in F7 s
 ,
 
 (
-    411,  -- id
+    401034,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'NFC Play to earn cloths battle game',  -- title
     'Every day in Bangladesh 3.5 million children aged 5 to 17 work to produce clothes. With our idea, we want to change the working conditions.',  -- summary
@@ -11787,7 +11787,7 @@ Our funded "Small SPO Impact Business Programme" produced an MVP product in F7 s
 ,
 
 (
-    412,  -- id
+    401025,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Proof of provenance whitepaper',  -- title
     'Food & beverage businesses want to prove the provenance of their products as a differentiator but dont have reliable solutions
@@ -11814,7 +11814,7 @@ Fund 7 proposal winner.
 ,
 
 (
-    413,  -- id
+    401023,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Realworld business process use case',  -- title
     'Businesses want to remove intermediaries between themselves and consumers but dont have scalable automated solutions.
@@ -11841,7 +11841,7 @@ Fund 7 proposal winner.
 ,
 
 (
-    414,  -- id
+    401021,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Lobby International & SA Bank Regs',  -- title
     'BCBS''s current proposed global banking regulations make adoption & usage of crypto assets prohibitive & would deter bank''s support of them
@@ -11866,7 +11866,7 @@ Fund 7 proposal winner.
 ,
 
 (
-    415,  -- id
+    401017,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Africa Anti-counterfeit Marketplace',  -- title
     'Kenya manufacturing counterfeit business was USD8.26Billion in 2018. Building, Construction & Electrical sectors made up USD2.31Billion.
@@ -11896,7 +11896,7 @@ My linkedln profile is = \*www.linkedin.com/in/andrewchegeentrepreneurideadevelo
 ,
 
 (
-    416,  -- id
+    401010,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'AdaSign',  -- title
     'We need easy way to put legal documents, and basic smart contracts on Cardano with no code.',  -- summary
@@ -11917,7 +11917,7 @@ My linkedln profile is = \*www.linkedin.com/in/andrewchegeentrepreneurideadevelo
 ,
 
 (
-    417,  -- id
+    401008,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Distributed Idea Mapping System',  -- title
     'Collaboration currently requires several over-featured apps that can''t easily distill first principle solutions for collective idea spaces
@@ -11942,7 +11942,7 @@ My linkedln profile is = \*www.linkedin.com/in/andrewchegeentrepreneurideadevelo
 ,
 
 (
-    418,  -- id
+    401005,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Cardano Community Podcasts & YT',  -- title
     'Cardano has a strong YouTube community but we need to push forward. How about enjoying Cardano-themed podcasts in our headphones?
@@ -11971,7 +11971,7 @@ Community - endless
 ,
 
 (
-    419,  -- id
+    400998,  -- id
     (SELECT row_id FROM objective WHERE id=21 AND event=8), -- objective
     'CA Improvement Mechanism',  -- title
     'Through 7 rounds of Catalyst funding, the role of CA is still controversial such as signs of using bots, poor reviews.
@@ -11996,7 +11996,7 @@ Community - endless
 ,
 
 (
-    420,  -- id
+    400989,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Spring water solutions for Africa',  -- title
     'Retail bottle water has a very low or non existent mineral content, not hydrating the body of kids and workers in Africa, leading to fatigue',  -- summary
@@ -12017,7 +12017,7 @@ Community - endless
 ,
 
 (
-    421,  -- id
+    400988,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Captain Haiti on FIFA22, Miami FC',  -- title
     'Under privilege kids from Little Haiti deserve the chance to to be introduced to Cardano at the same time as others.',  -- summary
@@ -12041,7 +12041,7 @@ Community - endless
 ,
 
 (
-    422,  -- id
+    400986,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'Bayes Spam filter for vCAs',  -- title
     'Fund 7 had a unmanageable sea of CA reviews rendering vCAs filtering work a heavy burden',  -- summary
@@ -12062,7 +12062,7 @@ Community - endless
 ,
 
 (
-    423,  -- id
+    400985,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Decentralized Social Network',  -- title
     'People''s data is worth much more than we can imagine. We give our data for free to centralised social networks. This data is often misused.
@@ -12087,7 +12087,7 @@ Community - endless
 ,
 
 (
-    424,  -- id
+    400983,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'METACARWARS, P2E Staking NFT',  -- title
     'Purchasing an NFT can be a daunting process for casual gamers due to a lack of interactive and entertaining entryways for first-time buyers
@@ -12127,7 +12127,7 @@ Countless hours of play, testing various games ranging from the retro arcade, sh
 ,
 
 (
-    425,  -- id
+    400981,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Tokyo Cardano Summit: Episode 2',  -- title
     'Japanese interest in crypto and blockchain technology is growing, but many are still hesitant to invest or participate in the community.
@@ -12152,7 +12152,7 @@ Countless hours of play, testing various games ranging from the retro arcade, sh
 ,
 
 (
-    426,  -- id
+    400976,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Enterprise Operating System',  -- title
     'It is hard to run a company, and it is a waste of resources that new companies need to relearn everything.
@@ -12177,7 +12177,7 @@ Countless hours of play, testing various games ranging from the retro arcade, sh
 ,
 
 (
-    427,  -- id
+    400975,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Play To Earn Marketplace',  -- title
     'Is there a single platform where you can play 1000s of Play to Earn games? Making a living from gaming is still for a selected people.
@@ -12202,7 +12202,7 @@ Countless hours of play, testing various games ranging from the retro arcade, sh
 ,
 
 (
-    428,  -- id
+    400974,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Cardano Candy-Pop CNFT Giveaway',  -- title
     'There is a largely untapped resource of individuals who are casually aware of Cardano but do not actively participate in the community.
@@ -12227,7 +12227,7 @@ Countless hours of play, testing various games ranging from the retro arcade, sh
 ,
 
 (
-    429,  -- id
+    400971,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Japanese Cardano Master Class',  -- title
     'Japanese interest in Cardano and blockchain technology is growing, but many still feel that it''s still too new and complex to get involved.
@@ -12252,7 +12252,7 @@ Countless hours of play, testing various games ranging from the retro arcade, sh
 ,
 
 (
-    430,  -- id
+    400955,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     '?? On-Boarding ALL stakeholders',  -- title
     'Cardano community sees Catalyst as a separate entity, thus many stakeholders are neither on-boarded nor engaged.
@@ -12280,7 +12280,7 @@ Countless hours of play, testing various games ranging from the retro arcade, sh
 ,
 
 (
-    431,  -- id
+    400949,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     '#CardanoBeach; ADA''s city in Miami',  -- title
     'How can Cardano empower Miami locals to save their community from Climate Gentrification?
@@ -12309,7 +12309,7 @@ Countless hours of play, testing various games ranging from the retro arcade, sh
 ,
 
 (
-    432,  -- id
+    400948,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Real world smart contract use case',  -- title
     'Businesses dont understand how smart contract blockchain solutions can solve unrecognised real-world business constraints.
@@ -12336,7 +12336,7 @@ Fund 7 proposal winner.
 ,
 
 (
-    433,  -- id
+    400945,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'PropX :- Property Exchange',  -- title
     'Real Estate is an illiquid asset, which means that trading is a lengthy and bureaucratic process; ownership does not swap hands quickly.
@@ -12361,7 +12361,7 @@ Fund 7 proposal winner.
 ,
 
 (
-    434,  -- id
+    400941,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Purpose Entities AoA (Game~B!)',  -- title
     'It''s not possible to setup a legal entity that is tied to a purpose and not susceptible to hostile take overs (Game~B entity). 
@@ -12394,7 +12394,7 @@ Translated Articles of Association from German into English for the SecretDecks 
 ,
 
 (
-    435,  -- id
+    400934,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Attracting Startups to Cardano',  -- title
     'Which challenges, if addressed, will provide a springboard for Cardano adoption?',  -- summary
@@ -12415,7 +12415,7 @@ Translated Articles of Association from German into English for the SecretDecks 
 ,
 
 (
-    436,  -- id
+    400933,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'ADA water solutions in Africa',  -- title
     'Retail bottled water has a low/no mineral content leading to poor hydration and fatigue. No Ada payments currently in my business.
@@ -12440,7 +12440,7 @@ Translated Articles of Association from German into English for the SecretDecks 
 ,
 
 (
-    437,  -- id
+    400931,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Impact Accelerator Rollout',  -- title
     'Most accelerators do not factor purpose or impact as a driver of success, nor are they tuned to the specific needs of tech entrepreneurs. 
@@ -12471,7 +12471,7 @@ This is a continuation of our MVP for the F7 Accelerators and Mentors challenge,
 ,
 
 (
-    438,  -- id
+    400929,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Building (on) Blockfrost',  -- title
     'How can we expand the Blockfrost ecosystem to drive the developer adoption on Cardano?
@@ -12494,7 +12494,7 @@ This is a continuation of our MVP for the F7 Accelerators and Mentors challenge,
 ,
 
 (
-    439,  -- id
+    400926,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Account authentication',  -- title
     'Each online service account requires to create a user & password and can get hacked or you can forget it.
@@ -12519,7 +12519,7 @@ This is a continuation of our MVP for the F7 Accelerators and Mentors challenge,
 ,
 
 (
-    440,  -- id
+    400923,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'PHP SDK for Blockfrost.io',  -- title
     'PHP developers are missing tools to fully enjoy Blockfrost.io, a service that provides free and public Cardano API to developers.
@@ -12544,7 +12544,7 @@ This is a continuation of our MVP for the F7 Accelerators and Mentors challenge,
 ,
 
 (
-    441,  -- id
+    400922,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Sustainable Solution Hub',  -- title
     'The community generally lack education on alternative options for positive choices on Cardano that benefit their lives and the environment
@@ -12569,7 +12569,7 @@ This is a continuation of our MVP for the F7 Accelerators and Mentors challenge,
 ,
 
 (
-    442,  -- id
+    400916,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'NuNet: Decentralized GPU ML Cloud',  -- title
     'Artificial Intelligence (Machine Learning) models need GPU processing power. How to provide such decentralized GPU power to grow Cardano.
@@ -12599,7 +12599,7 @@ https://www.linkedin.com/in/vveitas/
 ,
 
 (
-    443,  -- id
+    400914,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Ouroboros-mini query specification',  -- title
     'Ouroboros mini protocols are not entirely specified on the specification and thus is hard to create new clients',  -- summary
@@ -12620,7 +12620,7 @@ https://www.linkedin.com/in/vveitas/
 ,
 
 (
-    444,  -- id
+    400911,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Cardano IPFS chronicles 2022',  -- title
     'IPFS is widely used in the Cardano, mostly in the NFT ecosystem. It is critical to be able to access this data using a gateway service.
@@ -12645,7 +12645,7 @@ https://www.linkedin.com/in/vveitas/
 ,
 
 (
-    445,  -- id
+    400906,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'SPO Incubator Rollout',  -- title
     'SPOs are critical to the successful growth of the Cardano project, but they often lack the business skills to truly benefit from that growth
@@ -12670,7 +12670,7 @@ https://www.linkedin.com/in/vveitas/
 ,
 
 (
-    446,  -- id
+    400905,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Milkomeda for Cardano unity assets',  -- title
     'Unity, the game engine, is getting assets to interact with Cardano and we would like to extend it with Milkomeda side-chain support.
@@ -12700,7 +12700,7 @@ We are working on the Cardano assets integration into Unity and we would like to
 ,
 
 (
-    447,  -- id
+    400900,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Transaction resubmitter daemon',  -- title
     'By design, in Cardano, there is no insurance that a newly submitter transaction will be included in a block.
@@ -12730,7 +12730,7 @@ A large number of transactions is flowing thought our service and we are using t
 ,
 
 (
-    448,  -- id
+    400892,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'ATALA Prism Basic Income Protocol',  -- title
     'Lift humans around the world from poverty and reduce the impact of inflation on life savings using Defi and Atala Prism',  -- summary
@@ -12751,7 +12751,7 @@ A large number of transactions is flowing thought our service and we are using t
 ,
 
 (
-    449,  -- id
+    400888,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'African P2P Energy Sharing Dapp',  -- title
     'How can Africans produce, consume, share, sell and buy P2P Renewable Energy in a micro grid using Cardano tokens and Smart contracts ?
@@ -12781,7 +12781,7 @@ We have a Startup that develops Smart Sensors, using AI to solve problems in Mic
 ,
 
 (
-    450,  -- id
+    400884,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Co-regulation, not Red-Flag laws',  -- title
     'Circuit switched jurisdictions are enacting laws inappropriate to packet switched Internet of Value. Co-regulation to address public policy.
@@ -12806,7 +12806,7 @@ We have a Startup that develops Smart Sensors, using AI to solve problems in Mic
 ,
 
 (
-    451,  -- id
+    400871,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'ISIG-GOMA Cardano Hub',  -- title
     'Students in Africa and especially those in the DRC (Francophone) are lagging behind in the development of Blockchain and its usefulness.
@@ -12842,7 +12842,7 @@ Wada Cameroon Hub support with technical training and coordination
 ,
 
 (
-    452,  -- id
+    400869,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'DROP: Creative NFT solution (B2B)',  -- title
     'ETH dominates the NFT market but high energy consumption and gas fees create problems for businesses, and limit the mass adoption of NFTs.',  -- summary
@@ -12863,7 +12863,7 @@ Wada Cameroon Hub support with technical training and coordination
 ,
 
 (
-    453,  -- id
+    400865,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'SAF Simple Application Framework',  -- title
     'How can we increase adoption and market penetration if there is no simple way to bootstrap and run a simple Cardano application?
@@ -12888,7 +12888,7 @@ Wada Cameroon Hub support with technical training and coordination
 ,
 
 (
-    454,  -- id
+    400858,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Unified Transport Payment Gateway',  -- title
     'Need for blockchain global standard for Unified Public Transport Payment Gateway allowing secured & fair transactions using smart contracts.
@@ -12923,7 +12923,7 @@ Wada Cameroon Hub support with technical training and coordination
 ,
 
 (
-    455,  -- id
+    400848,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'CAGA, a Card Game App Framework',  -- title
     'The Card Games market is worth billions. How can we increase the number of Card Game Apps on Cardano to enable accessing this market?
@@ -12948,7 +12948,7 @@ Wada Cameroon Hub support with technical training and coordination
 ,
 
 (
-    456,  -- id
+    400847,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'DApp for Tech Repairers',  -- title
     'How do we make tech repairers accessible to individuals for easy repair of damaged devices using DApp?
@@ -12977,7 +12977,7 @@ in Ghana.
 ,
 
 (
-    457,  -- id
+    400838,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'INDIGO, AFRICA & FUTURE FASHION',  -- title
     ' Fashion must find a way to be sustainable to fight environmental issues
@@ -13022,7 +13022,7 @@ in Ghana.
 ,
 
 (
-    458,  -- id
+    400831,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Research Guild: Business Report',  -- title
     'Cardano values academic rigor; however, the Catalyst community lacks coordinated research that links Cardano-solutions to business needs.
@@ -13047,7 +13047,7 @@ in Ghana.
 ,
 
 (
-    459,  -- id
+    400827,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Research Guild: Ecosystem Report',  -- title
     'Cardano values academic rigor; however, the Catalyst community lacks coordinated research that investigates open'' ecosystem growth.
@@ -13072,7 +13072,7 @@ in Ghana.
 ,
 
 (
-    460,  -- id
+    400819,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Research Guild: Cross-Chain Report',  -- title
     'Cardano values academic rigor; however, the Catalyst community lacks coordinated research that strategizes cross-chain collaboration.
@@ -13097,7 +13097,7 @@ in Ghana.
 ,
 
 (
-    461,  -- id
+    400815,  -- id
     (SELECT row_id FROM objective WHERE id=5 AND event=8), -- objective
     'Research Guild: Scalability Report',  -- title
     'Cardano values academic rigor; however, the Catalyst community lacks coordinated and skilled research that focuses on scalability.
@@ -13125,7 +13125,7 @@ in Ghana.
 ,
 
 (
-    462,  -- id
+    400812,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Open ledger for agricultural land',  -- title
     'Current problem is outdated & inaccurate agricultural field boundaries created, managed and updated by national Cadastral agencies manually.
@@ -13150,7 +13150,7 @@ in Ghana.
 ,
 
 (
-    463,  -- id
+    400811,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Grow Rural Business',  -- title
     'There is a lack of formalized credit that creates a dreadful and crucial challenge for rural business to grow.
@@ -13178,7 +13178,7 @@ in Ghana.
 ,
 
 (
-    464,  -- id
+    400810,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Research Guild: DApp Snapshot',  -- title
     'Cardano values academic rigor; however, the Catalyst community lacks coordinated market research that collates DApp development forecasts.
@@ -13203,7 +13203,7 @@ in Ghana.
 ,
 
 (
-    465,  -- id
+    400801,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Research Guild: Outlier Report',  -- title
     'Cardano values academic rigor; however, the Catalyst community lacks a coordinated macro-strategy to leverage outlying intellectual capital.
@@ -13228,7 +13228,7 @@ in Ghana.
 ,
 
 (
-    466,  -- id
+    400796,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Zero Knowledge API for Cardano',  -- title
     'Zero-knowledge Proof (zk) is getting a lot of attention in other blockchains. There is no easy way to build zk-apps for Cardano.
@@ -13253,7 +13253,7 @@ in Ghana.
 ,
 
 (
-    467,  -- id
+    400791,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'Disability, Accessibility & Equity',  -- title
     'Individuals with disabilities face many challenges and barriers. How can Cardano resources help support rights to equal access?
@@ -13278,7 +13278,7 @@ in Ghana.
 ,
 
 (
-    468,  -- id
+    400782,  -- id
     (SELECT row_id FROM objective WHERE id=21 AND event=8), -- objective
     'dRep''s Code of Ethics+Bridges Asia',  -- title
     'There is no discussion of the rules required for dRep. Japanese mass ADA holders cannot understand English-speaking dRep''s talk
@@ -13303,7 +13303,7 @@ in Ghana.
 ,
 
 (
-    469,  -- id
+    400779,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'dRep improvement and onboarding',  -- title
     'How do you achieve "(1) diverse and many dRep participation + (2) easy and proper voter delegation?"
@@ -13326,7 +13326,7 @@ in Ghana.
 ,
 
 (
-    470,  -- id
+    400777,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Catalyst Culture',  -- title
     'How might we establish and maintain inclusive and lively Catalyst Culture to explore the highest potential of human collaboration?
@@ -13349,7 +13349,7 @@ in Ghana.
 ,
 
 (
-    471,  -- id
+    400771,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Oracle Developer Portal',  -- title
     'DApps using off-chain data feeds can provide a richer end-user experience. There is no easy way to consume off-chain data feeds on Cardano.
@@ -13374,7 +13374,7 @@ in Ghana.
 ,
 
 (
-    472,  -- id
+    400767,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Communal Marketing Spaces',  -- title
     'Cardano lacks engaging communal marketing spaces that represent projects, developers, and academia in order to onboard general populace.
@@ -13402,7 +13402,7 @@ in Ghana.
 ,
 
 (
-    473,  -- id
+    400762,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Free off-chain data feeds pt. 2',  -- title
     'Developers need access to off-chain data feeds -- these are costly to setup.
@@ -13427,7 +13427,7 @@ in Ghana.
 ,
 
 (
-    474,  -- id
+    400761,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Project Catalyst Onboarding Hub',  -- title
     'Project Catalyst lacks an engaging community hub with quick effective information to onboard new members.
@@ -13452,7 +13452,7 @@ in Ghana.
 ,
 
 (
-    475,  -- id
+    400760,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Road To Royals Card game',  -- title
     'Many NFT Card games require large amounts of cards that are inaccessible to many cardano new comers and smaller Ada holders.',  -- summary
@@ -13473,7 +13473,7 @@ in Ghana.
 ,
 
 (
-    476,  -- id
+    400756,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'SUAN Early carbon removal market',  -- title
     'Low access to coverage and volume of climate-smart projects in developing countries for investors and companies
@@ -13498,7 +13498,7 @@ in Ghana.
 ,
 
 (
-    477,  -- id
+    400751,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Small Farmers DAO',  -- title
     'Small farmers lack in self-organizing and self-governing production which hinders access to markets and the ability to negotiate fair prices
@@ -13524,7 +13524,7 @@ in Ghana.
 ,
 
 (
-    478,  -- id
+    400750,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Carnivilla Market Space',  -- title
     'Cardano lacks engaging communal marketing spaces that represent projects, developers, and academia in order to onboard the general populace.
@@ -13549,7 +13549,7 @@ in Ghana.
 ,
 
 (
-    479,  -- id
+    400730,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Interest free stablecoin protocol',  -- title
     'Current protocols incur high interest rates on assets borrowed from users making leveraging very risky.',  -- summary
@@ -13570,7 +13570,7 @@ in Ghana.
 ,
 
 (
-    480,  -- id
+    400723,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Aeros - Airmiles Wallet integration',  -- title
     'Airmiles is the biggest currency in the world, 10 Trillion outstanding miles. Miles depreciate over time, are difficult to track and redeem.
@@ -13595,7 +13595,7 @@ in Ghana.
 ,
 
 (
-    481,  -- id
+    400721,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Haitian Economic Growth Initiative',  -- title
     'Haiti has 108 political parties.
@@ -13628,7 +13628,7 @@ This is \\*\\*MANDATORY\\*\\* in order to accomplish anything!!', -- relevant ex
 ,
 
 (
-    482,  -- id
+    400720,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Flutter SDK',  -- title
     'Flutter is the fastest growing mobile app developer community but currently there''s no Flutter library support in the Cardano ecosystem.',  -- summary
@@ -13659,7 +13659,7 @@ Enrolled in Plutus Pioneers 3rd Cohort', -- relevant experience
 ,
 
 (
-    483,  -- id
+    400719,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Chamber of Digital Commerce for ...',  -- title
     'Help shaping regulations in a way that support the industry and Cardano.',  -- summary
@@ -13680,7 +13680,7 @@ Enrolled in Plutus Pioneers 3rd Cohort', -- relevant experience
 ,
 
 (
-    484,  -- id
+    400718,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'ERC721 & ERC-1155 for Milkomeda',  -- title
     'Milkomeda allows moving native tokens <-> ERC20 tokens between Cardano and Milkomeda, but does not support ERC721 or ERC1155 (ex: NFTs)
@@ -13705,7 +13705,7 @@ Enrolled in Plutus Pioneers 3rd Cohort', -- relevant experience
 ,
 
 (
-    485,  -- id
+    400716,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'CIP Editor time Sebastien for 1year',  -- title
     'Currently Sebastien (dcSpark CTO) acts as a Catalyst editor which requires a weekly time commitment. This proposal is to cover the time cost
@@ -13730,7 +13730,7 @@ Enrolled in Plutus Pioneers 3rd Cohort', -- relevant experience
 ,
 
 (
-    486,  -- id
+    400714,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Milkomeda accelerator batch #2',  -- title
     'Organic adoption and development of dApps is too slow. Not only that but creating a startup is difficult and it is very likely to fail.',  -- summary
@@ -13751,7 +13751,7 @@ Enrolled in Plutus Pioneers 3rd Cohort', -- relevant experience
 ,
 
 (
-    487,  -- id
+    400712,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Crypto Talent Marketplace',  -- title
     'Cardano, Ethereum, and Solana are suffering from a talent crisis and lack of cross chain collaboration.',  -- summary
@@ -13778,7 +13778,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    488,  -- id
+    400707,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'ADA-DESO Templates to Test Projects',  -- title
     'Cardano Catalyst projects that aim to use Tokenomics, DAO or NFTs face barriers to build and test/validate massively with potential users.
@@ -13803,7 +13803,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    489,  -- id
+    400706,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'ADA-DESO Templates to Test dApps',  -- title
     'Cardano Catalyst dApps that aim to use Tokenomics, DAO or NFTs face barriers to build and test/validate massively with potential users.
@@ -13828,7 +13828,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    490,  -- id
+    400703,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Climate Change: THE Challenge',  -- title
     'Climate Change is humanity''s greatest challenge going forward. How will Cardano contribute to solving this wicked problem?
@@ -13851,7 +13851,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    491,  -- id
+    400702,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'DAO Displays for Public Spaces',  -- title
     'Public Spaces gather every stakeholder of society; but its information-displays have been sold to big advertisers, rejecting local contents.
@@ -13876,7 +13876,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    492,  -- id
+    400698,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Farming incentive to move liquidity',  -- title
     'Farming incentives have proven to be very effective in crypto. We can use this to incentivize projects to move liquidity from Ethereum
@@ -13901,7 +13901,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    493,  -- id
+    400697,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Bridge liquidity for top protocols',  -- title
     'Most Crypto dApps require liquidity to work correctly. Low liquidity implies jumps in prices, lack of tokens among other undesirable things.',  -- summary
@@ -13922,7 +13922,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    494,  -- id
+    400695,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Milkomeda Hackathon',  -- title
     'Cardano TVL hasn''t catch up with Cardano''s position by market cap.',  -- summary
@@ -13943,7 +13943,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    495,  -- id
+    400690,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Cotalker integration',  -- title
     'Adoption with businesses and enterprise solutions with Cardano is difficult and there is no a good platform to get traction and adoption.',  -- summary
@@ -13964,7 +13964,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    496,  -- id
+    400687,  -- id
     (SELECT row_id FROM objective WHERE id=5 AND event=8), -- objective
     'Layer 3 scalability using zkRollups',  -- title
     'zk-rollups using validity proofs are currently the most likely solutions that will help scale up blockchains. Cardano is missing this so far',  -- summary
@@ -13985,7 +13985,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    497,  -- id
+    400683,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'App store for Milkomeda',  -- title
     'Currently one of the hard problems in the blockchain space is discovery. Difficulty in finding dApps lowers user engagement and fuels FUD
@@ -14010,7 +14010,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    498,  -- id
+    400682,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Milkomeda token bridge explorer',  -- title
     'Milkomeda is a sidechain so traceability of wrapping and unwrapping is really difficult because block explorers only work on one side.',  -- summary
@@ -14031,7 +14031,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    499,  -- id
+    400677,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Gnosis Safe UI',  -- title
     'Cardano needs a wallet with robust handling of multisig for enterprise use cases and for DAOs
@@ -14056,7 +14056,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    500,  -- id
+    400676,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Milkomeda docker fullnode setup',  -- title
     'To ensure decentralization, we need to make it easy for users and developers to run full node and archive nodes of Milkomeda
@@ -14081,7 +14081,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    501,  -- id
+    400675,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Cardano Rust SDK Babbage',  -- title
     'Cardano-serialization-lib is one of the top projects in the ecosystem used by almost all dApps & needs to be updated for the next hardfork
@@ -14106,7 +14106,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    502,  -- id
+    400674,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'db-sync replacement in Oura',  -- title
     'Many projects rely on an IOHK tool called cardano-db-sync. This means that when an issue is found in db-sync, the many projects are affected
@@ -14131,7 +14131,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    503,  -- id
+    400673,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Milkomeda Mobile',  -- title
     'Currently there is no way for users to run Cardano smart contracts from a mobile device
@@ -14156,7 +14156,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    504,  -- id
+    400672,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'DeFi hackathon',  -- title
     'Milkomeda Hackathon will help with the deployments of DeFi projects that and boost adoption in Cardano.',  -- summary
@@ -14177,7 +14177,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    505,  -- id
+    400671,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Onboarding Manual for Dummies',  -- title
     'For anyone new in Cardano, there''s no easily available onboarding reference that is designed for ''dummies''.
@@ -14202,7 +14202,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    506,  -- id
+    400668,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'TheGraph in Milkomeda',  -- title
     'Indexers are a core component of DeFi and one popular indexer protocol is called TheGraph. We need a project like this in Cardano
@@ -14227,7 +14227,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    507,  -- id
+    400666,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Milkomeda Game',  -- title
     'Gaming is one of the fastest growing categories in crypto. Cardano is not quite there in terms of quantity of games.',  -- summary
@@ -14248,7 +14248,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    508,  -- id
+    400663,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Traceable Reward currency (FLORAS)',  -- title
     'More and more companies will need to offset carbon credits and generate customer loyalty at the same time but don''t have a tool to do it.
@@ -14273,7 +14273,7 @@ Project Founder - Timothy Vang (Vicc)
 ,
 
 (
-    509,  -- id
+    400662,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Educational tool kit f/ legislators',  -- title
     'Decision makers in Brazil do not have basic knowledge about blockchain. 
@@ -14305,7 +14305,7 @@ Daniela Andrade  More than 10 years of experience working in Brasília in the 
 ,
 
 (
-    510,  -- id
+    400651,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'MetaDID experiment × Aizu Lab',  -- title
     'There does not appear to be a laboratory that studies Atala DID in Cardano .Thus many professors and students are not aware of Atala.
@@ -14330,7 +14330,7 @@ Daniela Andrade  More than 10 years of experience working in Brasília in the 
 ,
 
 (
-    511,  -- id
+    400643,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Sustainable Apparel Trace demo',  -- title
     'For sustainable enviorment (SDG), it is necesarry to full trace(from product generation to end of product) not only "a part of product life"
@@ -14359,7 +14359,7 @@ Experience in blockchain development.
 ,
 
 (
-    512,  -- id
+    400642,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Music live NFT platform',  -- title
     'There is no tool that allows you to cut out portions of an artist''s live & sell it as an NFT during the show, it''ll be good recruitment tool
@@ -14384,7 +14384,7 @@ Experience in blockchain development.
 ,
 
 (
-    513,  -- id
+    400631,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Healthcare Developers Onboarding',  -- title
     'Healthcare systems in Africa have varying needs across different countries. More health devs are needed to create health dApps.
@@ -14409,7 +14409,7 @@ Experience in blockchain development.
 ,
 
 (
-    514,  -- id
+    400628,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'El Salvador Cardano Ecosystem',  -- title
     'How to incentivise socioeconomic development in El Salvador through the implementation of Cardano technology solutions?',  -- summary
@@ -14430,7 +14430,7 @@ Experience in blockchain development.
 ,
 
 (
-    515,  -- id
+    400622,  -- id
     (SELECT row_id FROM objective WHERE id=21 AND event=8), -- objective
     'Community Advisors Marketing Blitz',  -- title
     'Many Cardano users are unaware of project catalyst and community advisor role specifically. There is not enough Marketing. Lets fix it!
@@ -14455,7 +14455,7 @@ Experience in blockchain development.
 ,
 
 (
-    516,  -- id
+    400611,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Indigo MetAcademy',  -- title
     'As the Cardano ecosystem grows, users need an easily accessible space in the metaverse to learn and interact with developing DeFi projects.
@@ -14480,7 +14480,7 @@ Experience in blockchain development.
 ,
 
 (
-    517,  -- id
+    400610,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Open Certification and Traceability',  -- title
     'Most of blockchain certification and traceability solutions are private, permissioned, expansive resulting in low adoption,interoperability.
@@ -14507,7 +14507,7 @@ P.C : Website and Mobile app developper
 ,
 
 (
-    518,  -- id
+    400597,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Free CNFT Giveaway Bonanza - Get In',  -- title
     'Cardano needs to onboard new users to the platform. The best way to achieve this is through a Giant CNFT giveaway bonanza. its Free CNFTs!
@@ -14532,7 +14532,7 @@ P.C : Website and Mobile app developper
 ,
 
 (
-    519,  -- id
+    400594,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Rondevoo',  -- title
     'Creators have limited access to capital and consumers lack options to invest in them.',  -- summary
@@ -14553,7 +14553,7 @@ P.C : Website and Mobile app developper
 ,
 
 (
-    520,  -- id
+    400588,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Modern Hospital Management System',  -- title
     'Hospitals in developing countries still use inadequate systems. It also lacks security, data privacy, and interoperability.
@@ -14578,7 +14578,7 @@ P.C : Website and Mobile app developper
 ,
 
 (
-    521,  -- id
+    400585,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'The Alexandra Project WEB3 Library',  -- title
     'Human Knowledge is important and should be backed up on the Cardano Blockchain, there are few if any decentralized WEB 3 Library solutions.
@@ -14608,7 +14608,7 @@ Fractal Fuzion is a CNFT creator, Stake pool operator, Shill-A-mania Champion, C
 ,
 
 (
-    522,  -- id
+    400567,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Networking Events Bombay, India',  -- title
     'Awareness of Cardano''s projects and vision could stand to be improved among investors, young people, and community leaders in India.
@@ -14633,7 +14633,7 @@ Fractal Fuzion is a CNFT creator, Stake pool operator, Shill-A-mania Champion, C
 ,
 
 (
-    523,  -- id
+    400555,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Analytics Data Hub',  -- title
     'Data relating to the Cardano ecosystem is granular and scattered, making it difficult to access and use for analytics or machine learning.
@@ -14658,7 +14658,7 @@ Fractal Fuzion is a CNFT creator, Stake pool operator, Shill-A-mania Champion, C
 ,
 
 (
-    524,  -- id
+    400533,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'French West Africa Outreach',  -- title
     'There is no Cardano community in the French West Africa. People lack awareness of the blockchain solutions. Cardano could gain more grounds.',  -- summary
@@ -14685,7 +14685,7 @@ Assisting WADA with simultaneous interpretation during Cardano online workshops'
 ,
 
 (
-    525,  -- id
+    400531,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Disruptive Produce Ecosystem',  -- title
     'Produce supply chain is not a fair deal for growers and consumers. Growers with unsustainable margin and consumers without product history.',  -- summary
@@ -14706,7 +14706,7 @@ Assisting WADA with simultaneous interpretation during Cardano online workshops'
 ,
 
 (
-    526,  -- id
+    400530,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Networking Events LatAm EXT',  -- title
     'Our team wants onboard more countries in LatAm to contribute more skills and diverse ideas to the Project Catalyst community and cardano
@@ -14731,7 +14731,7 @@ Assisting WADA with simultaneous interpretation during Cardano online workshops'
 ,
 
 (
-    527,  -- id
+    400528,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Permaculture & Blockchain: YouTube',  -- title
     'Finding a connection between real-world sustainability and the emerging metaverse is a bridge that needs to be built for humanity to thrive.
@@ -14756,7 +14756,7 @@ Assisting WADA with simultaneous interpretation during Cardano online workshops'
 ,
 
 (
-    528,  -- id
+    400526,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Restorative Workplace Environment',  -- title
     'Diverse perspectives can lead to conflicts. Cardano lacks tools for transforming conflicts into opportunities for innovation.
@@ -14781,7 +14781,7 @@ Assisting WADA with simultaneous interpretation during Cardano online workshops'
 ,
 
 (
-    529,  -- id
+    400522,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Cardano wallet recovery CLI',  -- title
     'Community members may find themselves with an encrypted private key and password but without a mnemonic and unable to restore their wallet.',  -- summary
@@ -14802,7 +14802,7 @@ Assisting WADA with simultaneous interpretation during Cardano online workshops'
 ,
 
 (
-    530,  -- id
+    400521,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'French West Africa Outreach',  -- title
     'There is no Cardano community in the French West Africa. People lack awareness of the blockchain solutions. Cardano could gain more grounds.',  -- summary
@@ -14829,7 +14829,7 @@ Assisting WADA with simultaneous interpretation during Cardano online workshops'
 ,
 
 (
-    531,  -- id
+    400515,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'TermLimitsDAO',  -- title
     'Congressional Stagnation is Limiting Americas Technological Competitive Advantage',  -- summary
@@ -14854,7 +14854,7 @@ Founded an Digital Marketing company', -- relevant experience
 ,
 
 (
-    532,  -- id
+    400514,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Cardano Casino',  -- title
     'Cardano has a strong community but lack fun social spaces outside of Twitter. Social gaming can strengthen community ties & friendships.',  -- summary
@@ -14878,7 +14878,7 @@ I come with a team of competent developers with Cardano experience.', -- relevan
 ,
 
 (
-    533,  -- id
+    400513,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Humble Records UBI Music Collective',  -- title
     'No label is releasing music with a built in Universal Basic income; no label is fully embracing the potential of Cardano and Catalyst.',  -- summary
@@ -14899,7 +14899,7 @@ I come with a team of competent developers with Cardano experience.', -- relevan
 ,
 
 (
-    534,  -- id
+    400511,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'NFT marketplace enabling P2P DeFI',  -- title
     'Marketplaces only serve as an exchange platform for buyers and sellers and creators. How to bring P2P DeFI with explosive use cases within.',  -- summary
@@ -14920,7 +14920,7 @@ I come with a team of competent developers with Cardano experience.', -- relevan
 ,
 
 (
-    535,  -- id
+    400507,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Los Ángeles Cardano Community',  -- title
     'Cardano has yet to go fully mainstream, especially evident in cities such as Los Angeles, where Ethereum  dominates the NFT/Crypto convo.',  -- summary
@@ -14941,7 +14941,7 @@ I come with a team of competent developers with Cardano experience.', -- relevan
 ,
 
 (
-    536,  -- id
+    400498,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'PanDAO Focus on Treasury Management',  -- title
     'Treasury funds locked in smart contracts for future use is a powerful but potentially dangerous strategy. Standardization reduces risk.
@@ -14976,7 +14976,7 @@ PhD-level, Post-doc-level.
 ,
 
 (
-    537,  -- id
+    400496,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Networking/promotional events Japan',  -- title
     'Cardano has only had approval to be listed in Japan for 7 months. We need more excitement generated for ADA now more than ever in the region
@@ -15001,7 +15001,7 @@ PhD-level, Post-doc-level.
 ,
 
 (
-    538,  -- id
+    400494,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'PanDAO: Focus on dDataStorage',  -- title
     'There exists a pressing need for cross-chain interaction standards when it comes to NFT data that live on decentralized storage systems.
@@ -15036,7 +15036,7 @@ PhD-level, Post-doc-level.
 ,
 
 (
-    539,  -- id
+    400476,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Eth Gas to Fuel the ADA Fire',  -- title
     'New and established ETH projects have felt the pain of gas costs and a saturated marketplace when launching a new project on Ethereum.',  -- summary
@@ -15057,7 +15057,7 @@ PhD-level, Post-doc-level.
 ,
 
 (
-    540,  -- id
+    400474,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'OpenScience Marketplace Scale-up',  -- title
     'Scientific knowledge is often locked behind paywalls, in spite of it being mostly funded by the public. Science should be more accessible.
@@ -15101,7 +15101,7 @@ Combined experience in academia: A century.
 ,
 
 (
-    541,  -- id
+    400473,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Beacon of Cardano GameFi',  -- title
     'CNFTs and on-chain gaming are underrepresented at blockchain industry events, leading passionate people in our industry to overlook Cardano.',  -- summary
@@ -15122,7 +15122,7 @@ Combined experience in academia: A century.
 ,
 
 (
-    542,  -- id
+    400468,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Wifi Infrastructure Paraguay',  -- title
     'Wifi is far from universally available in rural Paraguay. Without wifi, ADA could never be implemented or introduced in much of the nation.
@@ -15147,7 +15147,7 @@ Combined experience in academia: A century.
 ,
 
 (
-    543,  -- id
+    400466,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'R&D for mental health credentials',  -- title
     'Coordination of mental health care in the USA is constrained by lack of portable and mutually syncd record between a patients providers
@@ -15172,7 +15172,7 @@ Combined experience in academia: A century.
 ,
 
 (
-    544,  -- id
+    400460,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'dApp Market for Tickets and Events',  -- title
     'Legacy ticket marketplaces have high fees, scalpers, and other drawbacks and hindrances that affect user experience and accessibility.
@@ -15197,7 +15197,7 @@ Combined experience in academia: A century.
 ,
 
 (
-    545,  -- id
+    400456,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'NITI: a new design for exchanges',  -- title
     'The current exchange design is clearly built for traders - every newcomer right now has to think and act like one, which is inefficient.',  -- summary
@@ -15218,7 +15218,7 @@ Combined experience in academia: A century.
 ,
 
 (
-    546,  -- id
+    400453,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Cross-Chain Networking Events EXT',  -- title
     'As Crypto currency becomes more prominent it is important to steer the development of the larger community away from tribalism.
@@ -15243,7 +15243,7 @@ Combined experience in academia: A century.
 ,
 
 (
-    547,  -- id
+    400437,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'd-edTech Platform dApp for LatAm',  -- title
     'While 63% of South Americans have access to wifi, their use of the internet is primarily through the medium of apps.
@@ -15268,7 +15268,7 @@ Combined experience in academia: A century.
 ,
 
 (
-    548,  -- id
+    400436,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Open Source d-edTech For LatAm',  -- title
     'There are few open-source d-edTech Platforms in Spanish in place to make education accessible on how to build projects on Cardano in LatAm.
@@ -15293,7 +15293,7 @@ Combined experience in academia: A century.
 ,
 
 (
-    549,  -- id
+    400434,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'ADAmint Fractionalized NFT Exchange',  -- title
     'Increased NFT costs, speculative risk, and low transaction volume have made NFT marketplaces illiquid and inefficient.',  -- summary
@@ -15314,7 +15314,7 @@ Combined experience in academia: A century.
 ,
 
 (
-    550,  -- id
+    400431,  -- id
     (SELECT row_id FROM objective WHERE id=5 AND event=8), -- objective
     'Erdstall: instant TXs, L2 NFT mints',  -- title
     'Cardano''s TX throughput is insufficient for mass adoption and it has no instant transaction mechanism for responsive, non-custodial DEXes.
@@ -15344,7 +15344,7 @@ In addition to our experience as blockchain developers, we have the co-inventor 
 ,
 
 (
-    551,  -- id
+    400427,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Bringing E.A Investors to Cardano',  -- title
     'It''s hard for people outside crypto to enter into this industry. The Space is saturated with Misleading projects and high risk investments.
@@ -15369,7 +15369,7 @@ In addition to our experience as blockchain developers, we have the co-inventor 
 ,
 
 (
-    552,  -- id
+    400419,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Cardano-Tools Python Library',  -- title
     'The tools for Python developers to build on Cardano are currently limited and existing libraries need updating to wrap recent features.',  -- summary
@@ -15390,7 +15390,7 @@ In addition to our experience as blockchain developers, we have the co-inventor 
 ,
 
 (
-    553,  -- id
+    400414,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Book NFTs - Transforming Publishing',  -- title
     'By 2026, the eBook sales are estimated to topple $38B. Right now, publishers and authors have no way of getting their work on-chain.
@@ -15415,7 +15415,7 @@ In addition to our experience as blockchain developers, we have the co-inventor 
 ,
 
 (
-    554,  -- id
+    400411,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Education Material for Workshops',  -- title
     'Lack of a standardized template and content for Workshops. That can be translated into multiple languages
@@ -15440,7 +15440,7 @@ In addition to our experience as blockchain developers, we have the co-inventor 
 ,
 
 (
-    555,  -- id
+    400408,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Cardano transformation',  -- title
     'How will cardano ecosystem evolve over time, how to solve problems, split resources, set and reach strategic goals?',  -- summary
@@ -15461,7 +15461,7 @@ In addition to our experience as blockchain developers, we have the co-inventor 
 ,
 
 (
-    556,  -- id
+    400406,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Bring Ethereum NFT users to Cardano',  -- title
     'CNFTs are only popular within the Ada community, as ETH users have little exposure to Cardano NFTs. No tools for side-by-side comparison.',  -- summary
@@ -15488,7 +15488,7 @@ https://www.linkedin.com/in/vasiliy-karpitski-29142619', -- relevant experience
 ,
 
 (
-    557,  -- id
+    400403,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'PRISM VC Schema/Cred Definition',  -- title
     'PRISM verifiable credential (VCs) is a plain unstructured JSON - unstandardised and hard to use for building trust networks
@@ -15513,7 +15513,7 @@ https://www.linkedin.com/in/vasiliy-karpitski-29142619', -- relevant experience
 ,
 
 (
-    558,  -- id
+    400394,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Networking Events Africa Extended',  -- title
     'Interest in as well as engagement with the Cardano community and project catalyst is lacking in West Africa but specifically Ghana.
@@ -15538,7 +15538,7 @@ https://www.linkedin.com/in/vasiliy-karpitski-29142619', -- relevant experience
 ,
 
 (
-    559,  -- id
+    400391,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Support ADA pmnts in PRISM workflow',  -- title
     'ADA value and PRISM VC usage can increase mutually, but triggering ADA payments through VC interactions requires wallet-level integration
@@ -15563,7 +15563,7 @@ https://www.linkedin.com/in/vasiliy-karpitski-29142619', -- relevant experience
 ,
 
 (
-    560,  -- id
+    400390,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Horrocubes',  -- title
     'Currently, there is not much done in terms of smart contracts in the NFT space in the Cardano ecosystem.',  -- summary
@@ -15584,7 +15584,7 @@ https://www.linkedin.com/in/vasiliy-karpitski-29142619', -- relevant experience
 ,
 
 (
-    561,  -- id
+    400388,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'StakingDAO: Sustainable ISPO Tool',  -- title
     'ISPOs have had a huge impact on decentralisation and the stability of the Staking ecosystem, is there a better way to manage them?
@@ -15609,7 +15609,7 @@ https://www.linkedin.com/in/vasiliy-karpitski-29142619', -- relevant experience
 ,
 
 (
-    562,  -- id
+    400387,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Cardanobi.io',  -- title
     'There''s a great deal of value locked in the data processed by Cardano and its ecosystem. How to extract it and make it available to all?
@@ -15639,7 +15639,7 @@ Experienced in defining, architecting and delivering complex cross-domain IT pro
 ,
 
 (
-    563,  -- id
+    400385,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'Credential-based token, e.g. KYC',  -- title
     'Digital KYC repeated for each new user onboarding results in a valuable identity asset that is underutilized.
@@ -15664,7 +15664,7 @@ Experienced in defining, architecting and delivering complex cross-domain IT pro
 ,
 
 (
-    564,  -- id
+    400377,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'StakingDAO: DAO & Contract Audit',  -- title
     'Building a complex DAO requires a vigorous audit to ensure correct functionality and prove it operates in a trust-less manner
@@ -15689,7 +15689,7 @@ Experienced in defining, architecting and delivering complex cross-domain IT pro
 ,
 
 (
-    565,  -- id
+    400368,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'StakingDAO: Supporting Small Pools',  -- title
     'Ranking in Wallets and Pool Explorers favours big saturated pools encouraging saturated pools to split and centralise the network
@@ -15714,7 +15714,7 @@ Experienced in defining, architecting and delivering complex cross-domain IT pro
 ,
 
 (
-    566,  -- id
+    400367,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Evangelizing Catalyst to Academics',  -- title
     'Professors, researchers, and students in Academia need to hear about Catalyst, and learn how to submit proposals and become an active member
@@ -15739,7 +15739,7 @@ Experienced in defining, architecting and delivering complex cross-domain IT pro
 ,
 
 (
-    567,  -- id
+    400359,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'Auditing South American Proposals.',  -- title
     'There are several Catalyst Projects that have been funded and are now underway in South America. We need to be able to track their progress.
@@ -15764,7 +15764,7 @@ Experienced in defining, architecting and delivering complex cross-domain IT pro
 ,
 
 (
-    568,  -- id
+    400354,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Cardano to Portuguese-speak Africa',  -- title
     'Portuguese is a popular language in Africa, even so there is a lack of educational content on Blockchain and Cardano in Portuguese.
@@ -15789,7 +15789,7 @@ Experienced in defining, architecting and delivering complex cross-domain IT pro
 ,
 
 (
-    569,  -- id
+    400352,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Liquidity Aggregator for Cardano',  -- title
     'There is currently no liquidity aggregator on Cardano or order book-based DEX, which puts traders at a severe competitive disadvantage.
@@ -15814,7 +15814,7 @@ Experienced in defining, architecting and delivering complex cross-domain IT pro
 ,
 
 (
-    570,  -- id
+    400347,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     '? Cardano Science on Networks',  -- title
     'How can we promote Cardano among STEM undergraduates and technology enthusiasts in Brazil?
@@ -15841,7 +15841,7 @@ Experienced in defining, architecting and delivering complex cross-domain IT pro
 ,
 
 (
-    571,  -- id
+    400344,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Cardano for Corporate ?ctivation',  -- title
     'How might we engage software engineering companies to use their State Of The Art Technologies to improve Cardano Ecosystem?
@@ -15871,7 +15871,7 @@ Experienced in defining, architecting and delivering complex cross-domain IT pro
 ,
 
 (
-    572,  -- id
+    400341,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Token-based PRISM credentials',  -- title
     'It is hard to use blockchain-based transaction data to trigger useful interactions in real-world scenarios.
@@ -15896,7 +15896,7 @@ Experienced in defining, architecting and delivering complex cross-domain IT pro
 ,
 
 (
-    573,  -- id
+    400333,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Fair Stake Pool Economy',  -- title
     'Many sites priorities ranking over other metrics for pool selection, paid for advertising or methods for SPO''s to attract new delegation.
@@ -15931,7 +15931,7 @@ BraveHeart - Electrical Design Engineer, 10years
 ,
 
 (
-    574,  -- id
+    400321,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'International Healthcare & Cardano',  -- title
     'International Health care services growing into Africa & Asia needs securing client & provider info to address security of data & payments.',  -- summary
@@ -15952,7 +15952,7 @@ BraveHeart - Electrical Design Engineer, 10years
 ,
 
 (
-    575,  -- id
+    400316,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'StakingDAO: DAO Tools & Scripts',  -- title
     'There are a lot of DAOs and Dapps being built or planned for Cardano without much understanding of how to build the tools
@@ -15977,7 +15977,7 @@ BraveHeart - Electrical Design Engineer, 10years
 ,
 
 (
-    576,  -- id
+    400314,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Enable Cardano DAO for new users',  -- title
     'Cardano Ecosystem growth is slowed down by not having bridges for already existing Decentralized Self Organizing movements.
@@ -16009,7 +16009,7 @@ BraveHeart - Electrical Design Engineer, 10years
 ,
 
 (
-    577,  -- id
+    400313,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'Trust Registry with Smart Contract',  -- title
     'Creating and maintaining trust registries is a complex, time-consuming and costly exercise
@@ -16034,7 +16034,7 @@ BraveHeart - Electrical Design Engineer, 10years
 ,
 
 (
-    578,  -- id
+    400305,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Wolfram Catalyst Impact Dashboard',  -- title
     'Catalyst requires hours of research for new users to get up to speed, which creates unequal participation between veterans and newcomers.
@@ -16059,7 +16059,7 @@ BraveHeart - Electrical Design Engineer, 10years
 ,
 
 (
-    579,  -- id
+    400304,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Kombat Education Alliance',  -- title
     'Individuals that are new to cryptocurrency are often misguided, lost and sometimes taken advantage of from bad actors in the ecosystem.',  -- summary
@@ -16080,7 +16080,7 @@ BraveHeart - Electrical Design Engineer, 10years
 ,
 
 (
-    580,  -- id
+    400303,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Wolfram Cross-Chain Framework',  -- title
     'The future of crypto is multi-chain and Cardano needs to accelerate the experimentation of cross-chain services.
@@ -16105,7 +16105,7 @@ BraveHeart - Electrical Design Engineer, 10years
 ,
 
 (
-    581,  -- id
+    400301,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'Wolfram Governance Analytics',  -- title
     'The growth of Catalyst will make auditing proposals increasingly difficult which may result in limited visibility and failed oversight.
@@ -16130,7 +16130,7 @@ BraveHeart - Electrical Design Engineer, 10years
 ,
 
 (
-    582,  -- id
+    400297,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'EcoSeed',  -- title
     'We proudly introduce the brand new ECOSeed Cardano token. ECOSeed is designed to encourage responsible waste management worldwide.
@@ -16155,7 +16155,7 @@ BraveHeart - Electrical Design Engineer, 10years
 ,
 
 (
-    583,  -- id
+    400295,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Wolfram Reimagining DeFi as RealFi',  -- title
     'We need to move from current DeFi that is zero-sum in nature, to financing positive sum initiatives that create real wealth.
@@ -16180,7 +16180,7 @@ BraveHeart - Electrical Design Engineer, 10years
 ,
 
 (
-    584,  -- id
+    400284,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Find & organize eSports tournaments',  -- title
     'The majority of gamers dont earn any real-world value from playing video games or competing in tournaments.',  -- summary
@@ -16211,7 +16211,7 @@ eSports fan with a lifetime of gaming experience', -- relevant experience
 ,
 
 (
-    585,  -- id
+    400282,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Mobilize : Grass-root activism',  -- title
     'Supporting causes is hindered by distance, mismanagement and insider vote-rigging. Blockchain offers activists power, control & recognition.
@@ -16245,7 +16245,7 @@ eSports fan with a lifetime of gaming experience', -- relevant experience
 ,
 
 (
-    586,  -- id
+    400280,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'The Workers Protocol (WP)',  -- title
     'Factory workers are faceless. While the quantification of their added value exists, their individuality disappears behind the statistics.
@@ -16275,7 +16275,7 @@ As the head of Decathlon Ethiopia''s production in Hawassa, we''ve managed thous
 ,
 
 (
-    587,  -- id
+    400279,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'smART Mint: DIY evolving NFTs',  -- title
     'There is no solution for creatives to mint evolving, programmable NFTs, for which there is a high demand, without programming knowledge.
@@ -16307,7 +16307,7 @@ Collaborated on art-tech projects including London Fashion Week, minted programm
 ,
 
 (
-    588,  -- id
+    400273,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'CHAINS NFT DEVELOPMENT',  -- title
     'WERE BUILDING A PLATFORM THAT CONNECTS WIRELESSLY TO HEALTH RECORD
@@ -16332,7 +16332,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    589,  -- id
+    400269,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     '@energiasocial powered by cardano',  -- title
     'There''s a negative outcome from the interaction between energy generation and users in today''s modern social structure
@@ -16357,7 +16357,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    590,  -- id
+    400251,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Mining traceability in a war zone',  -- title
     ' The DRC has strategic mining reserves: GOLD, Coltan, cobalt, uranium whose exploitation does not benefit the population following smuggling
@@ -16387,7 +16387,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    591,  -- id
+    400234,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Genealogy registry in Goma, DRCongo',  -- title
     'Dem. Rep. of Congo is one of a handful of countries with no national ID implementation. Crypto Know-Your-Customer is thus unachievable
@@ -16417,7 +16417,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    592,  -- id
+    400224,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Migration of Mobile AR MMORPG',  -- title
     'Cardano needs more real games, not only CNFT collection games to make mainstream gamers consider playing a blockchain game.',  -- summary
@@ -16444,7 +16444,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    593,  -- id
+    400211,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Guarenteed Income Distribution',  -- title
     'How can Cardano use a basic income to solve scarcity-based issues (homelessness, poverty, illness, illliquidity) impeding scaled adoption?',  -- summary
@@ -16465,7 +16465,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    594,  -- id
+    400210,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Documentary: South America',  -- title
     'Many recognize Cardano as a way of making money, ignoring Project Catalyst''s goals to act as a tool to create positive change in the world.
@@ -16495,7 +16495,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    595,  -- id
+    400207,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'ADIUVAT: Find your place.',  -- title
     'Sedentary digital user, content consumer, and little purchasing power: replaces life situations that strengthen the human spirit as juncture
@@ -16520,7 +16520,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    596,  -- id
+    400206,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Cardano Caribbean',  -- title
     'Few people in the Caribbean region are familiar with blockchain technology and how to utilize it within their professions and beyond.
@@ -16545,7 +16545,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    597,  -- id
+    400205,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Exhibit Largest BlockChainEXPO(JP)',  -- title
     'Only few JP and East Asia companies recognize Cardano as main BLOCKCHAIN! so, it is difficult to adopt CARDANO into the real business world.
@@ -16570,7 +16570,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    598,  -- id
+    400204,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'NFT-Guild: NFT Royalty Standards',  -- title
     'The discussions around NFT Royalty Standards have stalled. The CIP-27 solution has not been widely adopted by marketplaces.
@@ -16595,7 +16595,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    599,  -- id
+    400196,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Divine Blockchain - Phase I',  -- title
     'Bad temperature monitoring, the storage conditions through the entire supply chain are the most common cause of loss of a wine''s quality.',  -- summary
@@ -16616,7 +16616,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    600,  -- id
+    400195,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Leapfrogging Industrialization',  -- title
     'Industrial production in Africa is far below what it could be. A new approach to Leapfrogging the status quo is needed.
@@ -16641,7 +16641,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    601,  -- id
+    400180,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'USA East Coast Cardano CommunityHub',  -- title
     'There are 500+ Colleges, and 9,000+ IT companies in the NorthEastern US, and no Community Hub. How can we reach this market in the best way?
@@ -16671,7 +16671,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    602,  -- id
+    400171,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Citizen Assemblies',  -- title
     'The lack of effective participatory methods of governance results in oppression, corruption and exploitation.
@@ -16696,7 +16696,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    603,  -- id
+    400164,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'NFT - Proof of Authenticity',  -- title
     'How do you verify the origin, the legitimacy, and the rights associated with an NFT? If you cannot, why risk buying it? Only FOMO?
@@ -16721,7 +16721,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    604,  -- id
+    400153,  -- id
     (SELECT row_id FROM objective WHERE id=21 AND event=8), -- objective
     'vCA-tool Dev & Maitain - AIM',  -- title
     'The vCA-tool needs to be updated for each fund. Additional features can be added.
@@ -16746,7 +16746,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    605,  -- id
+    400152,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Cardano Capacity Building Program',  -- title
     'In French speaking west African countries there is a lack of a good functioning capacity building program in French on Cardano.',  -- summary
@@ -16767,7 +16767,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    606,  -- id
+    400150,  -- id
     (SELECT row_id FROM objective WHERE id=21 AND event=8), -- objective
     'CA-tool Dev & Maintenance - AIM',  -- title
     'The CA-tool needs fund-on-fund updates and maintenance and additional features developed..
@@ -16792,7 +16792,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    607,  -- id
+    400140,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Ideation Protocol Work Group',  -- title
     'Projects working on ideation solutions are not communicating. Communication between these solutions is required.
@@ -16817,7 +16817,7 @@ NEW WIRELESS COLD WALLET (INTERNAL WIRELESS)',  -- summary
 ,
 
 (
-    608,  -- id
+    400124,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano Accelerator for India',  -- title
     'Entrepreneurs find it difficult to find an affordable & knowledgeable web3 developer in India to validate their idea through MVP.
@@ -16851,7 +16851,7 @@ Global - Techstars- Barclays Accelerator, SOSV Accelerator
 ,
 
 (
-    609,  -- id
+    400119,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Carbon Neutral Hemp Supply-Chain',  -- title
     'We face an often overlooked but very consequential problem - soil contamination. Removing contaminants safely is difficult and expensive.
@@ -16876,7 +16876,7 @@ Global - Techstars- Barclays Accelerator, SOSV Accelerator
 ,
 
 (
-    610,  -- id
+    400117,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'MADAO New Mexico Ambassador program',  -- title
     'MADAO needs to move past a cold-start problem within our eCommerce platform.',  -- summary
@@ -16897,7 +16897,7 @@ Global - Techstars- Barclays Accelerator, SOSV Accelerator
 ,
 
 (
-    611,  -- id
+    400110,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Blockchain Class by adatruth.com',  -- title
     'Newcomers need education to understand the system + recognise scams. Lack of content on real world use cases explaining the vision + basics.
@@ -16932,7 +16932,7 @@ https://www.adatruth.com
 ,
 
 (
-    612,  -- id
+    400101,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Business Solutions',  -- title
     'Cardano with its research-based high-quality approach has great potential in real-world Industry and Business applications (B2B/B2B2C/B2C).
@@ -16955,7 +16955,7 @@ https://www.adatruth.com
 ,
 
 (
-    613,  -- id
+    400097,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Licensing Remixed Music On-Chain',  -- title
     'Most remixes are unofficial, creating revenue leakage for the original Artist and limiting the potential of a remix / mixtape.
@@ -16999,7 +16999,7 @@ https://www.adatruth.com
 ,
 
 (
-    614,  -- id
+    400096,  -- id
     (SELECT row_id FROM objective WHERE id=21 AND event=8), -- objective
     'Improving Integrity of CA Processes',  -- title
     'The (v)CA assessments of Catalyst proposals require the highest level of integrity possible to ensure the selection of the best proposals.
@@ -17029,7 +17029,7 @@ Allison From, CryptoAlley, is the past Circle rep. for the General Voter and is
 ,
 
 (
-    615,  -- id
+    400085,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Subscription-based Funding',  -- title
     'There are teams providing valuable services to the community. Most of these services require continuous efforts, are not ''project based''.
@@ -17052,7 +17052,7 @@ Allison From, CryptoAlley, is the past Circle rep. for the General Voter and is
 ,
 
 (
-    616,  -- id
+    400079,  -- id
     (SELECT row_id FROM objective WHERE id=5 AND event=8), -- objective
     'Perun Channels for Cardano',  -- title
     'Cardano does not have a deployed state channel framework, yet. The Hydra protocol is still WIP.',  -- summary
@@ -17073,7 +17073,7 @@ Allison From, CryptoAlley, is the past Circle rep. for the General Voter and is
 ,
 
 (
-    617,  -- id
+    400078,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Cardano Recycling DApp',  -- title
     'Used recyclable plastics must end up in recycling hubs. However, 82% of used recyclable plastics end up in the oceans and/or on the streets.
@@ -17098,7 +17098,7 @@ Allison From, CryptoAlley, is the past Circle rep. for the General Voter and is
 ,
 
 (
-    618,  -- id
+    400077,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'MADAO: Mutual Aid DAO User Client',  -- title
     'People live paycheck-to-paycheck. The spending-labor loop creates a liquidity crunch--limited labor demand limits spending, and vice-versa.
@@ -17143,7 +17143,7 @@ https://twitter.com/ShaelRiley
 ,
 
 (
-    619,  -- id
+    400072,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'New Members Engagement 2- AIM',  -- title
     'New members/mentors wish to support Catalyst but it is time-consuming and complex to learn how to best engage.
@@ -17168,7 +17168,7 @@ https://twitter.com/ShaelRiley
 ,
 
 (
-    620,  -- id
+    400070,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Mentoring Africa to Success',  -- title
     'There are many proposers in Africa that encounter difficulties to navigate the Catalyst process and to submit quality proposals.
@@ -17193,7 +17193,7 @@ https://twitter.com/ShaelRiley
 ,
 
 (
-    621,  -- id
+    400069,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Scale: Nationwide Innovation Hubs',  -- title
     'Working with one hub at a time will take too long to achieve what is needed to scale. There is an existing infrastructure of hubs for scale
@@ -17218,7 +17218,7 @@ https://twitter.com/ShaelRiley
 ,
 
 (
-    622,  -- id
+    400064,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'DCorps - Digital company registry',  -- title
     'Organizations cannot have a corresponding digital identity that can operate securely and safely in the Digital World.
@@ -17243,7 +17243,7 @@ https://twitter.com/ShaelRiley
 ,
 
 (
-    623,  -- id
+    400061,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'LEVERAGING NETWORKS IN AFRICA',  -- title
     'There is limited access as well as information on Cardano and its potential in Africa
@@ -17291,7 +17291,7 @@ Certified Blockchain Developer and Architect
 ,
 
 (
-    624,  -- id
+    400058,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'DLT360: WEBSITE & Video - Next Step',  -- title
     'WEBsite and Video-clips are major delivery-channels of DLT360. With Fund 7 we get to MVP quality, but easy RADAR-accessibility is lacking.
@@ -17323,7 +17323,7 @@ Detailed information & links provided in ''Feasibility'' section below.
 ,
 
 (
-    625,  -- id
+    400051,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Blockchain Buenos Aires Hub',  -- title
     'The Cardano Community in Argentina is growing potentially everyday, presential events will stronger the multi-interaction in our Community
@@ -17363,7 +17363,7 @@ Community Manager of stake pool
 ,
 
 (
-    626,  -- id
+    400041,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'DLT360: Smart Internship (6 months)',  -- title
     'Catalyst''s quarterly project funding and reporting introduces a high administrative load on our team of domain-experts
@@ -17390,7 +17390,7 @@ Detailed information & links provided in ''Feasibility'' section below.
 ,
 
 (
-    627,  -- id
+    400040,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Cardax DEX Plutarch Code Audit',  -- title
     'DeFi protocols built in Plutarch are new, untested smart contracts that will soon hold billions in TVL.',  -- summary
@@ -17411,7 +17411,7 @@ Detailed information & links provided in ''Feasibility'' section below.
 ,
 
 (
-    628,  -- id
+    400038,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Learn & Earn for Refugees',  -- title
     'Rohingya and other refugees lack formal education and financial access in refugee camps and host countries, leading to social inclusion.
@@ -17436,7 +17436,7 @@ Detailed information & links provided in ''Feasibility'' section below.
 ,
 
 (
-    629,  -- id
+    400037,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Animated Explainers for the world',  -- title
     'The world is crowded with junk content, we need quality content to stand out, and spark the conversation.
@@ -17461,7 +17461,7 @@ Detailed information & links provided in ''Feasibility'' section below.
 ,
 
 (
-    630,  -- id
+    400027,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'DirectEd-Student Scholarship Portal',  -- title
     'Many students in Africa do not have the means to realise their full potential. Donation services lack efficiency, transparency and security.
@@ -17486,7 +17486,7 @@ Detailed information & links provided in ''Feasibility'' section below.
 ,
 
 (
-    631,  -- id
+    400026,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'DLT360: Technology RADAR Team',  -- title
     'The DLT360 Risk & Opportunity RADAR provides a clear view on technology topics and interoperability. This needs to be periodically updated
@@ -17521,7 +17521,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    632,  -- id
+    400023,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Fundraising the LV Arts District',  -- title
     'Fundraising methods are overdue for change. The city of Las Vegas seeks a community-building fundraising strategy utilizing DLT technology.',  -- summary
@@ -17542,7 +17542,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    633,  -- id
+    400022,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Sign-in with Cardano',  -- title
     'Secure authentication into apps provided by social login put user''s data at risk. Why can''t we authenticate safely and privately via web3?
@@ -17567,7 +17567,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    634,  -- id
+    400019,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'DirectEd - Donations dApp',  -- title
     'Many students in Africa do not have the means to realise their full potential. Donation services lack efficiency, transparency and security.
@@ -17592,7 +17592,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    635,  -- id
+    400008,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'DLT360: Metaverse - Requirements',  -- title
     'WEB 3.0 and Metaverse recently became inflationary used buzzwords, but minimum requirements regarding solid tech-foundation are lacking
@@ -17627,7 +17627,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    636,  -- id
+    400005,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Checkpoint: Blockchain Editorial',  -- title
     'A lack of real content in multiverses and blockchain projects - a huge barrier to entry. No one knows how to distribute content. We do
@@ -17657,7 +17657,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    637,  -- id
+    400002,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Cardano: Solutions for Cannabis',  -- title
     'Cannabis is a cash-only business; facing regulatory conflicts, loss of capital via theft, error, & inability to use POS systems and banking.',  -- summary
@@ -17678,7 +17678,7 @@ I have been in the games industry for over 15 years and have an already establis
 ,
 
 (
-    638,  -- id
+    399991,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'DLT360: Metaverse and Taxonomy',  -- title
     'WEB3.0 & Metaverse were noticed by a wider public in 2021, but everything is still very fuzzy. Ridiculous projects call themselves Metaverse
@@ -17710,7 +17710,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    639,  -- id
+    399983,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'DLT360: Metaverse Interoperability',  -- title
     'Without basic definitions and cross-chain interoperability, WEB 3.0 and Metaverse will just be empty marketing buzzwords
@@ -17745,7 +17745,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    640,  -- id
+    399973,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'DLT360: Environment RADAR Team',  -- title
     'DLT360 Risk & Opportunity Radar provides a holistic view on Environment/Health/Ethics & Reputation aspects. This needs to be kept up-to-date
@@ -17780,7 +17780,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    641,  -- id
+    399969,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Haskell Course for Vietnamese',  -- title
     'There are many developers who are very interested in building projects on Cardano but there are not any Haskell courses in Vietnamese.
@@ -17805,7 +17805,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    642,  -- id
+    399965,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'NGO Outreach & Integration',  -- title
     'How can NGOs in developing countries receive funding from Cardano for income generating development projects to transform more lives?
@@ -17828,7 +17828,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    643,  -- id
+    399964,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'NFT Platform for business cases',  -- title
     'NFT solves many real-world scenarios for small and mid-size businesses but misses adoptions due to no UX/Tools that can facilitate usage.
@@ -17853,7 +17853,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    644,  -- id
+    399961,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Haskell Course For Beginner',  -- title
     'There are many people who really want to write smart contracts and build projects on Cardano. But Haskell is a big barrier for beginners
@@ -17879,7 +17879,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    645,  -- id
+    399957,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Project Support Stake pool in Japan',  -- title
     'Due to TAX problem in Japan, some ADA holder stopped Staking. On the other hands, there is many possibility and issue around Cardano spread.
@@ -17904,7 +17904,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    646,  -- id
+    399945,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'NFT as an event ticket',  -- title
     'NFT''s into mainstream ticketing so people can feel like it''s an actual identity.',  -- summary
@@ -17925,7 +17925,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    647,  -- id
+    399940,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'DLT360: Business RADAR Team',  -- title
     'The DLT360 Risk and Opportunity Radar provides a global view on Economy, Business and Industry with periodical updates & quarterly reporting
@@ -17960,7 +17960,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    648,  -- id
+    399939,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'Trustworthy News',  -- title
     'The digital news fragmentation allows unreliable parties to publish content making audiences less informed due to the lack of accountability
@@ -17992,7 +17992,7 @@ Our team has professionals with more than 20 years of experience in
 ,
 
 (
-    649,  -- id
+    399926,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'DLT360: Agriculture and Metaverse',  -- title
     'Agricultural communities and initiatives are not yet sufficiently aware of the disruptive potential of DLT/Blockchain, WEB 3.0 and Metaverse
@@ -18027,7 +18027,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    650,  -- id
+    399921,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'B2B Dinner Series by MikeBettsCook0',  -- title
     'Blockchain businesses need ways to show their tech and explain it''s applications. I''ve made a living uniting people through meals.',  -- summary
@@ -18048,7 +18048,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    651,  -- id
+    399917,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Bridging NFTs -> remint on Cardano',  -- title
     'No solution is under development for migrating NFTs (& also fungible tokens) from other chains to Cardano. This need to be done trustworthy.
@@ -18073,7 +18073,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    652,  -- id
+    399916,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'DLT360: CPG Brands and Metaverse',  -- title
     'CPG brands are focused on Digital Transformation, but many have not yet understood the disruptive potential of DLT, WEB3.0 and the Metaverse
@@ -18108,7 +18108,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    653,  -- id
+    399906,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'China Info Hub Continued- Dumpling',  -- title
     'The Cardano Chinese-speaking community has been forming nicely since F4. Continue the work to keep educating the Chinese-speakers globally
@@ -18143,7 +18143,7 @@ Hosts Twitter Spaces, connecting the Chinese community with the international Ca
 ,
 
 (
-    654,  -- id
+    399904,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'DLT360: Machines and the Metaverse',  -- title
     'Machine & equipment manufacturers are struggling to re-position their business models. Industrial IoT has not brought the expected benefits
@@ -18178,7 +18178,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    655,  -- id
+    399888,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Hub TAIWAN',  -- title
     'The Cardano community in Taiwan is limited, and most people, especially university students, have little knowledge about crypto or Cardano.
@@ -18223,7 +18223,7 @@ Finalist at SM Entertainment audition 2017
 ,
 
 (
-    656,  -- id
+    399884,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'DLT360: Industry Onboarding Videos',  -- title
     'Many decision makers in industry do not yet understand the potential of DLT/Blockchain, WEB3.0 and Metaverse, also due to bad communication
@@ -18258,7 +18258,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    657,  -- id
+    399879,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Verifiable Digital Receipts',  -- title
     'Insurers and Creditors can''t utilize the valuable spend data captured in invoices and receipts at scale.
@@ -18287,7 +18287,7 @@ Team consists of product manager, UI/UX designer, developer and cryptographer/de
 ,
 
 (
-    658,  -- id
+    399872,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'DLT360: Governance RADAR Team',  -- title
     'The DLT360 Risk & Opportunity Radar provides an effective overview about important governance aspects. This needs periodic review and update
@@ -18322,7 +18322,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    659,  -- id
+    399852,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Coopercrypto',  -- title
     'A falta de cooperaç?o entre as comunidades blockchain atrasa o crescimento da comunidade crypto em geral',  -- summary
@@ -18347,7 +18347,7 @@ Hoje trabalho na cooperativa Capal.', -- relevant experience
 ,
 
 (
-    660,  -- id
+    399849,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Decentralize Impact',  -- title
     'The startup ecosystem gets high retention rates of the projects-to-be incubated with a lack of orientation to Cardano solutions in N-A.',  -- summary
@@ -18368,7 +18368,7 @@ Hoje trabalho na cooperativa Capal.', -- relevant experience
 ,
 
 (
-    661,  -- id
+    399847,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'DLT360: Review Catalyst Funnel',  -- title
     'Fund 2 to Fund 7 has funded hundreds of proposals, but many good ideas and/or collaboration possibilities were parked or rejected
@@ -18395,7 +18395,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    662,  -- id
+    399842,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Fetachain - IIoT Cardano Framework',  -- title
     'Customers have difficulty to verify the quality of the product from food manufacturers and vice versa, without centralized certifications.
@@ -18420,7 +18420,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    663,  -- id
+    399840,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'DLT360: Metaverse and Governance',  -- title
     'Without basic definitions and open cross-chain governance, WEB 3.0 and Metaverse will just be empty marketing buzzwords
@@ -18455,7 +18455,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    664,  -- id
+    399832,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'DLT360: DID/ZKP & GDPR-Data Privacy',  -- title
     'DLT/Blockchain is apparently in conflict with EU-Personal Data Privacy regulation and with major GDPR PbD (Privacy-by-Design) principles
@@ -18490,7 +18490,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    665,  -- id
+    399829,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Washing Machines powered by Wastes',  -- title
     'Solve the waste management problem by combining an ecofriendly/opensource technology with a decentralized NFT fundraising solution on ADA',  -- summary
@@ -18511,7 +18511,7 @@ Detailed information & links provided in ''Feasibility'' section below
 ,
 
 (
-    666,  -- id
+    399826,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'DLT360: Regulatory RADAR Team',  -- title
     'DLT360 Risk and Opportunity Radar provides a global regulatory overview - this needs the be periodically researched, updated and reported
@@ -18542,7 +18542,7 @@ Detailed information & links provided in feasibility section below
 ,
 
 (
-    667,  -- id
+    399818,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Bridging the Food Security gap',  -- title
     'Africa must become self-sufficient in agriculture. But the financing shortfall re agriculture is staggering at USD 65 billion p.a. \[1\]',  -- summary
@@ -18563,7 +18563,7 @@ Detailed information & links provided in feasibility section below
 ,
 
 (
-    668,  -- id
+    399817,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'DLT360: EU-Regulation Lobbying',  -- title
     'Various important regulatory frameworks are subject of commentary by domain experts (e.g. Financial, Data Privacy, Competition Regulations)
@@ -18594,7 +18594,7 @@ Detailed information & links provided in feasibility section below
 ,
 
 (
-    669,  -- id
+    399816,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Petri Nets: a model to define dApps',  -- title
     'Its difficult to model the flow of concurrent asynchronous processes (Smart Contracts) in the development of dApps',  -- summary
@@ -18615,7 +18615,7 @@ Detailed information & links provided in feasibility section below
 ,
 
 (
-    670,  -- id
+    399813,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Lokole/Cardano community Networks',  -- title
     'The best way to continue and to seed grow Africa is to tap onto the existing proven technologies which enables digital networking connection
@@ -18640,7 +18640,7 @@ Detailed information & links provided in feasibility section below
 ,
 
 (
-    671,  -- id
+    399806,  -- id
     (SELECT row_id FROM objective WHERE id=5 AND event=8), -- objective
     'Simplify SPO rollups in Vietnam',  -- title
     'Most of the stake pools are running on common hosting providers (AWS, GCP, Azure). we need a self-reliant network rather than it is now.
@@ -18665,7 +18665,7 @@ Detailed information & links provided in feasibility section below
 ,
 
 (
-    672,  -- id
+    399805,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Cardano/Lokole Network integration',  -- title
     ' 
@@ -18696,7 +18696,7 @@ Group of Open Source developers, software engineers, coders and electronic techn
 ,
 
 (
-    673,  -- id
+    399803,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'ADABet: Betting Site for Everything',  -- title
     'Use your portfolio''s ADAs to monetize through betting with everyday events and subjects, bringing utility, entertainment and profits.
@@ -18721,7 +18721,7 @@ Group of Open Source developers, software engineers, coders and electronic techn
 ,
 
 (
-    674,  -- id
+    399801,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Funded project - ongoing operations',  -- title
     'How can we create a positive Experience for already funded projects which need time and resources to achieve next levels.
@@ -18744,7 +18744,7 @@ Group of Open Source developers, software engineers, coders and electronic techn
 ,
 
 (
-    675,  -- id
+    399795,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Continue Funding SSI Projects',  -- title
     'Are you currently working on an Atala PRISM project that requires more funding to enhance what you have already built?',  -- summary
@@ -18765,7 +18765,7 @@ Group of Open Source developers, software engineers, coders and electronic techn
 ,
 
 (
-    676,  -- id
+    399791,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'Bridge Atala and Sovrin -Indy/Aries',  -- title
     'Cardano Atala is not interoperable with the Sovrin Network',  -- summary
@@ -18786,7 +18786,7 @@ Group of Open Source developers, software engineers, coders and electronic techn
 ,
 
 (
-    677,  -- id
+    399788,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'Green Yoma - SSI SDG Marketplace',  -- title
     'To measure, verify and incentivise SDG impact claims, we require scalable credential issuance and smart contract capabilities.
@@ -18811,7 +18811,7 @@ Group of Open Source developers, software engineers, coders and electronic techn
 ,
 
 (
-    678,  -- id
+    399772,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'SSI - Design the future of identity',  -- title
     'How might we use the premises of SSI / Decentralized Identity to design products and services that solve real-world problems?',  -- summary
@@ -18832,7 +18832,7 @@ Group of Open Source developers, software engineers, coders and electronic techn
 ,
 
 (
-    679,  -- id
+    399771,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Legal & Financial Implementations',  -- title
     'How can we build effective solutions to explore and provide legal & financial services and support to funded Proposers.',  -- summary
@@ -18853,7 +18853,7 @@ Group of Open Source developers, software engineers, coders and electronic techn
 ,
 
 (
-    680,  -- id
+    399768,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'PlayerMint Play-to-Earn Marketplace',  -- title
     'Gamers are crypto interested but dont have a platform that integrates blockchain into the games they are already playing.
@@ -18883,7 +18883,7 @@ We have partnered with MLabs to build out the products codebase.
 ,
 
 (
-    681,  -- id
+    399765,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Cardano and Smart City Awareness',  -- title
     'Cardano will power the Entebbe Smart City - how do we raise awareness and educate residents in the city about the project and Cardano?',  -- summary
@@ -18908,7 +18908,7 @@ Robert Kabega - 20 years of experience promoting artists in London, UK.', -- rel
 ,
 
 (
-    682,  -- id
+    399750,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Rarety.io : Multi-Sig NFT Launchpad',  -- title
     'There is a need for an easy-to-use, efficient minting system and Launchpad available for NFT projects in the Cardano Ecosystem.',  -- summary
@@ -18929,7 +18929,7 @@ Robert Kabega - 20 years of experience promoting artists in London, UK.', -- rel
 ,
 
 (
-    683,  -- id
+    399746,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'knowcardaknow, a marketplace',  -- title
     'Not everyone''s capable of nor good at DYOR & the many Cardano resources available can overwhelm new members and no-coiners to our community.
@@ -18964,7 +18964,7 @@ Bitbucket - https://bit.ly/3ssPtlC
 ,
 
 (
-    684,  -- id
+    399741,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Skrypt Labs - Innovation & Adoption',  -- title
     'There is a lack of Indian startups building products and services on Cardano. India has a big developer talent pool that is under-utilized.
@@ -19000,7 +19000,7 @@ Deqree (https://youtu.be/GazDTaRKpjQ)
 ,
 
 (
-    685,  -- id
+    399737,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Challenge & Scouted for Students??',  -- title
     'How can we provide Student Entrepreneurs with a place to appeal their ideas to the world and an opportunity to connect with Engineers?',  -- summary
@@ -19021,7 +19021,7 @@ Deqree (https://youtu.be/GazDTaRKpjQ)
 ,
 
 (
-    686,  -- id
+    399730,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Stonerz Club Community Hub!',  -- title
     'The Cardano Stonerz Club is already a valued Cardano community Hub. We would like to scale up to increase its outreach in the community.
@@ -19046,7 +19046,7 @@ Deqree (https://youtu.be/GazDTaRKpjQ)
 ,
 
 (
-    687,  -- id
+    399728,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'DUB popular ADA Video for the World',  -- title
     '10% of the worlds population speaks English. Would gather open source video content about Cardano then translate / DUB different languages
@@ -19071,7 +19071,7 @@ Deqree (https://youtu.be/GazDTaRKpjQ)
 ,
 
 (
-    688,  -- id
+    399713,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'MinConnect',  -- title
     'After some time, we have noticed that small traders of raw materials have difficulties in selling their products',  -- summary
@@ -19092,7 +19092,7 @@ Deqree (https://youtu.be/GazDTaRKpjQ)
 ,
 
 (
-    689,  -- id
+    399710,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Address Verification Ecosystem',  -- title
     'Multiple KYC SSI use cases start with ID verifiers but no address verifiers.
@@ -19122,7 +19122,7 @@ Inability to verify unbanked/unaddressed population groups.
 ,
 
 (
-    690,  -- id
+    399704,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Automated Multilingual Tool',  -- title
     'Marketing in a world that aims for Web 3.0 relies on "manual-work and trust" and is not scalable.',  -- summary
@@ -19146,7 +19146,7 @@ Inability to verify unbanked/unaddressed population groups.
 ,
 
 (
-    691,  -- id
+    399702,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'CardanoLAND',  -- title
     'Poor people cannot afford to access credit for home/business/land ownership/physical assets/digital assets',  -- summary
@@ -19169,7 +19169,7 @@ I am good developing the overall vision and goals but lack the technical experti
 ,
 
 (
-    692,  -- id
+    399697,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'Traveller ID Ecosystem',  -- title
     'Traveller info is siloed in multiple centralised websites and the user does not have any control over it.
@@ -19194,7 +19194,7 @@ I am good developing the overall vision and goals but lack the technical experti
 ,
 
 (
-    693,  -- id
+    399696,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Collective Wellbeing via Cardano ??',  -- title
     'People are suffering from mental health conditions, and we all pay the cost. Simple treatment can be effective, but access is limited.
@@ -19228,7 +19228,7 @@ skilled with web development, wallet integration, smart contracts
 ,
 
 (
-    694,  -- id
+    399695,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'On-boarding French Developers',  -- title
     '\--
@@ -19257,7 +19257,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    695,  -- id
+    399693,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'DAOs <3 Cardano',  -- title
     'How can we make Cardano the go-to choice for building DAOs? What tools can we provide to enable effective DAO''s Creation & Operation
@@ -19280,7 +19280,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    696,  -- id
+    399676,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'A More Robust NFT standard',  -- title
     'The current NFT ecosystem in Cardano doesn''t have a complete standard that accounts for metadata, external data reference, and royalties.
@@ -19305,7 +19305,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    697,  -- id
+    399675,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'CardanoOutreach - India Focus',  -- title
     'We have difficulty reaching Indian Developers due to language gaps. We cannot currently meet with most Indian students and professors.',  -- summary
@@ -19326,7 +19326,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    698,  -- id
+    399669,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Decentralized Cinema Festival',  -- title
     'NFTs are too associated with digital images or worse scams. The NFT needs a new use case that can showcase its true potential. 
@@ -19356,7 +19356,7 @@ Plus all the resources of the NFT-DAO.
 ,
 
 (
-    699,  -- id
+    399656,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'NEURALPRINT: Neural ID''s & NFT''s',  -- title
     'Basic ID mechanisms, e.g. fingerprints/keys, are ill-suited for accelerating cybersecurity risks and dynamic complex environments.
@@ -19381,7 +19381,7 @@ Plus all the resources of the NFT-DAO.
 ,
 
 (
-    700,  -- id
+    399651,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Decentralized Community Chat Server',  -- title
     'Foss communities rely on Discord for hosting. Self-hosted alternatives lack incentive, so most projects are on proprietary servers.',  -- summary
@@ -19408,7 +19408,7 @@ Seeking developer interested in integrating web3 wallets with federated chat sof
 ,
 
 (
-    701,  -- id
+    399650,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'CardanoOutreach - Africa Focus',  -- title
     'We have difficulty reaching African Developers due to language gaps. We cannot currently meet with most African students and professors.',  -- summary
@@ -19429,7 +19429,7 @@ Seeking developer interested in integrating web3 wallets with federated chat sof
 ,
 
 (
-    702,  -- id
+    399648,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Lokole/Cardano community Networks',  -- title
     'Because 40% of the world''s population cannot access internet to due to poverty, building another online Dapp won''t still reach out to them.
@@ -19454,7 +19454,7 @@ Seeking developer interested in integrating web3 wallets with federated chat sof
 ,
 
 (
-    703,  -- id
+    399637,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'PlayCardano.com ADA Prediction Game',  -- title
     'Gamers don''t have a gaming destination to spend and win ADA coins. There is also a need for an easy, fast, and fun game everyone can play.
@@ -19479,7 +19479,7 @@ Seeking developer interested in integrating web3 wallets with federated chat sof
 ,
 
 (
-    704,  -- id
+    399629,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Barter exchange on Cardano',  -- title
     'Enterprises encounter with liqiuidity problem with their illiquid assets. Barter exchange on a blockchain platform may solve this problem.',  -- summary
@@ -19502,7 +19502,7 @@ I tried to set up a barter exchange business in Hanoi (Vietnam) in 2012 - 2013. 
 ,
 
 (
-    705,  -- id
+    399613,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Uganda Business & Technical Hub',  -- title
     'There is a need to create a collaborative space to educate, train developers & entrepreneurs in order to foster Cardano-based solutions.
@@ -19527,7 +19527,7 @@ I tried to set up a barter exchange business in Hanoi (Vietnam) in 2012 - 2013. 
 ,
 
 (
-    706,  -- id
+    399590,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Flooftopia: Social CNFT MMO Game!',  -- title
     'Current NFTs and NFT games focus on rigid NFT structures and does not cater well to broad demographics.
@@ -19582,7 +19582,7 @@ Strategic Advisor: Marcin
 ,
 
 (
-    707,  -- id
+    399589,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Establish Center for Coin Liberty',  -- title
     'How do we secure favorable regulation with continuous advocacy and vigilance in mainstream policy discussion in Ghana?
@@ -19612,7 +19612,7 @@ Fund 7 proposer and member of WADA - Ghana
 ,
 
 (
-    708,  -- id
+    399586,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Connecting Tabletop Games & Cardano',  -- title
     'Tabletop gaming and the physical collectible market is a prime target for integration with Cardano. This is an untapped market for Cardano.
@@ -19652,7 +19652,7 @@ https://www.linkedin.com/in/lisa-lee-9822821aa/
 ,
 
 (
-    709,  -- id
+    399578,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Cardano development library in C++',  -- title
     'The Cardano ecosystem does not have a native C++ library which isolates Cardano from one of the largest open-source developer communities.',  -- summary
@@ -19673,7 +19673,7 @@ https://www.linkedin.com/in/lisa-lee-9822821aa/
 ,
 
 (
-    710,  -- id
+    399558,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Escrow Smart Contract for dApps ??',  -- title
     'Lack of open source Escrow Plutus Contract examples ready to implement by dApps where time, value & deliverables are the main constraints.
@@ -19698,7 +19698,7 @@ https://www.linkedin.com/in/lisa-lee-9822821aa/
 ,
 
 (
-    711,  -- id
+    399557,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Bonfire - Scheduling dApp ??',  -- title
     'People with different skill-sets in Cardano community don''t have an easy way to monetize the time spent in helping other peoples'' problems.
@@ -19723,7 +19723,7 @@ https://www.linkedin.com/in/lisa-lee-9822821aa/
 ,
 
 (
-    712,  -- id
+    399555,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Mobile In-App Wallet (RN) ??',  -- title
     'There doesn''t exist yet a wallet solution for mobile dApps to allow people to receive and send payments without dealing with private keys.
@@ -19748,7 +19748,7 @@ https://www.linkedin.com/in/lisa-lee-9822821aa/
 ,
 
 (
-    713,  -- id
+    399550,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Improve Catalyst Search-ability',  -- title
     'Funded proposals are poorly organized and cant be intuitively searched and explored when looking for solutions, answers, and inspiration.',  -- summary
@@ -19769,7 +19769,7 @@ https://www.linkedin.com/in/lisa-lee-9822821aa/
 ,
 
 (
-    714,  -- id
+    399545,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Open Source Fungify',  -- title
     'There are very few Plutus examples to reference, especially examples of entire dApps with complex contracts. This impedes development.
@@ -19794,7 +19794,7 @@ https://www.linkedin.com/in/lisa-lee-9822821aa/
 ,
 
 (
-    715,  -- id
+    399544,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Integrations and utilities',  -- title
     'How to bring integration and utility to the token structure provided by the cardano ecosystem in order to improve it?',  -- summary
@@ -19815,7 +19815,7 @@ https://www.linkedin.com/in/lisa-lee-9822821aa/
 ,
 
 (
-    716,  -- id
+    399532,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'DLT360: China Industry Applications',  -- title
     'Blockchain-adoption in global industry requires inclusion of the Chinese Market. This is challenging due to the very specific regulations
@@ -19849,7 +19849,7 @@ Detailed information & links provided in feasibility section below
 ,
 
 (
-    717,  -- id
+    399526,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Eth Rehab - Recovery with Cardano',  -- title
     'Ethereum users may not understand they need to be rehabilitated. Eth Rehab will serve as a info hub for a smooth transition to Cardano.
@@ -19874,7 +19874,7 @@ Detailed information & links provided in feasibility section below
 ,
 
 (
-    718,  -- id
+    399517,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'CARDANO FRENCH COMMUNITY IN DRC',  -- title
     'Projects developed in French-speaking African countries lack information on blockchain technology in general.',  -- summary
@@ -19895,7 +19895,7 @@ Detailed information & links provided in feasibility section below
 ,
 
 (
-    719,  -- id
+    399497,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Incentivized learning to move users',  -- title
     'Switching to a new ecosystem is risky and daunting. Farming incentives encourage movement but attract mercenary farmers not actual users.
@@ -19925,7 +19925,7 @@ Plutus Pioneer, Developer, and Blockchain enthusiast
 ,
 
 (
-    720,  -- id
+    399491,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'University/College Outreach ',  -- title
     'We need to reach out to university and college students and graduates to raise awareness of Cardano and the opportunities that exist.',  -- summary
@@ -19946,7 +19946,7 @@ Plutus Pioneer, Developer, and Blockchain enthusiast
 ,
 
 (
-    721,  -- id
+    399482,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Grow East Asia, Grow Cardano',  -- title
     'How do we grow the Cardano ecosystem in East Asia in an inclusive and supportive way? The same way we do in Africa, focused initiatives!
@@ -19969,7 +19969,7 @@ Plutus Pioneer, Developer, and Blockchain enthusiast
 ,
 
 (
-    722,  -- id
+    399479,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'The ADA Cafe Grows Cardano',  -- title
     'We need to strengthen the existing community while simultaneously making Cardano more accessible and easy to onboard net-new people.',  -- summary
@@ -19990,7 +19990,7 @@ Plutus Pioneer, Developer, and Blockchain enthusiast
 ,
 
 (
-    723,  -- id
+    399467,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'New Catalyst operation pattern',  -- title
     'Project Catalyst is currently complex, slow, not user-friendly, not optimized resources (time & talent), and inefficient assessments.',  -- summary
@@ -20013,7 +20013,7 @@ Since I belong to the most in our community, I experience and understand what Ca
 ,
 
 (
-    724,  -- id
+    399451,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Science Hub in Argentina',  -- title
     'There are no specific hubs to connect Argentina''s scientific talent with the Cardano ecosystem and its multiple possibilities.',  -- summary
@@ -20042,7 +20042,7 @@ We were funded in the Fund7 to create a protocol that provides free processing p
 ,
 
 (
-    725,  -- id
+    399431,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Center Poland stage 2 - SPO',  -- title
     'Cardano Community Hubs like Cardano Center Poland should become self-sufficient at possibly early stage for continuous independent growth.
@@ -20071,7 +20071,7 @@ Nikodem Zegzda - podcaster, YouTuber, entrepreneur, organizer of numerous events
 ,
 
 (
-    726,  -- id
+    399419,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Atala PRISM DID',  -- title
     'Accelerate the adoption of decentralized identities (DIDs) in the Cardano Community with an ID for the Republic of Uzupis.
@@ -20097,7 +20097,7 @@ Nikodem Zegzda - podcaster, YouTuber, entrepreneur, organizer of numerous events
 ,
 
 (
-    727,  -- id
+    399415,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'ADA to Mobile Money App',  -- title
     'Many Africans refuse to receive ADA cryptocurrency because of the difficulties they face in exchanging ADA into a locally used currency.
@@ -20122,7 +20122,7 @@ Nikodem Zegzda - podcaster, YouTuber, entrepreneur, organizer of numerous events
 ,
 
 (
-    728,  -- id
+    399413,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Center Poland Live',  -- title
     'There is a real need of live crypto events in Poland. Let''s popularize our favourite ecosystem together under Cardano Center Poland brand!
@@ -20149,7 +20149,7 @@ Nikodem Zegzda - podcaster, YouTuber, entrepreneur, organizer of numerous live t
 ,
 
 (
-    729,  -- id
+    399408,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Tangopay (Merchant Payments)',  -- title
     'Adoption will require payments in Ada, not going to a CEX to exchange it for FIAT currency.
@@ -20174,7 +20174,7 @@ Nikodem Zegzda - podcaster, YouTuber, entrepreneur, organizer of numerous live t
 ,
 
 (
-    730,  -- id
+    399396,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Work Based Learning Credentials',  -- title
     'Rapid expansion and growth of Atala PRISM & Cardano cannot occur without identifying & leveraging high-value credentials.
@@ -20199,7 +20199,7 @@ Nikodem Zegzda - podcaster, YouTuber, entrepreneur, organizer of numerous live t
 ,
 
 (
-    731,  -- id
+    399391,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Book NFT Marketplace On Cardano',  -- title
     'We don''t own our digital books. Because of this, there is no secondary market for digital books like there is for physical books.
@@ -20224,7 +20224,7 @@ Nikodem Zegzda - podcaster, YouTuber, entrepreneur, organizer of numerous live t
 ,
 
 (
-    732,  -- id
+    399380,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Authentication Protocol Work Group',  -- title
     'Projects are working on Authentication solutions in isolation. Communication between these solutions is required.
@@ -20249,7 +20249,7 @@ Nikodem Zegzda - podcaster, YouTuber, entrepreneur, organizer of numerous live t
 ,
 
 (
-    733,  -- id
+    399362,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Proposer-tool on chain - AIM',  -- title
     'The proposal iteration and submission tool is centralized and beyond the ability to iterate by the community. Data is vendor locked.
@@ -20274,7 +20274,7 @@ Nikodem Zegzda - podcaster, YouTuber, entrepreneur, organizer of numerous live t
 ,
 
 (
-    734,  -- id
+    399360,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'Proof of Accomplishment on Catalyst',  -- title
     'Many projects funded since Fund 1. No one knows re their progress, after funding. Allegations of projects funded but not completed. 
@@ -20299,7 +20299,7 @@ Nikodem Zegzda - podcaster, YouTuber, entrepreneur, organizer of numerous live t
 ,
 
 (
-    735,  -- id
+    399325,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Investor Network Community Platform',  -- title
     'Difficulty finding, in a structured, organized and reliable way, people to invest and raise capital for your startup or blockchain project.
@@ -20324,7 +20324,7 @@ Nikodem Zegzda - podcaster, YouTuber, entrepreneur, organizer of numerous live t
 ,
 
 (
-    736,  -- id
+    399320,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Growing the US Blockchain Community',  -- title
     'Trying to launch chains and pass regulations in silos leads to inconsistent development while leaving blockchain communities untapped.',  -- summary
@@ -20345,7 +20345,7 @@ Nikodem Zegzda - podcaster, YouTuber, entrepreneur, organizer of numerous live t
 ,
 
 (
-    737,  -- id
+    399302,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'd-Cargo: Decentralized Cargo Dapp',  -- title
     'Trucks in Cameroon are most often loaded for only one leg of their round trip journey, this is economically inefficient for the truck owner.
@@ -20381,7 +20381,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    738,  -- id
+    399291,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'd-BET: Decentralized betting Dapp',  -- title
     'Betting businesses in Cameroon trade on promises of getting rich quick, using unlimited tricks to extract the maximum value from customers.
@@ -20412,7 +20412,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    739,  -- id
+    399283,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'beeDAO',  -- title
     '--
@@ -20453,7 +20453,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    740,  -- id
+    399279,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Project Management - Cardano Cube',  -- title
     'Projects can currently list their project, but can''t use Cardano Cube as a medium to communicate events, project updates, development phase.',  -- summary
@@ -20474,7 +20474,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    741,  -- id
+    399277,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano White Board videos (Telugu)',  -- title
     'Minimal exposure to Blockchain tech and crypto in the 49million Telugu speaking population.',  -- summary
@@ -20495,7 +20495,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    742,  -- id
+    399269,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'TREEdano: Regenerative NFTrees',  -- title
     '--
@@ -20537,7 +20537,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    743,  -- id
+    399266,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Upcoming Events - Cardano Cube',  -- title
     'With the huge amount of projects building on Cardano, it''s not always clear when public sales, ISPO''s and more are starting/running.',  -- summary
@@ -20558,7 +20558,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    744,  -- id
+    399258,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Educational Platform - Cardano Cube',  -- title
     'Many people are still unfamiliar with Cardano. We want to use the reach of Cardano Cube to educate people and increase mainstream adoption.',  -- summary
@@ -20579,7 +20579,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    745,  -- id
+    399252,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Auditability through film and media',  -- title
     '--
@@ -20621,7 +20621,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    746,  -- id
+    399250,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Automated mentor-matching tool',  -- title
     'New members encounter a steep learning curve to understand where they fit and how they can add value and knowledge is not efficiently shared
@@ -20646,7 +20646,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    747,  -- id
+    399247,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Cultural Tourism - Beyond Borders',  -- title
     'Traditional cultural tourism is always considered expensive for the majority of the world population. Its prone to unforeseen force majeures
@@ -20671,7 +20671,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    748,  -- id
+    399243,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'AI Mentor matching software',  -- title
     'Organizations have untapped value within their networks which can be realized with an effective mentorship program.
@@ -20696,7 +20696,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    749,  -- id
+    399241,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'SSI through ancestral Africa lenses',  -- title
     '--
@@ -20738,7 +20738,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    750,  -- id
+    399235,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Cardano tokens in loyalty programs',  -- title
     'Reward programs motivate existing or potential customers without delivering real value, usability or freedom.',  -- summary
@@ -20759,7 +20759,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    751,  -- id
+    399231,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'French Haskell + Plutus Curriculum',  -- title
     '\--
@@ -20788,7 +20788,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    752,  -- id
+    399228,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Courses & Education Crypto MKTPLACE',  -- title
     'Find all courses and training related to the crypto ecosystem such as: Blockchain, Crypto, Programming, DeFi, NFT, Pools, Linux, and etc.
@@ -20813,7 +20813,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    753,  -- id
+    399215,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'Project Managment & Track Directory',  -- title
     'How to manage information, track the evolution of thousands of projects funded by Catalyst in an organized, centralized and transparent way.
@@ -20838,7 +20838,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    754,  -- id
+    399208,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'IRONSKY NFT GAME Play2Earn |4Launch',  -- title
     'The Cardano ecosystem has few NFT games, not keeping up the Metaverse trend and will lose its competitiveness with other crypto ecosystems.
@@ -20863,7 +20863,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    755,  -- id
+    399199,  -- id
     (SELECT row_id FROM objective WHERE id=5 AND event=8), -- objective
     'ADA Scam Alert - Info & Protection',  -- title
     'Where to find reliable, secure and credible information about the trust, professionalism, technique and seriousness of blockchain projects.
@@ -20888,7 +20888,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    756,  -- id
+    399192,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'CNFTfolio #CNFTs Portfolio Tracker',  -- title
     'Real-time tracking of the portfolio of CNFTs and Tokens via cell phone, managing the portfolio, monitoring prices, volumes and latest sales.
@@ -20913,7 +20913,7 @@ Wada Cameroon Hub:
 ,
 
 (
-    757,  -- id
+    399187,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     '100+ Plutus Trained Women',  -- title
     'Women play a central role in Defi within the African local context. They are being left behind in making solutions to local problems.
@@ -20943,7 +20943,7 @@ Cameroon Team: skilled Haskell and Plutus developers and blockchain/distributed 
 ,
 
 (
-    758,  -- id
+    399183,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'GIVE BUSINESSES THE TOOLS NEEDED!',  -- title
     'At the moment there is too much to learn for businesses to quickly adopt Blockchain & Digital Currencies in their day-to-day trading
@@ -20968,7 +20968,7 @@ Cameroon Team: skilled Haskell and Plutus developers and blockchain/distributed 
 ,
 
 (
-    759,  -- id
+    399179,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano Reuse Plastic India Hub',  -- title
     'India will benefit greatly from the establishment of Cardano Community Hubs so we need a ''hook'' to get established:
@@ -20993,7 +20993,7 @@ Cameroon Team: skilled Haskell and Plutus developers and blockchain/distributed 
 ,
 
 (
-    760,  -- id
+    399177,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Monaco Streaming Film Festival 2022',  -- title
     'Cardano needs a boost into mainstream awareness, more exposure to the public at large is required demonstrating the use-cases & benefits.
@@ -21018,7 +21018,7 @@ Cameroon Team: skilled Haskell and Plutus developers and blockchain/distributed 
 ,
 
 (
-    761,  -- id
+    399175,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Littlecube Valley (game project)',  -- title
     'Virtual worlds such as Metaverses can often be lonely and boring, lacking a meaningful single-player experience with daily user engagement.',  -- summary
@@ -21041,7 +21041,7 @@ Skills: Computer Science, Computer Graphics, Computational Geometry, Artificial 
 ,
 
 (
-    762,  -- id
+    399172,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Mentalyse: Learn through fun',  -- title
     'Most teaching / learning models in Cameroon are outdated and slow to embrace the learn through play mindset that students seem to prefer.
@@ -21079,7 +21079,7 @@ Andre Belle: Creator of Mentalyse Magazine
 ,
 
 (
-    763,  -- id
+    399170,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Sustainable forestry Hub Cambodia',  -- title
     'We need to build sustainable Cardano Community Hubs around viable local projects, deforestation is a worldwide problem.
@@ -21104,7 +21104,7 @@ Andre Belle: Creator of Mentalyse Magazine
 ,
 
 (
-    764,  -- id
+    399165,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Keyword Coin Price Widget for Sites',  -- title
     'Know the real-time price of a coin or token in a news keyword, without having to go to external sites like Coinmarketcap or Coingecko.
@@ -21129,7 +21129,7 @@ Andre Belle: Creator of Mentalyse Magazine
 ,
 
 (
-    765,  -- id
+    399163,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'Catalyst Audit Circle',  -- title
     'Catalyst needs to maintain a governing circle focusing on prioritisation of problems concerning auditing for funded proposals.
@@ -21154,7 +21154,7 @@ Andre Belle: Creator of Mentalyse Magazine
 ,
 
 (
-    766,  -- id
+    399160,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Cardano Playground - Fun Tutorials',  -- title
     'Learning blockchain is not an easy process for youngsters, especially secondary school or college students, at least not fun enough.
@@ -21179,7 +21179,7 @@ Andre Belle: Creator of Mentalyse Magazine
 ,
 
 (
-    767,  -- id
+    399158,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Protecting wildlife & Maasai, Kenya',  -- title
     'Population increase, wildlife habitat encroachment, permanent settlements, increased wildlife, land sale/division = a strained ecosystem
@@ -21204,7 +21204,7 @@ Andre Belle: Creator of Mentalyse Magazine
 ,
 
 (
-    768,  -- id
+    399147,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'CardanoCommunityHubs.com Worldwide',  -- title
     'The successful global adoption of Cardano & ?DA depends on exclusivity and building utility - We need more project led Hubs!
@@ -21229,7 +21229,7 @@ Andre Belle: Creator of Mentalyse Magazine
 ,
 
 (
-    769,  -- id
+    399142,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'LATAM Community Hubs',  -- title
     'How can we create meaningful spaces for Latinamerican people collaboration and networking in Cardano?
@@ -21258,7 +21258,7 @@ Andre Belle: Creator of Mentalyse Magazine
 ,
 
 (
-    770,  -- id
+    399141,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'A LIBRARY FACILITY AT MEDIE',  -- title
     'The Medie Community dont have a convenient place to study after school hours.
@@ -21281,7 +21281,7 @@ The people also have no idea about cardano blockchain .',  -- summary
 ,
 
 (
-    771,  -- id
+    399135,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Medusa Wallet',  -- title
     'There are a lot of web-based wallets that use potentially insecure keys-processing scenario. Medusa should fix that.',  -- summary
@@ -21306,7 +21306,7 @@ There is an already launched product;', -- relevant experience
 ,
 
 (
-    772,  -- id
+    399132,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Open Standards & Design Patterns',  -- title
     'The ecosystem has many projects that require interconnectivity but without proper coordination these integration are difficult to achieve
@@ -21336,7 +21336,7 @@ There is an already launched product;', -- relevant experience
 ,
 
 (
-    773,  -- id
+    399118,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Trybbles:Blockchain-Enabled AR Pets',  -- title
     'Gaming will catapult Cardano to next levels of adoption, yet a large part of the gaming community is actively opposed to blockchain & NFTs.
@@ -21366,7 +21366,7 @@ Creators of 2 successful CNFT projects: Trybbles & Icons
 ,
 
 (
-    774,  -- id
+    399116,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Catalyst Treasury Guild',  -- title
     'Emerging Projects within Catalyst need professional accountant and treasury services from a neutral body/party.
@@ -21391,7 +21391,7 @@ Creators of 2 successful CNFT projects: Trybbles & Icons
 ,
 
 (
-    775,  -- id
+    399112,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'RootsWallet - Support for sidetree',  -- title
     'RootsWallet, that initially supports Prism DIDs, needs to support as many DID methods as possible to reach global interoperability
@@ -21416,7 +21416,7 @@ Creators of 2 successful CNFT projects: Trybbles & Icons
 ,
 
 (
-    776,  -- id
+    399111,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Finish the Filecoin Bridge!',  -- title
     'Let''s finish the fund 5 I funded project to build a bridge to Filecoin in order to facilitate guaranteed storage of CNFTs for eternity
@@ -21446,7 +21446,7 @@ I am roughly half way there now, lets finish this!
 ,
 
 (
-    777,  -- id
+    399109,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Avatarada',  -- title
     'Users have to register/manage separate accounts for different Cardano projects. Poorly made projects can incur the leak of personal data.
@@ -21471,7 +21471,7 @@ I am roughly half way there now, lets finish this!
 ,
 
 (
-    778,  -- id
+    399108,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'QA-DAO Oversight of Catalyst Circle',  -- title
     'Catalyst Circle requires independent oversight.
@@ -21498,7 +21498,7 @@ A community-maintained oversight of Catalyst Circle requires support to be susta
 ,
 
 (
-    779,  -- id
+    399102,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'B2C Trade for Life ?',  -- title
     'Our current trading systems are damaging the environment. We are putting profits above people and the environment ??
@@ -21525,7 +21525,7 @@ Thank you for reading??
 ,
 
 (
-    780,  -- id
+    399099,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'NFT Guild: Cardano NFT Reports',  -- title
     'The Cardano NFT space lacks an impartial, in-depth source of information. This penalizes those with insufficient time to research projects.
@@ -21550,7 +21550,7 @@ Thank you for reading??
 ,
 
 (
-    781,  -- id
+    399093,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Attract ETH NFT Projects & Talent',  -- title
     'How do we get the interest of artists & developers planning to release NFT projects on ETH and onboard them smoothly to Cardano?
@@ -21575,7 +21575,7 @@ Thank you for reading??
 ,
 
 (
-    782,  -- id
+    399075,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Gamified Education -Play to (L)EARN',  -- title
     'Education has always been expensive with wastage of resources, mass illiteracy, complicated, and not connected with real-world use cases.
@@ -21618,7 +21618,7 @@ I am here with Konma to disrupt the traditional education system!
 ,
 
 (
-    783,  -- id
+    399066,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano coffee - Regional languages',  -- title
     'India is a multilingual country where a large section of the population speak and understand just their mother tongue.
@@ -21643,7 +21643,7 @@ I am here with Konma to disrupt the traditional education system!
 ,
 
 (
-    784,  -- id
+    399065,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Baltic Startup Hub',  -- title
     'There are countless blockchain startups in the Baltics, the "new San Francisco", there is no active Cardano community in the region.
@@ -21671,7 +21671,7 @@ I am here with Konma to disrupt the traditional education system!
 ,
 
 (
-    785,  -- id
+    399055,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     '15 min Hello World Journey',  -- title
     'Writing simple smart contracts to decide which chain to dev on, one needs hours on Cardano, but just mins on other chains. Put off dApp devs
@@ -21696,7 +21696,7 @@ I am here with Konma to disrupt the traditional education system!
 ,
 
 (
-    786,  -- id
+    399042,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'Promote PRISM in Switzerland',  -- title
     ' 
@@ -21732,7 +21732,7 @@ https://www.linkedin.com/in/allisonfromm/
 ,
 
 (
-    787,  -- id
+    399040,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'PRISM DIDs for Catalyst CA Process',  -- title
     ' 
@@ -21784,7 +21784,7 @@ See below for additional details about the team
 ,
 
 (
-    788,  -- id
+    399036,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'PRISM DIDs for CA Onboarding',  -- title
     ' 
@@ -21830,7 +21830,7 @@ See "Team Members" section below for additional details.
 ,
 
 (
-    789,  -- id
+    399035,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Cardano For Ugandan Universities',  -- title
     'Blockchain projects are ideal for final year university projects, this requires an open source platform and Cardano should be our choice.
@@ -21855,7 +21855,7 @@ See "Team Members" section below for additional details.
 ,
 
 (
-    790,  -- id
+    399026,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Solar powered Stakepool Sri Lanka',  -- title
     'There is no stakepool for Cardano in Sri Lanka. Cardano holders stake with Binance. There is no local option to support local communities
@@ -21885,7 +21885,7 @@ See "Team Members" section below for additional details.
 ,
 
 (
-    791,  -- id
+    398999,  -- id
     (SELECT row_id FROM objective WHERE id=21 AND event=8), -- objective
     'Structured Questionnaire for CAs',  -- title
     'Having been a CA in two funding rounds I see difficulty in the way CAs are supposed to assess proposals. Lack of structure is a main issue
@@ -21910,7 +21910,7 @@ See "Team Members" section below for additional details.
 ,
 
 (
-    792,  -- id
+    398994,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Cardano in Laotian',  -- title
     'Lack of official Laotian content . Laotian speakers cant learn in their language. 30 million native speakers In Laos and Internationally
@@ -21950,7 +21950,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    793,  -- id
+    398993,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Cardano in Khmer (Cambodian)',  -- title
     'Lack of official Khmer content . Khmer speakers cant learn in their language. 2.3 million native speakers In Cambodia and Internationally
@@ -21990,7 +21990,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    794,  -- id
+    398985,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Developer Ecosystem',  -- title
     'How can we create a positive developer experience that helps the developer focus on building successful apps?
@@ -22013,7 +22013,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    795,  -- id
+    398983,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     '5 Loaves 2 Fish Feed The Hungry App',  -- title
     'Good food goes in garbage. It adds to landfills, and CO2. Hungry people who could eat the food have no access. There''s no way to track it.
@@ -22038,7 +22038,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    796,  -- id
+    398981,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano in Bhojpuri',  -- title
     'Lack of official Bhojpuri content . Bhojpuri speakers cant learn in their language. 51 million native speakers In India, Internationally
@@ -22078,7 +22078,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    797,  -- id
+    398980,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano in Assamese',  -- title
     'Lack of official Assamese content . Assamese speakers cant learn in their language. 24 million native speakers In India , Internationally
@@ -22118,7 +22118,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    798,  -- id
+    398979,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Developers Open Sourced Licensing',  -- title
     'Experts hesitate to contribute to open sourced projects as they do not see direct benefits to them
@@ -22143,7 +22143,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    799,  -- id
+    398976,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Cross-Chain Ambassadors (v 1.0)',  -- title
     'People are busy. Networking with other chains, understanding their needs and educating their communities about Catalyst/Cardano takes time.
@@ -22168,7 +22168,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    800,  -- id
+    398975,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Organised Linkedin of professionals',  -- title
     'Lack of awareness of Cardano and Project Catalyst as the most active open innovation platform among professionals.',  -- summary
@@ -22191,7 +22191,7 @@ https://www.linkedin.com/in/ozguryasarakyar/', -- relevant experience
 ,
 
 (
-    801,  -- id
+    398974,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Onboard New Eastern African Members',  -- title
     'Much as catalyst is an active growing community more needs to be done to increase awareness of project Catalyst especially in East Africa
@@ -22222,7 +22222,7 @@ https://www.linkedin.com/in/ozguryasarakyar/', -- relevant experience
 ,
 
 (
-    802,  -- id
+    398964,  -- id
     (SELECT row_id FROM objective WHERE id=21 AND event=8), -- objective
     'Enable educated CA decisions',  -- title
     'How can we ensure that CA will make educated decisions?',  -- summary
@@ -22251,7 +22251,7 @@ https://www.linkedin.com/in/ozguryasarakyar/', -- relevant experience
 ,
 
 (
-    803,  -- id
+    398947,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Cardano''s 1st Food NFT Marketplace',  -- title
     'Chefs, legacy recipe owners and other food professionals have challenges monetising their knowledge assets using the web & social media
@@ -22276,7 +22276,7 @@ https://www.linkedin.com/in/ozguryasarakyar/', -- relevant experience
 ,
 
 (
-    804,  -- id
+    398936,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'DLT based student credential system',  -- title
     'The performance tracking system of teachers and students is fragmented from primary to higher education.
@@ -22301,7 +22301,7 @@ https://www.linkedin.com/in/ozguryasarakyar/', -- relevant experience
 ,
 
 (
-    805,  -- id
+    398935,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Cardano Food Forest - Permaculture.',  -- title
     'Large scale adoption of blockchain solutions is not a reality due to its intangible nature & negligible integration in our social structure.
@@ -22326,7 +22326,7 @@ https://www.linkedin.com/in/ozguryasarakyar/', -- relevant experience
 ,
 
 (
-    806,  -- id
+    398934,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Regulation in Sri Lanka',  -- title
     'Sri Lanka is in deep financial crisis and is in need of a technology like blockchain to alleviate its current situation
@@ -22351,7 +22351,7 @@ https://www.linkedin.com/in/ozguryasarakyar/', -- relevant experience
 ,
 
 (
-    807,  -- id
+    398933,  -- id
     (SELECT row_id FROM objective WHERE id=5 AND event=8), -- objective
     'KONMA Chain : L2 ZK Roll up for ADA',  -- title
     'Konma''s web3 products and other projects being deployed on the Cardano chain will inevitably crowd the network and compromise scalability.
@@ -22378,7 +22378,7 @@ We are in good understanding with mathematical institutes around India for their
 ,
 
 (
-    808,  -- id
+    398931,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Cardano Malaysia Community',  -- title
     'Malaysia doesnt have a community that actively engages in Blockchain and Cardano. 
@@ -22403,7 +22403,7 @@ We are in good understanding with mathematical institutes around India for their
 ,
 
 (
-    809,  -- id
+    398930,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Data Marketplace & Exchange Dapp',  -- title
     'Businesses generate an abundance of new data everyday, stored in databases, without an idea of the demand/value for the data that they own.',  -- summary
@@ -22424,7 +22424,7 @@ We are in good understanding with mathematical institutes around India for their
 ,
 
 (
-    810,  -- id
+    398928,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano Green Initiative - India',  -- title
     'Humans have a very adverse carbon footprint in our current systems and we need more methods and solutions to sustainably offset them.
@@ -22449,7 +22449,7 @@ We are in good understanding with mathematical institutes around India for their
 ,
 
 (
-    811,  -- id
+    398927,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano India Tribe - Konmahood',  -- title
     'There are no active communities in India that are dedicated to Blockchain and Cardano in specific.
@@ -22474,7 +22474,7 @@ We are in good understanding with mathematical institutes around India for their
 ,
 
 (
-    812,  -- id
+    398926,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'K SPROUT-Leveraging Indian Startups',  -- title
     'There are various startups in India that do not have the right mentorship, a platform to leverage their ideas and raise seed funds.
@@ -22499,7 +22499,7 @@ We are in good understanding with mathematical institutes around India for their
 ,
 
 (
-    813,  -- id
+    398924,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Mesh Network-Konma Xperience Center',  -- title
     'Learning centers are boring! Imagine an Xperience center instead that shows real-world examples of using Blockchain technology!
@@ -22524,7 +22524,7 @@ We are in good understanding with mathematical institutes around India for their
 ,
 
 (
-    814,  -- id
+    398921,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'KONMA- A Web3 Marketplace',  -- title
     'Lack of fully integrated web3 e-commerce stores with p2p trade and payment solutions.
@@ -22552,7 +22552,7 @@ We are in good understanding with mathematical institutes around India for their
 ,
 
 (
-    815,  -- id
+    398920,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Invoice Finance DeFi Platform - CR2',  -- title
     'Trade finance depends on real estate collateral which is highly illiquid, making it difficult for lenders to liquidate on defaulting loans.
@@ -22577,7 +22577,7 @@ We are in good understanding with mathematical institutes around India for their
 ,
 
 (
-    816,  -- id
+    398919,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Scaling CNFTs, minus the ETH mess',  -- title
     'Ethereum''s NFT ecosystem is struggling from a lack of trust, but Cardano lacks a scalable way to earn the trust of NFT market participants.
@@ -22607,7 +22607,7 @@ Business Development Lead - 7 years experience business development; 15 years ex
 ,
 
 (
-    817,  -- id
+    398912,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Onboarding Under-represented Youth',  -- title
     'Absence of a Cardano youth program focused on transformative education in the community, equipping youth with 21st century skills
@@ -22632,7 +22632,7 @@ Business Development Lead - 7 years experience business development; 15 years ex
 ,
 
 (
-    818,  -- id
+    398904,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Neuro tools for teams & growth',  -- title
     'As individuals and teams head into web3, appropriate tools for human growth, organization, and development are missing.
@@ -22657,7 +22657,7 @@ Business Development Lead - 7 years experience business development; 15 years ex
 ,
 
 (
-    819,  -- id
+    398900,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'ALMAGUA - Every ADA trap CO2',  -- title
     'Current projects to offset co2 are developed in ethereum but do not take into account the high energy cost in creating blocks.',  -- summary
@@ -22678,7 +22678,7 @@ Business Development Lead - 7 years experience business development; 15 years ex
 ,
 
 (
-    820,  -- id
+    398894,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'ESG-Compliant Enterprise Staking',  -- title
     ' 
@@ -22734,7 +22734,7 @@ Project Manager
 ,
 
 (
-    821,  -- id
+    398875,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Innovatio''s Digital User Onboarding',  -- title
     'There are no on-boarding methods for entrepreneurs or early-adopters accustomed to digital channels for successful Catalyst adoption.
@@ -22759,7 +22759,7 @@ Project Manager
 ,
 
 (
-    822,  -- id
+    398871,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Innovatio Web-App Investigation',  -- title
     'There is a lack of tools to simplify crowdsourcing and encourage collaborations between members and entrepreneurs within Web3.
@@ -22784,7 +22784,7 @@ Project Manager
 ,
 
 (
-    823,  -- id
+    398860,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'The Creators Story NFTs',  -- title
     'There are no documentaries about how things get built in Cardano from start to finish. Content creators never tell their stories
@@ -22815,7 +22815,7 @@ Project Manager
 ,
 
 (
-    824,  -- id
+    398858,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano in Nepali',  -- title
     'Lack of official Nepali content . Nepali speakers cant learn in their language. 25 million native speakers In Nepal and Internationally
@@ -22855,7 +22855,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    825,  -- id
+    398857,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano in Punjabi',  -- title
     'Lack of official Punjabi content . Punjabi speakers cant learn in their language. 113 million native speakers In IN, PK, Internationally
@@ -22895,7 +22895,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    826,  -- id
+    398856,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano in Malayalam',  -- title
     'Lack of official Malayalam content . Malayalam speakers cant learn in their language. 39 million native speakers In India, Internationally
@@ -22935,7 +22935,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    827,  -- id
+    398853,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano in Odia',  -- title
     'Lack of official Odia content . Odia speakers cant learn in their language. 39 million native speakers In India and Internationally
@@ -22975,7 +22975,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    828,  -- id
+    398850,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano in Kannada',  -- title
     'Lack of official Kannada content . Kannada speakers cant learn in their language. 56  million native speakers In India and Internationally
@@ -23015,7 +23015,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    829,  -- id
+    398848,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Innovatio Digital HUB',  -- title
     'Physical HUBs limit the participation of community members in specific cities and local spaces, leaving many digital users outside.
@@ -23040,7 +23040,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    830,  -- id
+    398847,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano in Urdu',  -- title
     'Lack of official Urdu content . Urdu speakers cant learn in their language. 49 million native speakers and 230m L2 speakers .
@@ -23080,7 +23080,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    831,  -- id
+    398845,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano in Gujarati',  -- title
     'Lack of official Gujarati content . Gujarati speakers cannot learn in their native language. There are 75 million speakers around the world.
@@ -23120,7 +23120,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    832,  -- id
+    398843,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano in Telugu',  -- title
     'Lack of official Telugu content . Thus Telugu speakers cannot learn in their native language. There are 83 million speakers globally.
@@ -23160,7 +23160,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    833,  -- id
+    398842,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano in Marathi',  -- title
     'Lack of official Marathi content . Thus Marathi speakers cannot learn in their native language. There are 83 million speakers in India
@@ -23200,7 +23200,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    834,  -- id
+    398841,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano in Bengali',  -- title
     'Lack of official Bengali content . Thus Bengali speakers cannot learn in their native language. There are 250 million speakers globally
@@ -23240,7 +23240,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    835,  -- id
+    398840,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano in Tamil',  -- title
     'Lack of official Tamil content . Thus Tamil speakers cannot learn in their native language. There are 75 million speakers around the world.
@@ -23280,7 +23280,7 @@ Over 30 years experience in Ministry of Languages as Official Languages translat
 ,
 
 (
-    836,  -- id
+    398838,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano in Hindi',  -- title
     'Lack of official Hindi content . Thus Hindi speakers cannot learn in their native language. There are 528 million speakers around the world.
@@ -23320,7 +23320,7 @@ Over 30 years experience in Ministry of Languages as Official Languages transla
 ,
 
 (
-    837,  -- id
+    398836,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Hub Caracas',  -- title
     'Crypto mass adoption is happening now in Venezuela, out of necessity. Cardano should establish a greater prensence in local communities.
@@ -23350,7 +23350,7 @@ Already co founded Cardano Hub Caracas with Venezuelan community members.
 ,
 
 (
-    838,  -- id
+    398834,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Cardano L-EARN (for Developers)',  -- title
     'The Cardano learning curve is very steep. Many want to learn but are severely limited by time, resources, and willpower.
@@ -23390,7 +23390,7 @@ Founding Proposer of Cardano Hub Buenos Aires (F6)
 ,
 
 (
-    839,  -- id
+    398830,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Kandy Community Hub',  -- title
     'There is no hub in Kandy
@@ -23415,7 +23415,7 @@ Founding Proposer of Cardano Hub Buenos Aires (F6)
 ,
 
 (
-    840,  -- id
+    398808,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Ferrum''s Staking as a Service MS3&4',  -- title
     'Early stage projects lack token utility. Staking as a Service solutions can solve this. There are 0 white label staking providers on Cardano',  -- summary
@@ -23436,7 +23436,7 @@ Founding Proposer of Cardano Hub Buenos Aires (F6)
 ,
 
 (
-    841,  -- id
+    398807,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Ferrum''s Staking as a Service MS1&2',  -- title
     'Early stage projects lack token utility. Staking as a Service solutions can solve this. There are 0 white label staking providers on Cardano',  -- summary
@@ -23457,7 +23457,7 @@ Founding Proposer of Cardano Hub Buenos Aires (F6)
 ,
 
 (
-    842,  -- id
+    398800,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Ferrum: InfinitySwap-Milestone 5',  -- title
     'Secure interoperability protocols connecting L1 solutions to both non EVM and EVM compatible networks are non-existent in todays landscape.',  -- summary
@@ -23478,7 +23478,7 @@ Founding Proposer of Cardano Hub Buenos Aires (F6)
 ,
 
 (
-    843,  -- id
+    398799,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Learn token engineering??elements',  -- title
     'Tokens let you design economic systems with complex incentives but understanding how to engineer these systems is shrouded in mathematics.
@@ -23503,7 +23503,7 @@ Founding Proposer of Cardano Hub Buenos Aires (F6)
 ,
 
 (
-    844,  -- id
+    398796,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Ferrum: InfinitySwap-Milestone 3-4',  -- title
     'Secure interoperability protocols connecting L1 solutions to both non EVM and EVM compatible networks are non-existent in todays landscape.',  -- summary
@@ -23524,7 +23524,7 @@ Founding Proposer of Cardano Hub Buenos Aires (F6)
 ,
 
 (
-    845,  -- id
+    398794,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Ferrum: InfinitySwap-Milestone 1-2',  -- title
     'Secure interoperability protocols connecting L1 solutions to both non EVM and EVM compatible networks are non-existent in todays landscape.',  -- summary
@@ -23545,7 +23545,7 @@ Founding Proposer of Cardano Hub Buenos Aires (F6)
 ,
 
 (
-    846,  -- id
+    398790,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Alternative Payment for Merchants',  -- title
     'Small business owners are not crypto-savvy they dont know how to set-up crypto payments There is no mobile app available for crypto payment',  -- summary
@@ -23568,7 +23568,7 @@ Project Manager has over 17 years of experience in mobile apps development. 
 ,
 
 (
-    847,  -- id
+    398776,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for EGLD',  -- title
     'EGLD Addresses are ugly
@@ -23596,7 +23596,7 @@ Project Manager has over 17 years of experience in mobile apps development. 
 ,
 
 (
-    848,  -- id
+    398774,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Integrating Python & NFT usability',  -- title
     'Integrating Cardano NFTs into functional web 2 social media platforms. Easy Drag, and verify code for all users. Friendly Codeless user face',  -- summary
@@ -23617,7 +23617,7 @@ Project Manager has over 17 years of experience in mobile apps development. 
 ,
 
 (
-    849,  -- id
+    398773,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for ATOM',  -- title
     'ATOMs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -23642,7 +23642,7 @@ Project Manager has over 17 years of experience in mobile apps development. 
 ,
 
 (
-    850,  -- id
+    398770,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Adatar.me for BTC',  -- title
     'BTCs hashed public key based wallet addresses are not human-readable and do not offer personalization.
@@ -23667,7 +23667,7 @@ Project Manager has over 17 years of experience in mobile apps development. 
 ,
 
 (
-    851,  -- id
+    398768,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'KYC Credentials PoC',  -- title
     'How can SSI technology help streamline the process of KYC verification so more business can comply with regulations?
@@ -23695,7 +23695,7 @@ Project Manager has over 17 years of experience in mobile apps development. 
 ,
 
 (
-    852,  -- id
+    398764,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Universal Resolver for did:prism',  -- title
     'There are no drivers available to resolve Prism DID methods for the popular Universal Resolver of the Decentralized Identity Foundation
@@ -23720,7 +23720,7 @@ Project Manager has over 17 years of experience in mobile apps development. 
 ,
 
 (
-    853,  -- id
+    398763,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'DIDComm v2 Mediator',  -- title
     'Mobile identity wallets require a Mediator to communicate with other wallets and agents, but no Mediators are available based on DIDComm v2.
@@ -23747,7 +23747,7 @@ Project Manager has over 17 years of experience in mobile apps development. 
 ,
 
 (
-    854,  -- id
+    398750,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Indigenous Land Rematriation',  -- title
     'Return land to Indigenous stewardship with NFT fundraising and blockchain land registry. Promote Indigenous voices and fight climate change.',  -- summary
@@ -23768,7 +23768,7 @@ Project Manager has over 17 years of experience in mobile apps development. 
 ,
 
 (
-    855,  -- id
+    398745,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Metahagane - NFT Trading Card Game.',  -- title
     'Game development is highly centralised with one team deciding every object, asset, character structure and storyline within their creation.',  -- summary
@@ -23789,7 +23789,7 @@ Project Manager has over 17 years of experience in mobile apps development. 
 ,
 
 (
-    856,  -- id
+    398692,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Logyq Protocol: blockchain tracking',  -- title
     'Blockchain tracking and supply chain management needs complex infrastructure to work and is too expensive for SMEs to reap its benefits.
@@ -23829,7 +23829,7 @@ Johannes: Marketing and community managing
 ,
 
 (
-    857,  -- id
+    398691,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Urban Farmer dApp',  -- title
     'Food insecurity is a global crisis. Supply chain issues are making the problem more acute. Localizing food production fights this directly.
@@ -23869,7 +23869,7 @@ Eric Montgomery: Developer with over 30 year portfolio creating business applica
 ,
 
 (
-    858,  -- id
+    398686,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Legislation in PA and Beyond',  -- title
     'PA can be a gateway for Cardanos ecosystem, but legislators need education, without which they will enact dangerous legislation.',  -- summary
@@ -23890,7 +23890,7 @@ Eric Montgomery: Developer with over 30 year portfolio creating business applica
 ,
 
 (
-    859,  -- id
+    398671,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Cadano UNE Brazil Branded Marketing',  -- title
     'We believe that the biggest problem in Brazil is access to information, accessibility and low union of the existing community.',  -- summary
@@ -23911,7 +23911,7 @@ Eric Montgomery: Developer with over 30 year portfolio creating business applica
 ,
 
 (
-    860,  -- id
+    398664,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Thrift Mobile - DeFi Connector',  -- title
     'A cross mobile wallet providing access to DeFi protocols, focused on the African area through Thrift Finance.
@@ -23936,7 +23936,7 @@ Eric Montgomery: Developer with over 30 year portfolio creating business applica
 ,
 
 (
-    861,  -- id
+    398652,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Thrift Mobile',  -- title
     'Cardano cross-mobile wallet oriented to savings and financial health through DeFi for African emerging countries.
@@ -23961,7 +23961,7 @@ Eric Montgomery: Developer with over 30 year portfolio creating business applica
 ,
 
 (
-    862,  -- id
+    398647,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Exhibit Largest Blockchain LATAM BR',  -- title
     'Only a few Brazilian and LATAM companies know Cardano as a main Blockchain. Difficulty in adopting Cardano (ADA) in the real business world.',  -- summary
@@ -23982,7 +23982,7 @@ Eric Montgomery: Developer with over 30 year portfolio creating business applica
 ,
 
 (
-    863,  -- id
+    398642,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     '1,000+ projects on Interactive Map',  -- title
     'Difficulty finding a visual dashboard of projects on the Cardano Blockchain live, updated in real time with a large amount of projects.
@@ -24007,7 +24007,7 @@ Eric Montgomery: Developer with over 30 year portfolio creating business applica
 ,
 
 (
-    864,  -- id
+    398639,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Plutus for Nigerian Universities',  -- title
     'Nigerian computer science degrees fall short of the requirements to solve current blockchain problems. An opportunity for a solution arises.
@@ -24034,7 +24034,7 @@ Eric Montgomery: Developer with over 30 year portfolio creating business applica
 ,
 
 (
-    865,  -- id
+    398635,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'The Future of Democracy',  -- title
     'How do we integrate digital democracy projects and engage wider society to allow us to fully harness our collective intelligence?
@@ -24057,7 +24057,7 @@ Eric Montgomery: Developer with over 30 year portfolio creating business applica
 ,
 
 (
-    866,  -- id
+    398633,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'Immigration Documents On Chain',  -- title
     'Immigration documents at U.S. colleges and around the world are paper based creating issues paper based solutions have.
@@ -24082,7 +24082,7 @@ Eric Montgomery: Developer with over 30 year portfolio creating business applica
 ,
 
 (
-    867,  -- id
+    398609,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Plutarch: typed eDSL in Haskell',  -- title
     'Stateful Plutus smart contracts (DeFi) are difficult to implement due to Cardanos current transaction size parameters (16kb Tx size limit).
@@ -24112,7 +24112,7 @@ MLabs Haskell engineers are committed to building Plutus open source tooling to 
 ,
 
 (
-    868,  -- id
+    398601,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Flood Africa with Cardano',  -- title
     'Most Africans are unaware of Cardano and its opportunities as a world-changing technology.
@@ -24151,7 +24151,7 @@ MLabs Haskell engineers are committed to building Plutus open source tooling to 
 ,
 
 (
-    869,  -- id
+    398592,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Kids Educational ComicBook',  -- title
     'Children need to learn and be nurtured in different ways, so how do you prepare them for the decentralized, blockchain and crypto future?
@@ -24176,7 +24176,7 @@ MLabs Haskell engineers are committed to building Plutus open source tooling to 
 ,
 
 (
-    870,  -- id
+    398589,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Matrix Development Integrations',  -- title
     'To aide in development with tools Open Source, Secure, Scalable, Encrypted Dapps with community verifications and layers of permissions.
@@ -24201,7 +24201,7 @@ MLabs Haskell engineers are committed to building Plutus open source tooling to 
 ,
 
 (
-    871,  -- id
+    398579,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Bring Bored Apes* to Cardano',  -- title
     'Die-hard Cardano investors have no access to high-value EVM NFTs such as CryptoPunks or BAYC unless using the Ethereum network.
@@ -24228,7 +24228,7 @@ Active traders - all currencies since 2015. MSc Blockchain. Active Catalyst memb
 ,
 
 (
-    872,  -- id
+    398569,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Include Turkey Grow Cardano',  -- title
     'How can we grow the Cardano ecosystem in Turkey?',  -- summary
@@ -24249,7 +24249,7 @@ Active traders - all currencies since 2015. MSc Blockchain. Active Catalyst memb
 ,
 
 (
-    873,  -- id
+    398567,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'SPO Dashboard for Delegators',  -- title
     'Missing real Stake Pool performance Dashboard where SPO''s can show live data.
@@ -24274,7 +24274,7 @@ Active traders - all currencies since 2015. MSc Blockchain. Active Catalyst memb
 ,
 
 (
-    874,  -- id
+    398559,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'C64 Extension Wallet',  -- title
     'Wallet extension that provides a sovereign, customized experience for users and devs by supporting P2P, NFT, Identity, Voting as plugins.',  -- summary
@@ -24295,7 +24295,7 @@ Active traders - all currencies since 2015. MSc Blockchain. Active Catalyst memb
 ,
 
 (
-    875,  -- id
+    398557,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Indian SPO Support and Education',  -- title
     'We have many people joining from India and we will expand the reach by providing VIDEO Education materials in Hindi.
@@ -24325,7 +24325,7 @@ Board Member of SPOCRA (Stake Pool Operator Collective Representation Assembly)
 ,
 
 (
-    876,  -- id
+    398556,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Basketo Finance',  -- title
     'Investing in crypto is not an easy task for the new users and managing the crypto portfolios is such a hustle for experienced investors.',  -- summary
@@ -24346,7 +24346,7 @@ Board Member of SPOCRA (Stake Pool Operator Collective Representation Assembly)
 ,
 
 (
-    877,  -- id
+    398553,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'DID Community Trust Registry',  -- title
     'SSI initiatives can identify the trust triangle but often lack the governance authority or trust registry to complete the trust diamond
@@ -24378,7 +24378,7 @@ PhD in Management: Institutions, Government and Policy
 ,
 
 (
-    878,  -- id
+    398547,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'DID Community Course',  -- title
     'Vocabulary and applications of DIDs to everyday life can be difficult to grasp, this could hamper the speed of its acceptance and adoption
@@ -24405,7 +24405,7 @@ PhD in Management: Institutions, Government and Policy
 ,
 
 (
-    879,  -- id
+    398534,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Gamifying Littercoin (Take 2)',  -- title
     'About 1 billion people have powerful devices that can collect data but we have yet to unlock our data collection capacity by making it fun',  -- summary
@@ -24426,7 +24426,7 @@ PhD in Management: Institutions, Government and Policy
 ,
 
 (
-    880,  -- id
+    398526,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Great Impact, Great Funding',  -- title
     'How can we implement big impact projects that improve Cardanos scalability, interoperability, decentralization or security?',  -- summary
@@ -24447,7 +24447,7 @@ PhD in Management: Institutions, Government and Policy
 ,
 
 (
-    881,  -- id
+    398518,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Incentivize the Testnet',  -- title
     'How can we encourage old and new stakepool operators on the Testnet to run their pools for the benefit of Cardano in the next six months?
@@ -24470,7 +24470,7 @@ PhD in Management: Institutions, Government and Policy
 ,
 
 (
-    882,  -- id
+    398508,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Artverse - Social Media Metaverse',  -- title
     'Lack of user-owned, metaverse based social media with wallet to wallet social interactions on Cardano.
@@ -24510,7 +24510,7 @@ Srinivas Vijayakumar: Web Developer, Generative Artist
 ,
 
 (
-    883,  -- id
+    398488,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Keeping Up with Cardano: 100 videos',  -- title
     'People find it difficult to understand the potential of projects by reading whitepapers and websites, with unfriendly technical terms used.
@@ -24535,7 +24535,7 @@ Srinivas Vijayakumar: Web Developer, Generative Artist
 ,
 
 (
-    884,  -- id
+    398478,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'Standard SSI templates library',  -- title
     'There are no standards for which properties a digital credential must contain. Without standards, verification will be impossible
@@ -24560,7 +24560,7 @@ Srinivas Vijayakumar: Web Developer, Generative Artist
 ,
 
 (
-    885,  -- id
+    398466,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'KILT & Cardano',  -- title
     'There is a mutual interest to connect Cardano and the Polkadot/Kusama communities. But pioneers are needed to initiate the collaboration.
@@ -24585,7 +24585,7 @@ Srinivas Vijayakumar: Web Developer, Generative Artist
 ,
 
 (
-    886,  -- id
+    398460,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Cardano Blockchain Insights update',  -- title
     'The Cardano blockchain raw data is not suited to be directly consumed/understood by its users (ex: developers, investors).',  -- summary
@@ -24606,7 +24606,7 @@ Srinivas Vijayakumar: Web Developer, Generative Artist
 ,
 
 (
-    887,  -- id
+    398408,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Visual DID & Credential Builder',  -- title
     'We need intuitive no-code tools to ensure adoption of decentralised digital identities (DIDs)
@@ -24631,7 +24631,7 @@ Srinivas Vijayakumar: Web Developer, Generative Artist
 ,
 
 (
-    888,  -- id
+    398403,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'cAuth (SSI & oAuth) by AIM',  -- title
     'Community projects need secure and easy to use authentication. Current auth. systems are centralised and often create "password hell"
@@ -24664,7 +24664,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    889,  -- id
+    398385,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'The future of Cardano is Indian',  -- title
     'Youth in India are unaware of Cardano and the entrepreneurship opportunities that exist.
@@ -24689,7 +24689,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    890,  -- id
+    398384,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Youth user generated content',  -- title
     'Youth across the world are unaware of Cardano, the blockchain, and opportunities that exist, due to lack of credible video content.
@@ -24714,7 +24714,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    891,  -- id
+    398383,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Future of Cardano is in East Asia',  -- title
     'Youth across various East Asian countries are unaware of Cardano and the entrepreneurship opportunities that exist.
@@ -24739,7 +24739,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    892,  -- id
+    398382,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'The Future of Cardano is African',  -- title
     'Youth across various African countries are unaware of Cardano and the entrepreneurship opportunities that exist.
@@ -24764,7 +24764,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    893,  -- id
+    398381,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Young Cardano Entrepreneurs',  -- title
     'Youth across the world are unaware of Cardano, the blockchain, and opportunities that exist, due to lack of credible video content.
@@ -24789,7 +24789,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    894,  -- id
+    398378,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'NFT Verification Tool',  -- title
     'There is currently no standard and commonly used tool that can verify NFTs as real
@@ -24814,7 +24814,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    895,  -- id
+    398374,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'AMY Music DAO- Decentralize Economy',  -- title
     'Becoming a musician is a journey fueled by passion and filled with frustration and too many middlemen.
@@ -24839,7 +24839,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    896,  -- id
+    398372,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Standard for verification of NFTs',  -- title
     'There is a lack of community driven resources and standards to further develop the NFT industry on Cardano.
@@ -24864,7 +24864,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    897,  -- id
+    398359,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Coffee lounge in Vietnam',  -- title
     'Need to diversify learning methods and exchange knowledge with experienced devs and Cardanian in Vietnam
@@ -24889,7 +24889,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    898,  -- id
+    398356,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Learn 2 Earn, CA Can Be a Good Job!',  -- title
     'Many talented people w/ skills, lack opportunities to earn. Homemakers are looking for a way to earn. Struggling to support their families.
@@ -24914,7 +24914,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    899,  -- id
+    398310,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'P.I.E for Miscellaneous-Challenge',  -- title
     'Its very hard to evaluate the implementation of funded proposals in F8: Miscellaneous-Challenge without a systematic framework
@@ -24939,7 +24939,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    900,  -- id
+    398309,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'P.I.E for Gamers-On-Chained',  -- title
     'Its hard to evaluate the implementation of funded proposals of "Gamers-On-Chained" without systematic framework
@@ -24964,7 +24964,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    901,  -- id
+    398308,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'P.I.E for Community Dev. Sector',  -- title
     'To grow auditability, we need to evaluate the implementation result of Catalysts funded proposals with systematic framework
@@ -24989,7 +24989,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    902,  -- id
+    398299,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Catalyst GPS',  -- title
     'Same things get discussed over and over again, nothing gets done. People have no mandate to drive change. No room for leadership to emerge.
@@ -25014,7 +25014,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    903,  -- id
+    398297,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Find your Way Route Optimizer App',  -- title
     'Complex route planning , optimization to minimize costs of vehicles picking up from multiple locations and delivering to beneficiaries.
@@ -25039,7 +25039,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    904,  -- id
+    398295,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Onboard Freelancers to any projects',  -- title
     ' We cannot afford to hire full time staff but must rely on freelancers to fulfill the various roles of our social and charitable projects
@@ -25064,7 +25064,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    905,  -- id
+    398275,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Cardano Learning Conversations',  -- title
     'There''s a communication gap between end users and developers. This gap prevents potential stakeholders from getting fully involved.
@@ -25089,7 +25089,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    906,  -- id
+    398274,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Study Buddy 3.0',  -- title
     'There''s no model for learners to create and share validated proof of what they know and can do without going through a centralized system.
@@ -25114,7 +25114,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    907,  -- id
+    398247,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Cardano on PBS, Project Development',  -- title
     'Differentiating Cardano from other blockchain efforts requires getting the word out to a broader audience in a well-respected forum like PBS',  -- summary
@@ -25135,7 +25135,7 @@ Atala PRISM Pioneers (1st & 2nd cohort)
 ,
 
 (
-    908,  -- id
+    398225,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'Community Governance Oversight',  -- title
     'Without oversight we risk stagnation and we lack accountability in our governance.
@@ -25165,7 +25165,7 @@ See details of team members below
 ,
 
 (
-    909,  -- id
+    398222,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'REGULATION IN COLOMBIA',  -- title
     'As in most of the world, in Colombia cryptocurrencies do not have a clear regulation',  -- summary
@@ -25186,7 +25186,7 @@ See details of team members below
 ,
 
 (
-    910,  -- id
+    398219,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Cardano Network Expansion in Brazil',  -- title
     'Awareness of Cardano''s projects and vision could stand to be improved among investors, young people, and community leaders in Brazil.
@@ -25211,7 +25211,7 @@ See details of team members below
 ,
 
 (
-    911,  -- id
+    398215,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Cardano-centric YouTube-style site',  -- title
     'The opportunity to learn more about Cardano and Ada is limited due to the extraordinary amount of noise, misinformation, and FUD on the web.',  -- summary
@@ -25232,7 +25232,7 @@ See details of team members below
 ,
 
 (
-    912,  -- id
+    398211,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Funded Proposer Sub-Circle',  -- title
     'Proposers funded by Catalyst lack a collaborative layer to answer FAQ questions, leave feedback, and raise and discuss issues / problems.
@@ -25267,7 +25267,7 @@ See details of team members below.
 ,
 
 (
-    913,  -- id
+    398206,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'PyCardano - Build dApps in Python',  -- title
     'Developers without Haskell experience need to spend months in learning Haskell before they can productively build dApps on Cardano.
@@ -25292,7 +25292,7 @@ See details of team members below.
 ,
 
 (
-    914,  -- id
+    398196,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Transforming the economic system.',  -- title
     'The existing global economic system does not promote prosperity. People continues to struggle to meet basic needs.',  -- summary
@@ -25313,7 +25313,7 @@ See details of team members below.
 ,
 
 (
-    915,  -- id
+    398184,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Haskell/Plutus Course in Spanish',  -- title
     'LatAm Universities dont offer many paths to learn haskell/plutus. Learning these is vital for understanding blockchain on a technical level
@@ -25338,7 +25338,7 @@ See details of team members below.
 ,
 
 (
-    916,  -- id
+    398172,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Migrate nano-credits to Cardano',  -- title
     'The current financial system doesn''t know how to trust the underserved. High default rates, and no trust in legacy institutions.',  -- summary
@@ -25359,7 +25359,7 @@ See details of team members below.
 ,
 
 (
-    917,  -- id
+    398171,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Cardano for Women in Africa',  -- title
     'Women lag behind in healthcare in Africa. How can Cardano help women in Africa get access to healthcare via low cost and providing access?
@@ -25384,7 +25384,7 @@ See details of team members below.
 ,
 
 (
-    918,  -- id
+    398169,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Solutions for the Open Metaverse',  -- title
     'How might we increase the quantity and quality of Cardano-based solutions for the Open Metaverse?
@@ -25407,7 +25407,7 @@ See details of team members below.
 ,
 
 (
-    919,  -- id
+    398168,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'World of Pirates',  -- title
     '\\*\\*Regular gamers don''t believe\\*\\* in \\*blockchain games\\*, because these games are another way for game studios to get money from the players.',  -- summary
@@ -25428,7 +25428,7 @@ See details of team members below.
 ,
 
 (
-    920,  -- id
+    398146,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Chatting Dapp using Blockchain',  -- title
     'In this era of ubiquitous messaging applications, users are becoming increasingly aware of the data privacy issues associated with such apps',  -- summary
@@ -25449,7 +25449,7 @@ See details of team members below.
 ,
 
 (
-    921,  -- id
+    398141,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Community Berlin as a franchise',  -- title
     'Cardano communities are not well structured. And till now no local communties organize themselves regularly.',  -- summary
@@ -25470,7 +25470,7 @@ See details of team members below.
 ,
 
 (
-    922,  -- id
+    398140,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'ABC of Governance',  -- title
     'No consistent community provision of governance training and research materials in Cardano
@@ -25500,7 +25500,7 @@ Stephen Whitenstall (QADAO) and Catalyst School - For further information see de
 ,
 
 (
-    923,  -- id
+    398135,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Decentralized Trading and Finance',  -- title
     'No way exists for decentralized trading of physical goods, and businesses rely entirely on central financial services for global commerce.',  -- summary
@@ -25525,7 +25525,7 @@ Adam Sabotka- web3 and full stack developer.', -- relevant experience
 ,
 
 (
-    924,  -- id
+    398131,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Automate, Educate, Communicate',  -- title
     'No incentives to provide automation tools, no provision of open source training or communication of what open source in Cardano entails.
@@ -25560,7 +25560,7 @@ See details of team members below
 ,
 
 (
-    925,  -- id
+    398127,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Ye?stBrothers- SC based game',  -- title
     'Gaming on Cardano needs more growth and value, it lacks diversity and doesn''t exploit the possibilities of smart contracts yet.',  -- summary
@@ -25581,7 +25581,7 @@ See details of team members below
 ,
 
 (
-    926,  -- id
+    398119,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Three.js for 3D-Webaverse games',  -- title
     'Game development for Cardano based 3D-games and web-apps is currently inconvenient, as both topics are yet entirely separated.',  -- summary
@@ -25602,7 +25602,7 @@ See details of team members below
 ,
 
 (
-    927,  -- id
+    398112,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Cardano SAY NO Plastic Straws | C4O',  -- title
     'Too many animals &marine life are victimized and hurt by plastic straws. Does Cardano know that? How does Cardano act to solve this problem?
@@ -25627,7 +25627,7 @@ See details of team members below
 ,
 
 (
-    928,  -- id
+    398109,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Short educational series',  -- title
     'Many people don''t understand the difference between environmentally problematic (PoW) and PoS chains like Cardano. False facts are spread.
@@ -25652,7 +25652,7 @@ See details of team members below
 ,
 
 (
-    929,  -- id
+    398095,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Grow SA Cardano Community',  -- title
     'When one hears of catalyst, it is hard to know how to get involved as the tsumani of info available is overwhelming and delays participation
@@ -25677,7 +25677,7 @@ See details of team members below
 ,
 
 (
-    930,  -- id
+    398090,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Mobile Cardano based crafting game',  -- title
     'Mobile games are a huge part of the gaming sector.
@@ -25709,7 +25709,7 @@ We search for a designer!
 ,
 
 (
-    931,  -- id
+    398088,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Company privacy ledger (GDPR, CCPA)',  -- title
     'Privacy laws (e.g. GDPR) introduce data subject rights to help you control your data. Brands are (legally) required to respond + keep logs.
@@ -25734,7 +25734,7 @@ We search for a designer!
 ,
 
 (
-    932,  -- id
+    398078,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Control your data w Profila part 2',  -- title
     'People can control (use of) their data via (legal) data rights. However, people don''t know how to use/exercise them to their advantage
@@ -25759,7 +25759,7 @@ We search for a designer!
 ,
 
 (
-    933,  -- id
+    398077,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Smartex',  -- title
     'With Web 3.0 dominating the tech news, we wondered how we, as technology enthusiasts, might contribute to this oncoming revolution.',  -- summary
@@ -25780,7 +25780,7 @@ We search for a designer!
 ,
 
 (
-    934,  -- id
+    398076,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Credwise',  -- title
     'How to bring BNPL and Cryptoworld together to have banking for unbanked ?',  -- summary
@@ -25801,7 +25801,7 @@ We search for a designer!
 ,
 
 (
-    935,  -- id
+    398074,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Uncle Harmony',  -- title
     'The students face these problems while doing an online course: No way to test their knowledge and Get rewarded for their knowledge.',  -- summary
@@ -25822,7 +25822,7 @@ We search for a designer!
 ,
 
 (
-    936,  -- id
+    398071,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Affordable Real Estate Investments ',  -- title
     'Many young or low income people cannot afford to own a house or invest in real estate to improve their lives and financial conditions.',  -- summary
@@ -25843,7 +25843,7 @@ We search for a designer!
 ,
 
 (
-    937,  -- id
+    398070,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'De. Application and Tender filing',  -- title
     'All governments and institutions use manual or online application and tender filing, which being centralized are not secure or transparent.',  -- summary
@@ -25866,7 +25866,7 @@ I have web3 development experience of 4 month.', -- relevant experience
 ,
 
 (
-    938,  -- id
+    398069,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'DemeterGift',  -- title
     'There are still many challenges and problems that are being faced. In Africa there are more than 25 million people living with HIV.',  -- summary
@@ -25887,7 +25887,7 @@ I have web3 development experience of 4 month.', -- relevant experience
 ,
 
 (
-    939,  -- id
+    398068,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Android SDK',  -- title
     'Mobile devs who want to integrate Cardano, have to build their own replica of tools, which requires knowledge of cryptography.',  -- summary
@@ -25916,7 +25916,7 @@ https://github.com/arnot-project', -- relevant experience
 ,
 
 (
-    940,  -- id
+    398057,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Create Cardano App ',  -- title
     'New developers are finding it hard to integrate their website with the Cardano Blockchain',  -- summary
@@ -25937,7 +25937,7 @@ https://github.com/arnot-project', -- relevant experience
 ,
 
 (
-    941,  -- id
+    398056,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'DemeterGift',  -- title
     'For instance, in Africa there are more than 25 million people living with HIV.',  -- summary
@@ -25964,7 +25964,7 @@ Engaging donators with charity events, like auctions, is difficult to organize',
 ,
 
 (
-    942,  -- id
+    398046,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Carbon ERC-20 Converter to Cardano',  -- title
     'Many ERC-20 carbon tokens have been rushed to market, locking real world carbon sequestration projects in protocols that may not last.
@@ -25989,7 +25989,7 @@ Engaging donators with charity events, like auctions, is difficult to organize',
 ,
 
 (
-    943,  -- id
+    398044,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Townhall Channel in Vietnamese',  -- title
     'Strategy info from the weekly Cardano Townhall has not promptly reached the majority of Vietnamese and avoid mis/disinformation.
@@ -26014,7 +26014,7 @@ Engaging donators with charity events, like auctions, is difficult to organize',
 ,
 
 (
-    944,  -- id
+    398034,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Carbon Marketplace and Exchange',  -- title
     'Carbon tokens without a dedicated, vibrant marketplace will remain niche, held back by self-serving legacy institutions and inertia.
@@ -26039,7 +26039,7 @@ Engaging donators with charity events, like auctions, is difficult to organize',
 ,
 
 (
-    945,  -- id
+    398029,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Fund8Proposals + SDGs - Cardano AIM',  -- title
     'Connecting UN frameworks like the SDGs to Proposals require analyses + evaluation. Support our research work in Fund 8 as in Fund 6.
@@ -26064,7 +26064,7 @@ Engaging donators with charity events, like auctions, is difficult to organize',
 ,
 
 (
-    946,  -- id
+    398021,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Storytelling using Mighty Cardano',  -- title
     'Cardano and blockchain in general are complicated concepts to comprehend for regular people. Same is true here in East Asia.
@@ -26089,7 +26089,7 @@ Engaging donators with charity events, like auctions, is difficult to organize',
 ,
 
 (
-    947,  -- id
+    398012,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Blockchain Innovation Hub Finland',  -- title
     'To benefit from opportunities and to mitigate threats posed by the digital society, cross-sectoral innovation beyond our bubble is required.
@@ -26114,7 +26114,7 @@ Engaging donators with charity events, like auctions, is difficult to organize',
 ,
 
 (
-    948,  -- id
+    397983,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'Control your data - PRISM (Profila)',  -- title
     'Today, companies have your data and (mis)use it for their benefit. People should control the use of their personal data and benefit from it.
@@ -26139,7 +26139,7 @@ Engaging donators with charity events, like auctions, is difficult to organize',
 ,
 
 (
-    949,  -- id
+    397974,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Codesign blockchain4good Principles',  -- title
     'Lack of blockchain4good guiding principles to guide a global movement + Cardano in achieving positive social and environmental impact.
@@ -26164,7 +26164,7 @@ Engaging donators with charity events, like auctions, is difficult to organize',
 ,
 
 (
-    950,  -- id
+    397972,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'DoDAO.io - Onboarding Platform',  -- title
     'Members joining crypto projects/DAOs feel lost and are not able to contribute as they don''t have basic information needed to participate.',  -- summary
@@ -26189,7 +26189,7 @@ Our online Resource Hub(www.dodao.io) tells about our belief in DAOs and our ded
 ,
 
 (
-    951,  -- id
+    397971,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Control your data via PRISM part 2',  -- title
     'Today, companies have your data and (mis)use it for their benefit. People should control the use of their personal data and benefit from it.
@@ -26214,7 +26214,7 @@ Our online Resource Hub(www.dodao.io) tells about our belief in DAOs and our ded
 ,
 
 (
-    952,  -- id
+    397967,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Link Start, the new social media',  -- title
     'The world of blockchain continues to grow and so does the need for talent. Current recruiting sites don''t cater to this market it needs too.',  -- summary
@@ -26235,7 +26235,7 @@ Our online Resource Hub(www.dodao.io) tells about our belief in DAOs and our ded
 ,
 
 (
-    953,  -- id
+    397964,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Decentralized LinkedIn, Link Start',  -- title
     'The world of blockchain continues to grow and so does the need for talent. Current recruiting sites don''t cater to this market it needs too.
@@ -26260,7 +26260,7 @@ Our online Resource Hub(www.dodao.io) tells about our belief in DAOs and our ded
 ,
 
 (
-    954,  -- id
+    397962,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'CATS Community Advisor Triage Sys.',  -- title
     'The current system is difficult to navigate & onboard for newbs and the system is not designed to quickly scale for an increase in proposals',  -- summary
@@ -26281,7 +26281,7 @@ Our online Resource Hub(www.dodao.io) tells about our belief in DAOs and our ded
 ,
 
 (
-    955,  -- id
+    397958,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Cardano Chinese Tutorial ',  -- title
     'promote the skills of Plutus/Cardano and operate stake pools to a large number of Chinese Java (and Solidity) engineers',  -- summary
@@ -26302,7 +26302,7 @@ Our online Resource Hub(www.dodao.io) tells about our belief in DAOs and our ded
 ,
 
 (
-    956,  -- id
+    397957,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Basketo Finance',  -- title
     'Investing in crypto is not an easy task for the new users and managing the crypto portfolios is such a hustle, for experienced investors.',  -- summary
@@ -26323,7 +26323,7 @@ Our online Resource Hub(www.dodao.io) tells about our belief in DAOs and our ded
 ,
 
 (
-    957,  -- id
+    397953,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Cardano impact project directory',  -- title
     'Lack of awareness of Cardano4Good projects and lack of ease to locate them, in an open access database, with other blockchain4good projects.
@@ -26348,7 +26348,7 @@ Our online Resource Hub(www.dodao.io) tells about our belief in DAOs and our ded
 ,
 
 (
-    958,  -- id
+    397951,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Anonymity/data control ZKT (part 2)',  -- title
     'Today, companies track you, collect your data and (mis)use it commercially. You have no control/benefit from it, although you own your data.
@@ -26373,7 +26373,7 @@ Our online Resource Hub(www.dodao.io) tells about our belief in DAOs and our ded
 ,
 
 (
-    959,  -- id
+    397939,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'How often can a brand contact you?',  -- title
     'There is no current way to tell a brand how often they can send you communications except for the options they decide to give you.
@@ -26398,7 +26398,7 @@ Our online Resource Hub(www.dodao.io) tells about our belief in DAOs and our ded
 ,
 
 (
-    960,  -- id
+    397934,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Cardano Lawyer / Advocacy (DLT360)',  -- title
     'Legal uncertainty hinders development & adoption of crypto + regulators should provide clarification + companies have many day-to-day Q''s
@@ -26423,7 +26423,7 @@ Our online Resource Hub(www.dodao.io) tells about our belief in DAOs and our ded
 ,
 
 (
-    961,  -- id
+    397919,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Profila launches DeMar (Part 1)',  -- title
     'Today, companies serve Ads based on third party profiling data/cookies which are becoming illegal and sacrifices the users privacy.
@@ -26448,7 +26448,7 @@ Our online Resource Hub(www.dodao.io) tells about our belief in DAOs and our ded
 ,
 
 (
-    962,  -- id
+    397918,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Ubuntu - One Small Town Ecosystem',  -- title
     'Cardano''s decentralization mission cannot be successful without the support of small integrated communities worldwide sharing common goals.
@@ -26483,7 +26483,7 @@ The blockchain initiative team is detailed in the supporting document.
 ,
 
 (
-    963,  -- id
+    397914,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'The Crypt Game',  -- title
     'Using games to improve health & wellness have been overlooked by big gaming studios. Blockchain needs compelling games to increase adoption
@@ -26513,7 +26513,7 @@ Edmund IBM & Ford Motors, Project Management. Projects include gaming and NFT''s
 ,
 
 (
-    964,  -- id
+    397913,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Healthcare & Wellness Marketplace',  -- title
     'Healthcare products & services are expensive because its not decentralised from big businesses making it inaccessible to lower income groups
@@ -26538,7 +26538,7 @@ Edmund IBM & Ford Motors, Project Management. Projects include gaming and NFT''s
 ,
 
 (
-    965,  -- id
+    397911,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     '?GOV: Timelines and Treasury Data ',  -- title
     'Data about Cardano treasury and funds are distributed between multiple sources in multiple formats.',  -- summary
@@ -26561,7 +26561,7 @@ Edmund IBM & Ford Motors, Project Management. Projects include gaming and NFT''s
 ,
 
 (
-    966,  -- id
+    397908,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Grow Cardano adoption in Ethiopia',  -- title
     'How can we increase adoption of Cardano in Ethiopia, IOGs flagship country?
@@ -26584,7 +26584,7 @@ Edmund IBM & Ford Motors, Project Management. Projects include gaming and NFT''s
 ,
 
 (
-    967,  -- id
+    397900,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Decentralized Autonomous Iddir',  -- title
     'Iddirs are an Ethiopian traditional risk sharing community organizations that has difficulty to scale.
@@ -26613,7 +26613,7 @@ Cardano enthusiast since 2017, Run ITN, Catalyst member since Fund1, CA, vCA.
 ,
 
 (
-    968,  -- id
+    397877,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Consenz: Legislation Co-Creation',  -- title
     'Legislation making requires a different perspective to be taken into consideration. How can we do it in a scalable and effective way?
@@ -26638,7 +26638,7 @@ Cardano enthusiast since 2017, Run ITN, Catalyst member since Fund1, CA, vCA.
 ,
 
 (
-    969,  -- id
+    397872,  -- id
     (SELECT row_id FROM objective WHERE id=21 AND event=8), -- objective
     'CA Guidelines Joint Drafting',  -- title
     'Adjusting and agreeing on the community''s roles and responsibilities set out in the guidelines lacks suitable tooling and processes.
@@ -26663,7 +26663,7 @@ Cardano enthusiast since 2017, Run ITN, Catalyst member since Fund1, CA, vCA.
 ,
 
 (
-    970,  -- id
+    397859,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'ADA funded STEM themed indie film',  -- title
     'There is a lot of FUD against crypto/Cardano ADA. The power of film has not been tapped to counter this.',  -- summary
@@ -26686,7 +26686,7 @@ He was a former Intel robotics engineer and has an EE background. He has a good 
 ,
 
 (
-    971,  -- id
+    397823,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Expands to 1000cities in JP[APP]',  -- title
     'There is little social infrastructure, where communities take the lead & individuals act as agents of change to revitalize the local economy
@@ -26711,7 +26711,7 @@ He was a former Intel robotics engineer and has an EE background. He has a good 
 ,
 
 (
-    972,  -- id
+    397822,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Expands to 1000cities JP[PointSyst]',  -- title
     'There is little social infrastructure, where communities take the lead & individuals act as agents of change to revitalize the local economy
@@ -26736,7 +26736,7 @@ He was a former Intel robotics engineer and has an EE background. He has a good 
 ,
 
 (
-    973,  -- id
+    397805,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'How did Sony take on Nintendo?!',  -- title
     'Not being second fiddle to Eth. We need to learn from the the old videogame console wars from the past an make cardano the prime console.',  -- summary
@@ -26757,7 +26757,7 @@ He was a former Intel robotics engineer and has an EE background. He has a good 
 ,
 
 (
-    974,  -- id
+    397780,  -- id
     (SELECT row_id FROM objective WHERE id=5 AND event=8), -- objective
     'using games to scale audience',  -- title
     'ADA needs to scale. A fun shooting game will bring in a larger gaming community to help scale.',  -- summary
@@ -26778,7 +26778,7 @@ He was a former Intel robotics engineer and has an EE background. He has a good 
 ,
 
 (
-    975,  -- id
+    397768,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Adaglass Data Intelligence Platform',  -- title
     'There isn''t a platform for Cardano''s stakeholders to monitor and visualize the performance, growth and opportunities of the ecosystem
@@ -26803,7 +26803,7 @@ He was a former Intel robotics engineer and has an EE background. He has a good 
 ,
 
 (
-    976,  -- id
+    397767,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'member onboarding gamer recruitment',  -- title
     'Cardano needs new members. A fun game game will onboard gamers as members.',  -- summary
@@ -26824,7 +26824,7 @@ He was a former Intel robotics engineer and has an EE background. He has a good 
 ,
 
 (
-    977,  -- id
+    397753,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'project feasibility research',  -- title
     'Is it necessary to have a challenge to finance research on the feasibility of future proposals?',  -- summary
@@ -26845,7 +26845,7 @@ He was a former Intel robotics engineer and has an EE background. He has a good 
 ,
 
 (
-    978,  -- id
+    397744,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Cardano Tools & Software for ARM',  -- title
     'Currently, there exist few tools & software built for ARM-based computers making it hard for developers to build and use existing software.
@@ -26870,7 +26870,7 @@ He was a former Intel robotics engineer and has an EE background. He has a good 
 ,
 
 (
-    979,  -- id
+    397727,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'NFT3D Live 3D Interactive Metaverse',  -- title
     'NFT artists & their customers are hungry for a blockchain driven Metaverse platform that supports truly interactive, animated, 3D NFTs',  -- summary
@@ -26895,7 +26895,7 @@ https://www.linkedin.com/in/natlang/', -- relevant experience
 ,
 
 (
-    980,  -- id
+    397710,  -- id
     (SELECT row_id FROM objective WHERE id=18 AND event=8), -- objective
     'Visualized Cardano Structure',  -- title
     'We should SEE where we fit in a structure to integrate faster. New members dont SEE it and feel lost. They take average 8 weeks to onboard.
@@ -26930,7 +26930,7 @@ https://www.facebook.com/livingvillagecommunity/
 ,
 
 (
-    981,  -- id
+    397690,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'BWORKs - Smart contract HR platform',  -- title
     'There is currently still no seamless HR service to actively find exact freelancers for a posted job and care until the work is completed.
@@ -26955,7 +26955,7 @@ https://www.facebook.com/livingvillagecommunity/
 ,
 
 (
-    982,  -- id
+    397685,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Okos: Monetizing your Intellect',  -- title
     'People have difficulty monetizing their knowledge as they are unable to find suitable mediums to do so and get rewarded economically.',  -- summary
@@ -26976,7 +26976,7 @@ https://www.facebook.com/livingvillagecommunity/
 ,
 
 (
-    983,  -- id
+    397681,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'HYDRA for mashup, co-authors and ©?',  -- title
     'For \*remixes\*, \*mashups\* \*&\* \*collaborative work\*\*,\* COPYRIGHT ©? is IMPOSSIBLE. Authors/publishers don''t recognize co-creations and sue new artists.
@@ -27012,7 +27012,7 @@ A proposal funded on Fund 7
 ,
 
 (
-    984,  -- id
+    397649,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Hello Future - Digital Time Capsule',  -- title
     'Delivering information to a person or persons in the future is problematic in an unpredictable world with human factors and forces of nature',  -- summary
@@ -27033,7 +27033,7 @@ A proposal funded on Fund 7
 ,
 
 (
-    985,  -- id
+    397648,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Lifelong Learning certif+AtalaPRISM',  -- title
     'A certification is a snapshot of your knowledge at a certain time. This old snapshot doesn''t say anything about your current competencies.
@@ -27069,7 +27069,7 @@ A proposal funded on Fund 7
 ,
 
 (
-    986,  -- id
+    397645,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Dapp: Water Quality Platform',  -- title
     'People dont know that their water is contaminated until it is too late.
@@ -27104,7 +27104,7 @@ First-hand exposure to water contamination
 ,
 
 (
-    987,  -- id
+    397644,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Affordable Real Estate Investments',  -- title
     'Platform for people to own parts of real estate with lower amount of investment and better return through buying tokenized real estate',  -- summary
@@ -27125,7 +27125,7 @@ First-hand exposure to water contamination
 ,
 
 (
-    988,  -- id
+    397636,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Tech Talent  Bring Devs to Cardano',  -- title
     'The shortage of devs is something that affects the software industry.Even so how do we attract devs to participate in the Cardano ecosystem?
@@ -27150,7 +27150,7 @@ First-hand exposure to water contamination
 ,
 
 (
-    989,  -- id
+    397630,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Cardapper - YT Channel For C-Devs',  -- title
     'No youtube channel to consistently post Cardano Development Tutorials that developers can watch and learn from for free.',  -- summary
@@ -27173,7 +27173,7 @@ As a part of PPBL work at Gimbalabs I have posted a few videos. I really enjoyed
 ,
 
 (
-    990,  -- id
+    397627,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Drive Secure Community Chat Servers',  -- title
     'Blockchain, Crypto, NFT community''s are using chat channels with many security concerns, to provide a safe end to end encryption option.',  -- summary
@@ -27194,7 +27194,7 @@ As a part of PPBL work at Gimbalabs I have posted a few videos. I really enjoyed
 ,
 
 (
-    991,  -- id
+    397618,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'FOSS funding mechanism to save ??',  -- title
     'Our biospheres are collapsing and points of no return are still being passed. Mitigation initiatives aren''t able to get sufficient funding.
@@ -27230,7 +27230,7 @@ Dan: 12 months Catalyst experience, funded proposer, business analyst, scrum mas
 ,
 
 (
-    992,  -- id
+    397581,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Honeybees on Blockchain',  -- title
     'Honeybees are in decline on a global scale due to human activity without getting the economic recognition they deserve.
@@ -27255,7 +27255,7 @@ Dan: 12 months Catalyst experience, funded proposer, business analyst, scrum mas
 ,
 
 (
-    993,  -- id
+    397580,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Translate Pool Peek Mobile: Burmese',  -- title
     'It is not straight forward for non-English speaking users to onboard into the Cardano ecosystem.',  -- summary
@@ -27276,7 +27276,7 @@ Dan: 12 months Catalyst experience, funded proposer, business analyst, scrum mas
 ,
 
 (
-    994,  -- id
+    397578,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Translate Pool Peek Mob: Vietnamese',  -- title
     'It is not straight forward for non-English speaking users to onboard into the Cardano ecosystem.',  -- summary
@@ -27297,7 +27297,7 @@ Dan: 12 months Catalyst experience, funded proposer, business analyst, scrum mas
 ,
 
 (
-    995,  -- id
+    397576,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Translate Pool Peek Mobile: Thai',  -- title
     'It is not straight forward for non-English speaking users to onboard into the Cardano ecosystem.',  -- summary
@@ -27318,7 +27318,7 @@ Dan: 12 months Catalyst experience, funded proposer, business analyst, scrum mas
 ,
 
 (
-    996,  -- id
+    397574,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Translate Pool Peek Mobile: Korean',  -- title
     'It is not straight forward for non-English speaking users to onboard into the Cardano ecosystem.',  -- summary
@@ -27339,7 +27339,7 @@ Dan: 12 months Catalyst experience, funded proposer, business analyst, scrum mas
 ,
 
 (
-    997,  -- id
+    397568,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Divine Blockchain - Phase I',  -- title
     'Bad temperature monitoring, the storage conditions through the entire supply chain are the most common cause of loss of a wine''s quality.',  -- summary
@@ -27360,7 +27360,7 @@ Dan: 12 months Catalyst experience, funded proposer, business analyst, scrum mas
 ,
 
 (
-    998,  -- id
+    397565,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Translate Pool Peek Mobile: Swahili',  -- title
     'It is not straight forward for non-English speaking users to onboard into the Cardano ecosystem.',  -- summary
@@ -27381,7 +27381,7 @@ Dan: 12 months Catalyst experience, funded proposer, business analyst, scrum mas
 ,
 
 (
-    999,  -- id
+    397560,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Translate Pool Peek mobile: French',  -- title
     'It is not straight forward for non-English speaking users to onboard into the Cardano ecosystem.',  -- summary
@@ -27402,7 +27402,7 @@ Dan: 12 months Catalyst experience, funded proposer, business analyst, scrum mas
 ,
 
 (
-    1000,  -- id
+    397534,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Plutus Project-Based Learning',  -- title
     'Keep Gimbalabs PPBL free for aspiring developers.
@@ -27427,7 +27427,7 @@ Dan: 12 months Catalyst experience, funded proposer, business analyst, scrum mas
 ,
 
 (
-    1001,  -- id
+    397532,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'NFT Swap Infrastructure Templates 1',  -- title
     'Often the seller of a CNFT does so to purchase another NFT from the same collection. This results in unnecessary fees & lost opportunities.
@@ -27461,7 +27461,7 @@ In partnership with experienced devs from CENT.
 ,
 
 (
-    1002,  -- id
+    397531,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Distributed storage Infrastructure',  -- title
     'Maintaining an IPFS infrastructure is time-consuming and costly.
@@ -27486,7 +27486,7 @@ In partnership with experienced devs from CENT.
 ,
 
 (
-    1003,  -- id
+    397512,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'MAKE CONTENT MORE FUN TO LEARN EASY',  -- title
     'Guidelines need more media and sound for interesting and understanding easier
@@ -27511,7 +27511,7 @@ In partnership with experienced devs from CENT.
 ,
 
 (
-    1004,  -- id
+    397499,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'HQ GRAPHIC FOR MIVERSE METAVERSE',  -- title
     'Play-to-entertain gamers hate NFT game graphics because it''s terrible, that''s one of the reasons why they don''t want to play NFT games
@@ -27536,7 +27536,7 @@ In partnership with experienced devs from CENT.
 ,
 
 (
-    1005,  -- id
+    397463,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Blockchain and Cardano Library',  -- title
     'Knowledge and news about Cardano are mostly in English,it is difficult to reach Japanese community, affecting the expansion of Cardano...
@@ -27561,7 +27561,7 @@ In partnership with experienced devs from CENT.
 ,
 
 (
-    1006,  -- id
+    397460,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Knowledge hub for Vietnam and Japan',  -- title
     'Cardano originates from Japan and has a lot of ADA holders but the problem is the level of engagement with the int'' community is still low.
@@ -27586,7 +27586,7 @@ In partnership with experienced devs from CENT.
 ,
 
 (
-    1007,  -- id
+    397456,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Project Evaluation Website Ver 1.1',  -- title
     'Many websites and social media channels evaluate the quality of the project, but these are only sketchy, highly subjective assessments and..
@@ -27610,7 +27610,7 @@ In partnership with experienced devs from CENT.
 ,
 
 (
-    1008,  -- id
+    397436,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Plutus-extra: Plutus helper library',  -- title
     'Plutus developers don''t have a standard open source contract tooling required to quickly build, test and simulate their smart contracts.
@@ -27640,7 +27640,7 @@ Several plutus-extra devs are MLabs Cardano ecosystem developers; IOG Plutus Par
 ,
 
 (
-    1009,  -- id
+    397429,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'AtalaPRISM hackathon with devillage',  -- title
     'To promote AtalaPRISM, the concept of DID and SSI is not widely understood and the number of implementation cases is limited.',  -- summary
@@ -27661,7 +27661,7 @@ Several plutus-extra devs are MLabs Cardano ecosystem developers; IOG Plutus Par
 ,
 
 (
-    1010,  -- id
+    397423,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'CardanoPlusPlus, a C++ Library',  -- title
     'There is no common libraries to help C++ Developers build on Cardano.
@@ -27686,7 +27686,7 @@ Several plutus-extra devs are MLabs Cardano ecosystem developers; IOG Plutus Par
 ,
 
 (
-    1011,  -- id
+    397419,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Mentor-mentee Bounties & eLearning',  -- title
     'Cardano development mentors lack the incentives, tools, & network to actively grow the Cardano dev ecosystem with more developers & mentors.
@@ -27711,7 +27711,7 @@ Several plutus-extra devs are MLabs Cardano ecosystem developers; IOG Plutus Par
 ,
 
 (
-    1012,  -- id
+    397417,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Cardano Annual Market Report',  -- title
     'A lot of misinformation about Cardano exists in social media & little information is published in local public mediums (newspaper, magazine)
@@ -27736,7 +27736,7 @@ Several plutus-extra devs are MLabs Cardano ecosystem developers; IOG Plutus Par
 ,
 
 (
-    1013,  -- id
+    397415,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'ADAView - Simplifying Cardano',  -- title
     'The complexities of Cardano can be daunting to new users who don''t understand the intricacies of the UTXO model & staking rewards mechanism',  -- summary
@@ -27757,7 +27757,7 @@ Several plutus-extra devs are MLabs Cardano ecosystem developers; IOG Plutus Par
 ,
 
 (
-    1014,  -- id
+    397373,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'METAVERS OF PLAY-TO-ENTERTAIN GAMER',  -- title
     'Real play-to-entertain gamers HATE crypto games. And only play-to-earn gamers can''t make NFT games develop sustainability in the long term
@@ -27782,7 +27782,7 @@ Several plutus-extra devs are MLabs Cardano ecosystem developers; IOG Plutus Par
 ,
 
 (
-    1015,  -- id
+    397365,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'NFT Battle Royale Game for Cardano',  -- title
     'The blossoming NFT technology has seen poor adoption globally. The space demands easier ways for blockchain enthusisasts to own NFTs
@@ -27810,7 +27810,7 @@ Several plutus-extra devs are MLabs Cardano ecosystem developers; IOG Plutus Par
 ,
 
 (
-    1016,  -- id
+    397359,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Product Tracing on Cardano',  -- title
     'Consumers are finding value in product tracing. However, this is gated behind brand or industry portals and comes at a large cost [1,2].
@@ -27839,7 +27839,7 @@ Several plutus-extra devs are MLabs Cardano ecosystem developers; IOG Plutus Par
 ,
 
 (
-    1017,  -- id
+    397351,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Film + Media (FAM) creatives unite!',  -- title
     'Global entertainment+media market = $2 trillion. A decentralized FAM network to produce quality Cardano community media is vital yet absent.
@@ -27862,7 +27862,7 @@ Several plutus-extra devs are MLabs Cardano ecosystem developers; IOG Plutus Par
 ,
 
 (
-    1018,  -- id
+    397340,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'Commonwealth+UNESCAP+CatalystImpact',  -- title
     'Lack of capacity building to close the digital divide for women and youth empowerment across Commonwealth, UNESCAP South Asia countries.
@@ -27887,7 +27887,7 @@ Several plutus-extra devs are MLabs Cardano ecosystem developers; IOG Plutus Par
 ,
 
 (
-    1019,  -- id
+    397339,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Community Lead Generation',  -- title
     'Businesses are looking to embed sustainable practices, however, very few are related to blockchain, and unlocking Cardanos potential.
@@ -27912,7 +27912,7 @@ Several plutus-extra devs are MLabs Cardano ecosystem developers; IOG Plutus Par
 ,
 
 (
-    1020,  -- id
+    397324,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Proposal Framework Tool - AIM',  -- title
     'Creating robust Catalyst proposals can be difficult. Connection with existing structures and frameworks is time consuming.
@@ -27937,7 +27937,7 @@ Several plutus-extra devs are MLabs Cardano ecosystem developers; IOG Plutus Par
 ,
 
 (
-    1021,  -- id
+    397306,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'CCv3 members are professionals too',  -- title
     'The F7 proposal for CCv3 is too low. Reps are professionals doing work, devoting time and should be compensated for Feb-April 2022 properly
@@ -27962,7 +27962,7 @@ Several plutus-extra devs are MLabs Cardano ecosystem developers; IOG Plutus Par
 ,
 
 (
-    1022,  -- id
+    397299,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Integrate Assets & Debt into ADA',  -- title
     'The problem I see facing crypto is that its struggling to integrate Assets & Debt into the blockchain.
@@ -27984,7 +27984,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1023,  -- id
+    397289,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'FPS/3rdPS Battle Royale on Cardano',  -- title
     'Cardano needs more steam, adoption and  a fun game that will grow into a publisher of sorts fulfilling the true perks of Gamefi for cardano',  -- summary
@@ -28005,7 +28005,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1024,  -- id
+    397288,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Watts->Social network of Trust MVP',  -- title
     'Our Reputation, merit and connections that we farm are locked away on centralized services e.g. amazon, facebook. Not usable or programmable
@@ -28036,7 +28036,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1025,  -- id
+    397281,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Impact Creating NFTs for Causes',  -- title
     'There is no NFT marketplace dedicated to NFTs with Social and Environmental Impacts. Socially, Conscious creators have no dedicated market
@@ -28061,7 +28061,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1026,  -- id
+    397266,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Funding the Growth of Adapulse',  -- title
     'There is a lack of fair and balanced blockchain media outlets covering Cardano related news and topics.',  -- summary
@@ -28082,7 +28082,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1027,  -- id
+    397264,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'PeakChain Carsharing Platform',  -- title
     'Connected vehicles require enhanced layers of security and data privacy. There is no global blockchain standard for the automobile industry.
@@ -28109,7 +28109,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1028,  -- id
+    397257,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'PeakChain Fleet Management Platform',  -- title
     'Connected vehicles require enhanced layers of security and data privacy. There is no global blockchain standard for the automobile industry.
@@ -28136,7 +28136,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1029,  -- id
+    397250,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Who owns the blockchain?',  -- title
     'Blockchain, Metaverse, NFTs, and AI dont reach the classrooms. Information is available online, but not tailored to school students.
@@ -28161,7 +28161,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1030,  -- id
+    397245,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'AI Career Mentor DApp',  -- title
     'Students who had a mentor are more likely to have aspired to go to college and to be in college now. 76% vs Students who had no mentor 56%
@@ -28186,7 +28186,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1031,  -- id
+    397237,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Nonprofits to Jumpstart adoptionNEW',  -- title
     'Initial lack of usability, trust, and will by those in power are serious obstacles to mass adoption.',  -- summary
@@ -28207,7 +28207,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1032,  -- id
+    397232,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'Shadowrealms play to earn card game',  -- title
     'We all need food and money to survive and Shadowrealms game provides NFT gaming And income around the world with play to earn game',  -- summary
@@ -28234,7 +28234,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1033,  -- id
+    397222,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Basis Cost Block Reward Accounting',  -- title
     'A delegator sells some ADA rewards from years ago and reports their income using the point of sale price.
@@ -28259,7 +28259,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1034,  -- id
+    397213,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Blockchain Learning Center + Coffee',  -- title
     'People need access to high quality information about blockchain technology. Fun approachable ways to learn are hard to find.
@@ -28284,7 +28284,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1035,  -- id
+    397210,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Youth+Women Cardano NFT4Good Party',  -- title
     'Lack of a cross-chain Cardano education program, equipping + empowering youth + women with 21st century skill sets + unlocking creativity.
@@ -28309,7 +28309,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1036,  -- id
+    397184,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'WAL-CLI Communication',  -- title
     'The communication protocol required to enable interaction between RootsWallet wallets and WAL-CLI instances needs to be implemented.
@@ -28334,7 +28334,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1037,  -- id
+    397182,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'WAL-CLI Presentation Exchange',  -- title
     'The Presentation Exchange protocol required to coordinate interaction between RootsWallet and WAL-CLI instances needs to be implemented.
@@ -28359,7 +28359,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1038,  -- id
+    397177,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Decentralised Storage Solutions',  -- title
     'How can we create a robust, reliable, secure, and affordable decentralized, high-capacity storage network built upon the Cardano blockchain?',  -- summary
@@ -28380,7 +28380,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1039,  -- id
+    397172,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Agora: Plutus governance module',  -- title
     'Web2 B2B & B2C companies can''t efficiently provide their services to DAOs, they operate at a disadvantage compared to the DAO2DAO model.
@@ -28420,7 +28420,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1040,  -- id
+    397166,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'Native Tokens Integration ',  -- title
     'Adding a native token to the cardano network to be live and get it up and running for any stage of funding or launching or ICO is too long.',  -- summary
@@ -28441,7 +28441,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1041,  -- id
+    397164,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'BWORKs - Right Dev in Right Work',  -- title
     'The lack of services that actively offer Cardano developers to right paid jobs, protect their work and grow their abilities.
@@ -28466,7 +28466,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1042,  -- id
+    397157,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Improve and Grow Auditability',  -- title
     'How to make auditability of funded proposals & oversight of governance efficient, distributed and transparent?
@@ -28489,7 +28489,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1043,  -- id
+    397146,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'PeopleCert DevOps Pilot on Cardano',  -- title
     'Cardano is seeking significant partners for Atala PRISM. PeopleCert is a leading global certification company without a blockchain solution.
@@ -28514,7 +28514,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1044,  -- id
+    397137,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Employment Credentials in Zanzibar',  -- title
     'Zanzibar is becoming one of the hotspots for DID''s through World Mobile and PRISM, but its potential is only barely exploited
@@ -28543,7 +28543,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1045,  -- id
+    397135,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'Recruitment Utilizing Atala PRISM',  -- title
     'Ethiopia is a rising star in blockchain in Africa but verifying competence in recruitment still labeled by lack of technology and corruption
@@ -28572,7 +28572,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1046,  -- id
+    397127,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Employment Credentials on PRISM',  -- title
     'With thousands of recruitments done every day in Ethiopia, job seekers still don''t have access to Proof of Employment-Credentials on PRISM
@@ -28600,7 +28600,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1047,  -- id
+    397124,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'dTeach - building a donor pool',  -- title
     'Lack of stable funding for the production of Open Educational Resources (OER) hinders their systemic approach to innovate education systems.',  -- summary
@@ -28621,7 +28621,7 @@ There is an enormous market for this.',  -- summary
 ,
 
 (
-    1048,  -- id
+    397114,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Help2Health: Cardano + Citaldoc',  -- title
     'Lack of healthcare solutions to integrate patients, doctors & stakeholders in the use of ADA and Cardano smart contracts to protect privacy',  -- summary
@@ -28643,7 +28643,7 @@ Citaldoc.com is a benchmark in telemedicine with more than 100,000 registered us
 ,
 
 (
-    1049,  -- id
+    397084,  -- id
     (SELECT row_id FROM objective WHERE id=4 AND event=8), -- objective
     'NFT Fighters: Cross-Chain Gaming',  -- title
     'A platform is needed for NFT communities from multiple blockchain to learn about and interact with each other.',  -- summary
@@ -28664,7 +28664,7 @@ Citaldoc.com is a benchmark in telemedicine with more than 100,000 registered us
 ,
 
 (
-    1050,  -- id
+    397053,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Crowdfunding with inbuilt mediation',  -- title
     'Crowdfunding platforms do not provide a inbuilt system assuring performance matches expectations resulting in no-delivery no-payment crime
@@ -28689,7 +28689,7 @@ Citaldoc.com is a benchmark in telemedicine with more than 100,000 registered us
 ,
 
 (
-    1051,  -- id
+    397039,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     '2Min Review by Japanese Voices',  -- title
     'Voters and stakeholders in non-English communities, such as Japan, find it hard to understand Catalyst proposals written in English.',  -- summary
@@ -28710,7 +28710,7 @@ Citaldoc.com is a benchmark in telemedicine with more than 100,000 registered us
 ,
 
 (
-    1052,  -- id
+    397034,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Microfinance on chain 3.0',  -- title
     'Microfinance USD 40bn(2021), bloated with intermediates = lack of transparency + efficiency of investment process + impact measurement
@@ -28737,7 +28737,7 @@ Fabio Sofia: microfinance veteran, Symbioticsgroup.com, sfgeneva.org, Impact fin
 ,
 
 (
-    1053,  -- id
+    397023,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     '2Min Review by Vietnamese Voices',  -- title
     'Voters and stakeholders in non-English communities, such as Vietnam, find it hard to understand Catalyst proposals written in English.',  -- summary
@@ -28758,7 +28758,7 @@ Fabio Sofia: microfinance veteran, Symbioticsgroup.com, sfgeneva.org, Impact fin
 ,
 
 (
-    1054,  -- id
+    397021,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     '2Min Review by Voice for Busy Voter',  -- title
     'There is a challenge for busy voters to catch the increasing information of proposals, affecting the development of the Cardano Community',  -- summary
@@ -28779,7 +28779,7 @@ Fabio Sofia: microfinance veteran, Symbioticsgroup.com, sfgeneva.org, Impact fin
 ,
 
 (
-    1055,  -- id
+    397011,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Organization membership mgmt',  -- title
     'DAOs and SCs have a standard membership/user management requirements that require reimplementation by different smart contracts.',  -- summary
@@ -28801,7 +28801,7 @@ We have previously contributed to two different blockchain projects that had a r
 ,
 
 (
-    1056,  -- id
+    397004,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Finance DAO dApp + Stakepool Web3',  -- title
     'Social networks are noisy and incentivize click-bait. Information is hard to find. Access to good research is expensive. Fomo and Hype.',  -- summary
@@ -28832,7 +28832,7 @@ Launched a DAO, a Cardano stake pool (RBA), mined, folded, and farmed crypto', -
 ,
 
 (
-    1057,  -- id
+    397002,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Grow Sri Lanka Grow Cardano',  -- title
     'How can we provide momentum to the adoption of Cardano and expansion of its community in Sri Lanka',  -- summary
@@ -28853,7 +28853,7 @@ Launched a DAO, a Cardano stake pool (RBA), mined, folded, and farmed crypto', -
 ,
 
 (
-    1058,  -- id
+    396989,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Cardano DeFi Dominance',  -- title
     'Fund8 lacks global DeFi challenge categories. With the growth of smart contracts deployed just taking off, this is not the time to slow down',  -- summary
@@ -28874,7 +28874,7 @@ Launched a DAO, a Cardano stake pool (RBA), mined, folded, and farmed crypto', -
 ,
 
 (
-    1059,  -- id
+    396969,  -- id
     (SELECT row_id FROM objective WHERE id=16 AND event=8), -- objective
     'Connect projects with developers',  -- title
     'There is a perception its hard to find Cardano developers, this stops projects building on Cardano or migrating from EVM based chains.
@@ -28899,7 +28899,7 @@ Launched a DAO, a Cardano stake pool (RBA), mined, folded, and farmed crypto', -
 ,
 
 (
-    1060,  -- id
+    396965,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Cardano for Kids- Born and Unborn',  -- title
     'How can blockchain bring benefit to children  born and unborn, ensuring the sanctity of life and protection of all kids in all countries?',  -- summary
@@ -28920,7 +28920,7 @@ Launched a DAO, a Cardano stake pool (RBA), mined, folded, and farmed crypto', -
 ,
 
 (
-    1061,  -- id
+    396949,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'Offchain Typescript library',  -- title
     'existing solutions for smart contract integration via browser (or mobile) are often hard to integrate and poorly documented',  -- summary
@@ -28943,7 +28943,7 @@ Launched a DAO, a Cardano stake pool (RBA), mined, folded, and farmed crypto', -
 ,
 
 (
-    1062,  -- id
+    396926,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'Decriminalize & Decentralize ??????',  -- title
     'Adults should be free to responsibly use Psychedelics without fear of law enforcement. However, Decriminalization dialogue is unwelcome ??
@@ -28968,7 +28968,7 @@ Launched a DAO, a Cardano stake pool (RBA), mined, folded, and farmed crypto', -
 ,
 
 (
-    1063,  -- id
+    396925,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'ESTATI - real estate investments',  -- title
     'How can real estate transactions be facilitated on the blockchain using smart contracts?',  -- summary
@@ -28995,7 +28995,7 @@ Fund 4 winner', -- relevant experience
 ,
 
 (
-    1064,  -- id
+    396911,  -- id
     (SELECT row_id FROM objective WHERE id=22 AND event=8), -- objective
     'Cardano Builders Hub-Local chapters',  -- title
     'Due to regional diversity in language the nascent community of Cardano builders in India need localized support for sustainability.
@@ -29020,7 +29020,7 @@ Fund 4 winner', -- relevant experience
 ,
 
 (
-    1065,  -- id
+    396874,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Layer 2 Advanced Architecture',  -- title
     'Cardano NEEDS a cutting edge layer 2 data solution that will handle large volumes of, and high rates of, irregular and complex data.
@@ -29045,7 +29045,7 @@ Fund 4 winner', -- relevant experience
 ,
 
 (
-    1066,  -- id
+    396865,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'NFT Search Engine on Cardano',  -- title
     'Currently, Cardano applications search based on token policy ID and name and don''t search based on metadata characteristics specific to NFTs
@@ -29075,7 +29075,7 @@ Fund 4 winner', -- relevant experience
 ,
 
 (
-    1067,  -- id
+    396858,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Nation Building Dapps',  -- title
     'What core Nation Building Dapp solutions can be provided for widespread users acquired in the developing world?
@@ -29098,7 +29098,7 @@ Fund 4 winner', -- relevant experience
 ,
 
 (
-    1068,  -- id
+    396850,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Cardano Beam - GPS based Assets',  -- title
     'Lack of a system to transfer NFTs placed at GPS coordinates as a reward for participating at community events and encourage healthy behavior
@@ -29123,7 +29123,7 @@ Fund 4 winner', -- relevant experience
 ,
 
 (
-    1069,  -- id
+    396845,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'C4S - Cardano for Seniors Hubs',  -- title
     'Senior Citizens learn differently than other age groups and have been slow to adopt Defi. How do we engage a Worldwide population to ADA?',  -- summary
@@ -29144,7 +29144,7 @@ Fund 4 winner', -- relevant experience
 ,
 
 (
-    1070,  -- id
+    396842,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Live streaming Music NFTMarketplace',  -- title
     'There is no solution for addressing all aspects of music commerce from artist/fan royalties to minting music NFTs on the Cardano blockchain.
@@ -29169,7 +29169,7 @@ Fund 4 winner', -- relevant experience
 ,
 
 (
-    1071,  -- id
+    396836,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Grow Senior market to Grow Cardano!',  -- title
     'The Senior population controls wealth worldwide but doesnt understand DeFi - what is Cardano doing to attract this market and liquidity?',  -- summary
@@ -29190,7 +29190,7 @@ Fund 4 winner', -- relevant experience
 ,
 
 (
-    1072,  -- id
+    396834,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'OpenSource Quadratic Voting Funding',  -- title
     'Cardano open-source funding is less than $25m. We need other major donors in & out of Cardano to accelerate open-source funding and support.
@@ -29215,7 +29215,7 @@ Fund 4 winner', -- relevant experience
 ,
 
 (
-    1073,  -- id
+    396833,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Cardano Social Enterprises',  -- title
     'How can Cardano Catalyst create maximum positive impact through blockchain-powered Social Enterprise?
@@ -29238,7 +29238,7 @@ Fund 4 winner', -- relevant experience
 ,
 
 (
-    1074,  -- id
+    396832,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Cardano Forest In Vietnam',  -- title
     'In Vietnam, most people know about crypto, they have limited understanding about other applications of blockchain ie non-fungible token.
@@ -29263,7 +29263,7 @@ Fund 4 winner', -- relevant experience
 ,
 
 (
-    1075,  -- id
+    396820,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Decentralized AI Drug Development',  -- title
     'Large corporations are slow to adopt blockchain solutions due to lack of proper use-cases outside of finance causing unnecessary low utility
@@ -29288,7 +29288,7 @@ Fund 4 winner', -- relevant experience
 ,
 
 (
-    1076,  -- id
+    396816,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Decentralized Physics Tokenomics',  -- title
     'Physics simulations run on centralized servers due to lack of decentralized infrastructure for academic & industry collaboration & use-cases
@@ -29313,7 +29313,7 @@ Fund 4 winner', -- relevant experience
 ,
 
 (
-    1077,  -- id
+    396809,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Bring Cardano to the web with Vite',  -- title
     'There a lot of barriers right now to begin to build a dapp. You must have a set of tools that have many ways to be installed.',  -- summary
@@ -29336,7 +29336,7 @@ My GitHub: https://github.com/klarkc', -- relevant experience
 ,
 
 (
-    1078,  -- id
+    396799,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Coupon Application "Couponium.io"',  -- title
     'Current marketing with coupons is too expensive in today''s marketplace.',  -- summary
@@ -29357,7 +29357,7 @@ My GitHub: https://github.com/klarkc', -- relevant experience
 ,
 
 (
-    1079,  -- id
+    396785,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Cross-Chain Collaboration',  -- title
     'In the next 6-12 months, how might we create new connections between blockchain communities and how do we enhance existing collaboration?
@@ -29380,7 +29380,7 @@ My GitHub: https://github.com/klarkc', -- relevant experience
 ,
 
 (
-    1080,  -- id
+    396783,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Cardano Contributors',  -- title
     'What full time contributors can be funded to help support and improve the Cardano ecosystem?
@@ -29403,7 +29403,7 @@ My GitHub: https://github.com/klarkc', -- relevant experience
 ,
 
 (
-    1081,  -- id
+    396777,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Catalyst Contributors',  -- title
     'What full time contributors can be funded to help support and improve the Catalyst ecosystem?
@@ -29426,7 +29426,7 @@ My GitHub: https://github.com/klarkc', -- relevant experience
 ,
 
 (
-    1082,  -- id
+    396771,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Development & Node Operation',  -- title
     'What research, tools, libraries, SDKs or scripts can improve running a node to secure the Cardano network or the developer ecosystem?
@@ -29449,7 +29449,7 @@ My GitHub: https://github.com/klarkc', -- relevant experience
 ,
 
 (
-    1083,  -- id
+    396765,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Governance & Identity',  -- title
     'What tools, processes and research will improve governance or identity in the Catalyst ecosystem or for applications building on Cardano?
@@ -29472,7 +29472,7 @@ My GitHub: https://github.com/klarkc', -- relevant experience
 ,
 
 (
-    1084,  -- id
+    396756,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'Metadata Dictionary',  -- title
     'The blockchain is a powerful accounting tool not being used to its full potential as an accounting tool.
@@ -29497,7 +29497,7 @@ My GitHub: https://github.com/klarkc', -- relevant experience
 ,
 
 (
-    1085,  -- id
+    396755,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Products & Integrations',  -- title
     'What new products and integrations can be implemented to bring impactful use cases to the Cardano ecosystem that help drive more adoption?
@@ -29520,7 +29520,7 @@ My GitHub: https://github.com/klarkc', -- relevant experience
 ,
 
 (
-    1086,  -- id
+    396746,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Community & Outreach',  -- title
     'How can we engage the community and do outreach that brings people into the ecosystem and helps with collaborating with people externally
@@ -29543,7 +29543,7 @@ My GitHub: https://github.com/klarkc', -- relevant experience
 ,
 
 (
-    1087,  -- id
+    396732,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Catalyst - Rapid Funding Mechanisms',  -- title
     'How can we distribute Cardano Treasury funds more rapidly in a transparent, accountable, and safe manner?',  -- summary
@@ -29564,7 +29564,7 @@ My GitHub: https://github.com/klarkc', -- relevant experience
 ,
 
 (
-    1088,  -- id
+    396703,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Industry 4.0 On-chain Platform',  -- title
     'Industry 4.0 lacks tooling and proper guidance to seamlessly integrate Cardano''s and other web3 Technology to their repertoire of solutions.
@@ -29589,7 +29589,7 @@ My GitHub: https://github.com/klarkc', -- relevant experience
 ,
 
 (
-    1089,  -- id
+    396702,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'A Film of Cardano Mission in Africa',  -- title
     'How do we inspire the average person to align themselves with Cardano''s mission while bringing clarity to what Cardano is doing in Africa.',  -- summary
@@ -29614,7 +29614,7 @@ For more info check out https://www.afailedartist.com/
 ,
 
 (
-    1090,  -- id
+    396693,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Reward creators for feed activity',  -- title
     'Social media influencers and content creators suffers from cancel culture by centralized platforms, when they remove creator revenue.',  -- summary
@@ -29637,7 +29637,7 @@ I have made a similar project in other blockchain before: https://github.com/kl
 ,
 
 (
-    1091,  -- id
+    396688,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Grow India, Grow Cardano',  -- title
     'How can we provide momentum to developer adoption of Cardano and expansion of its community in India?
@@ -29660,7 +29660,7 @@ I have made a similar project in other blockchain before: https://github.com/kl
 ,
 
 (
-    1092,  -- id
+    396687,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'World of Pirates - POTM Campaign #3',  -- title
     '\\*Gamers\\* are \\*\\*not aware\\*\\* of what is \\*happening\\* with \\*\\*wildlife endangered species nowadays\\*\\*.',  -- summary
@@ -29681,7 +29681,7 @@ I have made a similar project in other blockchain before: https://github.com/kl
 ,
 
 (
-    1093,  -- id
+    396676,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'MUSEVERSE: Music into the Metaverse',  -- title
     'The music industry became a field of big tech companies
@@ -29731,7 +29731,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1094,  -- id
+    396673,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Crypto banking',  -- title
     'Lack of ADA payment processors
@@ -29756,7 +29756,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1095,  -- id
+    396671,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Decentralized Token Distribution',  -- title
     'There is not currently a decentralized way to distribute or claim native assets on Cardano (Tokens, NFTs, etc).
@@ -29790,7 +29790,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1096,  -- id
+    396670,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'DID for Democracy on the Blockchain',  -- title
     'Coin voting is not democratic. DAOs need a wider range of decision making methods and influence power allocations, as quadratic voting etc.
@@ -29815,7 +29815,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1097,  -- id
+    396669,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Decentralizing Government',  -- title
     'While representative democracy is always at a risk of corruption, Involving citizens in decision making process is a great challenge.
@@ -29840,7 +29840,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1098,  -- id
+    396662,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'SPO Delegators Communal CNFT',  -- title
     'Local single SPOs are struggling to survive.
@@ -29865,7 +29865,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1099,  -- id
+    396657,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Business on the Blockchain in MIAMI',  -- title
     'Need easy to use, fully integrated Business-on-the-Business (DAO) platform where Cardano can be used as the central medium of value-exchange
@@ -29890,7 +29890,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1100,  -- id
+    396654,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Crowd funding platform with ADA.',  -- title
     'Lack of crowdfunding platform for startups
@@ -29915,7 +29915,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1101,  -- id
+    396652,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Tokenized Security Exchange',  -- title
     'Lack of marketplace for blockchain-based startups in Africa
@@ -29940,7 +29940,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1102,  -- id
+    396649,  -- id
     (SELECT row_id FROM objective WHERE id=3 AND event=8), -- objective
     'Proof of Article (BIG ASK)',  -- title
     'Currently Cardano does not have a strong foundation to make any change in any country as the freedom of speech does not exist universally.
@@ -29980,7 +29980,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1103,  -- id
+    396648,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Conflict Transformation',  -- title
     'How can we build an ecosystem where conflicts turn into progress?',  -- summary
@@ -30001,7 +30001,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1104,  -- id
+    396627,  -- id
     (SELECT row_id FROM objective WHERE id=8 AND event=8), -- objective
     'OMIMIMO The Pure Water Game',  -- title
     'We all need pure water to survive and the OMIMIMO game protects nature and pure water while gaining knowledge and having fun through CNFT''s.',  -- summary
@@ -30028,7 +30028,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1105,  -- id
+    396624,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'CatalystCon 2022',  -- title
     'Currently, there''s no annual convention in order to celebrate the best of Catalyst and engage external businesses/institutions.
@@ -30053,7 +30053,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1106,  -- id
+    396621,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'IdeaFest & ChallengeFest by Swarm',  -- title
     'Challenge and proposer teams and need a place to connect and to align ideas and actions
@@ -30078,7 +30078,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1107,  -- id
+    396617,  -- id
     (SELECT row_id FROM objective WHERE id=5 AND event=8), -- objective
     'Orbis: Layer 2 ZK Rollup',  -- title
     'Cardano can''t scale to support millions of users and currently proposed scaling solutions make compromises on security and decentralization.',  -- summary
@@ -30099,7 +30099,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1108,  -- id
+    396613,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Grow Africa, Grow Cardano',  -- title
     'How do we prepare Africa for a future of wide-scale Cardano adoption? How do we continue to seed and grow adoption in 2022 and beyond?
@@ -30122,7 +30122,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1109,  -- id
+    396607,  -- id
     (SELECT row_id FROM objective WHERE id=1 AND event=8), -- objective
     'MLabs - Cardano-Tx-Lib for web3',  -- title
     'The web3.js libraries for Ethereum support transaction creation in the browser, but similar libraries have yet to come to Cardano.
@@ -30147,7 +30147,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1110,  -- id
+    396602,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'EternalSwap: Perpetual contract DEX',  -- title
     'Cardano''s DeFi ecosystem is rapidly growing. However, it lacks several advanced vehicles such as perpetual contracts.
@@ -30172,7 +30172,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1111,  -- id
+    396597,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Earn incentives by contributing',  -- title
     'Developers who contribute to open source are not incentivized in any form, NFT owners are not utilizing their assets.',  -- summary
@@ -30193,7 +30193,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1112,  -- id
+    396595,  -- id
     (SELECT row_id FROM objective WHERE id=15 AND event=8), -- objective
     'Auditing African Proposals, By Wada',  -- title
     'Difficulty in auditing 300+ proposals is impacting our ability to scale. How can we provide regular project updates to voters after funding?
@@ -30218,7 +30218,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1113,  -- id
+    396593,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'RootsWallet beta - Social UX',  -- title
     'There is no Cardano - Atala Prism open source identity/credential wallet mobile app focused on Catalyst grass roots identity project users.
@@ -30243,7 +30243,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1114,  -- id
+    396590,  -- id
     (SELECT row_id FROM objective WHERE id=9 AND event=8), -- objective
     'AdaTickr-Track Your ADAcrypto Price',  -- title
     'Track your ADA crypto prices with an Open Source and simplified display, away from your computer and phone. You can track other Cryptos too!
@@ -30268,7 +30268,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1115,  -- id
+    396588,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'RootsWallet beta - Backup/Recovery',  -- title
     'There is no Cardano/Prism open source identity/credential wallet providing secure and familiar backup/recovery/pluggable/encrypted storage.
@@ -30293,7 +30293,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1116,  -- id
+    396583,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Artificial Intelligence/ML API DApp',  -- title
     'Storing images with metadata for AI training data on the blockchain is not as simple as it sounds, this can be difficult for various reasons
@@ -30318,7 +30318,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1117,  -- id
+    396578,  -- id
     (SELECT row_id FROM objective WHERE id=11 AND event=8), -- objective
     'RootsWallet - Presentation Exchange',  -- title
     'Identity wallets require Presentation Exchange protocols for advanced interactions while requesting and providing verifiable information.
@@ -30343,7 +30343,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1118,  -- id
+    396574,  -- id
     (SELECT row_id FROM objective WHERE id=10 AND event=8), -- objective
     'Grow Wada, Grow Cardano',  -- title
     'Wada''s approach to growing Cardano and the Catalyst ecosystem is currently unsustainable given its business model of mostly free services.
@@ -30368,7 +30368,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1119,  -- id
+    396573,  -- id
     (SELECT row_id FROM objective WHERE id=19 AND event=8), -- objective
     'Cardano SSI standards contributors',  -- title
     'There is no Cardano/Prism/Catalyst open source identity project contributing to SSI standards interop/portability discussions except RootsID
@@ -30393,7 +30393,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1120,  -- id
+    396566,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'Theatre For Change',  -- title
     'No one is currently using Theatre in Education to engage and inspire the young generation to understand Cardano Blockchain Technology.
@@ -30418,7 +30418,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1121,  -- id
+    396564,  -- id
     (SELECT row_id FROM objective WHERE id=13 AND event=8), -- objective
     'Cardano ERP (CERP)',  -- title
     'An ERP solution currently does not exist to encourage and excite mass commercial and government adoption of the Cardano blockchain.',  -- summary
@@ -30439,7 +30439,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1122,  -- id
+    396563,  -- id
     (SELECT row_id FROM objective WHERE id=23 AND event=8), -- objective
     'Scale-UP Cardano''s Community Hubs',  -- title
     'How do we encourage Local Hubs to drive adoption and awareness of Cardano? How do we ensure they are optimizing and scaling efficiently?
@@ -30462,7 +30462,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1123,  -- id
+    396560,  -- id
     (SELECT row_id FROM objective WHERE id=14 AND event=8), -- objective
     'American USDC think tank',  -- title
     'There is a need for more perspectives to be involved in the conversations surrounding the design and implementation of the American USDC.
@@ -30487,7 +30487,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1124,  -- id
+    396558,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Decentralized Music Platform',  -- title
     'Music needs an easy onramp to Web3. Blockchain gives control back to creators, eliminates middlemen & enriches the experience of being a fan
@@ -30512,7 +30512,7 @@ There is no solid system for empowering artists through blockchain in the metave
 ,
 
 (
-    1125,  -- id
+    396556,  -- id
     (SELECT row_id FROM objective WHERE id=17 AND event=8), -- objective
     'DYOR Tool',  -- title
     'With so many different projects being built, how can we assess them all using a consistent standardized framework?
@@ -30559,7 +30559,7 @@ https://www.scatdao.com/team
 ,
 
 (
-    1126,  -- id
+    396554,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Hubs Directory',  -- title
     ' Community hubs lack the visibility needed in order to attract new members, connect with each other and share resources.
@@ -30584,7 +30584,7 @@ https://www.scatdao.com/team
 ,
 
 (
-    1127,  -- id
+    396549,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'StreamCardano: serverless infra',  -- title
     'Cardano dApps are currently expensive to build, and require setting up infrastructure that is barrier for entry of new players.
@@ -30621,7 +30621,7 @@ https://www.migamake.com/projects.html
 ,
 
 (
-    1128,  -- id
+    396546,  -- id
     (SELECT row_id FROM objective WHERE id=7 AND event=8), -- objective
     'Cardano Kiosk | Hub-in-a-box',  -- title
     'The large capital requirements for a brick-and-mortar community hub are prohibitive to wide scale adoption.
@@ -30646,7 +30646,7 @@ https://www.migamake.com/projects.html
 ,
 
 (
-    1129,  -- id
+    396544,  -- id
     (SELECT row_id FROM objective WHERE id=20 AND event=8), -- objective
     'MLabs - "The Universal Joint"',  -- title
     'Cardano is growing quickly; however, countless stories go untold by the teams and individuals shaping this community.
@@ -30671,7 +30671,7 @@ https://www.migamake.com/projects.html
 ,
 
 (
-    1130,  -- id
+    396542,  -- id
     (SELECT row_id FROM objective WHERE id=12 AND event=8), -- objective
     'Leveling Up Cardano Indonesia IG',  -- title
     'In need of leveling up our Instagram to reach out and engage more masses through CardanoIndonesia Instagram.
@@ -30696,7 +30696,7 @@ https://www.migamake.com/projects.html
 ,
 
 (
-    1131,  -- id
+    396541,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'MLabs - Spec DSL for dApp Security',  -- title
     'Cardano was designed to support secure smart contracts. Yet, testing, auditing, and even designing Cardano dApps involve serious challenges.
@@ -30721,7 +30721,7 @@ https://www.migamake.com/projects.html
 ,
 
 (
-    1132,  -- id
+    396524,  -- id
     (SELECT row_id FROM objective WHERE id=6 AND event=8), -- objective
     'Clarity DAO Incubator',  -- title
     'There is a high technical barrier to entry to make and manage DAOs on Cardano currently.',  -- summary
@@ -30742,7 +30742,7 @@ https://www.migamake.com/projects.html
 ,
 
 (
-    1133,  -- id
+    396522,  -- id
     (SELECT row_id FROM objective WHERE id=2 AND event=8), -- objective
     'Open Smart Contract Library',  -- title
     'Currently, there arent strong enough incentives in place to make collaboration the obvious solution for projects building on Cardano.',  -- summary
